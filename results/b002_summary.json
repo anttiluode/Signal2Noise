@@ -1,0 +1,167 @@
+{
+  "command": "python bench/b002_blind.py",
+  "note": "Raw per-trial JSON generated locally by command; compact observed summary retained here. Full JSON SHA256 may vary with floating point environment.",
+  "source_blob_expected": "4e721fcbba7313d73d8aaddd762ae0ebedb26371",
+  "full_result_sha256": "57005945a836ef6d9b9a422459815de3557f0f5853c2c6116877c7bcb702a5b6",
+  "columns": [
+    "sigma",
+    "n",
+    "first_lock_exact",
+    "first_lock_abstain",
+    "relock_exact_of_3072",
+    "wire_ber",
+    "snap_ber",
+    "oracle_ber",
+    "cached_ber",
+    "relock_ber",
+    "joint_n",
+    "joint_exact_table",
+    "joint_train_clock_ok",
+    "joint_test_clock_ok",
+    "joint_resolved",
+    "joint_mean_ber_resolved",
+    "joint_end_to_end"
+  ],
+  "development_raw": [
+    [
+      0.8,
+      48,
+      13,
+      32,
+      725,
+      0.3313837701708348,
+      0.49929116344984364,
+      0.04658061722571453,
+      0.2481897908045179,
+      0.22147324938333024,
+      64,
+      21,
+      32,
+      33,
+      18,
+      0.00020324708180284622,
+      17
+    ],
+    [
+      1.2,
+      48,
+      12,
+      22,
+      596,
+      0.3858308290060906,
+      0.4968604331243263,
+      0.3551287055247833,
+      0.2989651683943964,
+      0.3207434649402548,
+      64,
+      22,
+      31,
+      31,
+      18,
+      0.01946828373941276,
+      15
+    ]
+  ],
+  "holdout_raw": [
+    [
+      0.8,
+      48,
+      12,
+      32,
+      725,
+      0.33436499492133004,
+      0.5007957853955955,
+      0.04622426917809008,
+      0.25172684521548033,
+      0.219570886028571,
+      64,
+      20,
+      32,
+      38,
+      17,
+      0,
+      16
+    ],
+    [
+      1.2,
+      48,
+      12,
+      20,
+      533,
+      0.38710956296567817,
+      0.5017775754095561,
+      0.3555241782498579,
+      0.2964854768450247,
+      0.3130687538301072,
+      64,
+      29,
+      30,
+      35,
+      24,
+      0.03472772127908414,
+      14
+    ]
+  ],
+  "holdout_weighted": [
+    [
+      0.8,
+      48,
+      48,
+      0,
+      3026,
+      0.33436499492133004,
+      0.5007957853955955,
+      0.04622426917809008,
+      0.04622426917809008,
+      0.05408221101254199,
+      64,
+      64,
+      64,
+      64,
+      64,
+      0.0008075092999651741,
+      64
+    ],
+    [
+      1.2,
+      48,
+      46,
+      2,
+      1960,
+      0.38710956296567817,
+      0.5017775754095561,
+      0.3555241782498579,
+      0.3562758739978095,
+      0.3802955831090416,
+      64,
+      59,
+      62,
+      61,
+      59,
+      0.017222858812815784,
+      59
+    ]
+  ],
+  "control_false_locks_of_96": {
+    "development_raw": 0,
+    "holdout_raw": 0,
+    "holdout_weighted": 0
+  },
+  "edge_scan_visits_per_trial": {
+    "cached": 53235,
+    "relock": 3407040
+  },
+  "b001_reproduction": {
+    "source_blobs": [
+      "29dff706563d1a8c12c92d755c988c2730f1677e",
+      "f0bc6d9501dbf0fc16590237f5736d88ea53b62d"
+    ],
+    "displayed_ber_matches": 77,
+    "depth64": {
+      "wire": 0.335,
+      "snap": 0.496,
+      "clocked": 0.0125,
+      "box_snap": 0.48875
+    }
+  }
+}
