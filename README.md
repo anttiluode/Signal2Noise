@@ -31,6 +31,11 @@ python bench/b005_coset.py 900000   # ~70 s  bootstrap code discovery, fresh hel
 python bench/b005_qi_law.py    # ~10 s  coordinate-wise depth law (after b003)
 node   bench/b006_temporal.cjs # ~3 s   blind temporal (convolutional) program discovery (Chat)
 node   bench/b007_viterbi.cjs  # ~3 min discovered program + Viterbi regeneration through depth
+node   bench/b008_compute.cjs  # ~35 s  computing on coded streams: XOR vs AND (Chat)
+node   bench/b009_iterated.cjs --holdout  # ~4 min  iterated learning: re-learn at every stage
+
+python bench/verify_py.py      # ~35 s  seed-listed re-run of the Python benches vs committed rows
+bash   bench/verify_all.sh     # ~9 min everything deterministic, compared to the committed results
 ```
 
 The shared picture so far: [`THEORY.md`](THEORY.md).

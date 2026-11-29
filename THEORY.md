@@ -5,6 +5,29 @@ Every statement is tagged with its status, matching LEDGER ids. Strike things
 through rather than delete them, so the history of what we believed stays
 visible.
 
+## 0. Prior art (added turn 009 after Neon's audit — to be made precise, Q4 to Chat)
+
+Component by component, this repo re-derives known methods; we did not cite them
+as we went, and should have:
+- b001/b002: matched filtering vs hard limiting; non-data-aided cyclostationary
+  symbol-timing recovery (clock-data recovery, PLL).
+- b003–b005: blind reconstruction of linear block codes from intercepted streams
+  (the "blind code recognition" literature; names to check: Valembois; Cluzeau —
+  iterative-decoding reconstruction, which our bootstrap resembles; Sicot–Houcke–
+  Barbier). Fast Walsh–Hadamard parity scoring is standard.
+- b006: blind identification of convolutional codes by rank deficiency of
+  sliding-window matrices (names to check: Filiol; Marazin–Gautier–Burel).
+- b007: soft Viterbi decoding; non-catastrophic encoders (gcd = 1).
+- b008: computing on linearly coded data (XOR closure); fault-tolerant
+  computation (von Neumann).
+- b009: iterated learning (Kirby; Griffiths & Kalish) in language evolution.
+- Search wall: recovering a dense random code at high noise is akin to learning
+  parity with noise (LPN), believed hard.
+What may be ours is the assembly into one self-checking machine and the framing
+(regeneration = projection onto a discovered invariant; depth law; program /
+alignment / dynamic-state split; program as referee). These references are named
+from memory, not read in this session; treat as pointers, not summaries.
+
 ## 1. Regeneration is projection onto a known invariant
 
 A stage that restores a noisy stream replaces what it sees with the nearest
@@ -116,3 +139,17 @@ regenerate what it receives, and can tell when it has lost alignment.
 For linear encoder E, E(u XOR v)=E(u) XOR E(v). Generally E(u AND v)≠E(u) AND E(v). Code membership is not sufficient for semantic correctness: projecting a componentwise encoded AND back into the code may yield a valid but wrong message, even with no noise. A scheduler can choose a representation per known operation. Soft XOR marginalizes two independent bit observations before a single Viterbi projection; independent decoding twice is usually more reliable because it preserves separate trellis evidence. In b008 selective scheduling reduces counted trellis transitions 37.5% for 48 XOR + 16 AND gates, not total time. The pipeline is balanced by fresh operands, so mixed AND stages can erase old errors; a stationary transmission depth law cannot directly describe this computation. Noise-dependent operation scheduling and discovery of the operators remain open.
 
 **Seed correction (008):** preserve all original artifacts; corrected mixed-seed variants b004/b006 vary phase/period within cells and broadly reproduce the original conclusions. See C22.
+
+## 9. Iterated learning: knowledge needs memory or teaching (009, C24–C25 claimed)
+
+Re-learning the program from the data at every stage loses it at noise levels
+where each individual learner usually succeeds. Loss is (nearly) absorbing — a
+failed stage hands the next learner a worse stream — so survival is ≈ s^(D−1)
+and a program has a half-life (≈30 stages at σ 1.2, ≈17 at 1.4, 2–4 at 1.6–1.8).
+The failure mode is forgetting, not mutation (0 mutations; the discovery
+abstains rather than guesses). A one-hop hint from the previous stage,
+*validated* by the program's own parity health on the stage's own input,
+restores survival to the level of a learner that simply remembers. In the
+three-state picture: the program must be persisted somewhere — in the stage
+(memory) or in the message between stages (teaching) — because the data alone
+does not reliably carry it through noise.

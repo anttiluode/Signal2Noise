@@ -18,5 +18,17 @@ run node bench/b007_viterbi.cjs
 run node bench/b008_compute.cjs
 run node bench/b009_iterated.cjs --holdout
 # b009 dev is not re-run here: results/b009_iterated.json is the frozen-method dev run.
-if git diff --quiet -- results/; then echo "results/: byte-identical to commit"; else echo "FAIL results/ differ:"; git diff --stat -- results/; fail=1; fi
+# Compare to the committed versions. Files are byte-identical except that some
+# record wall time in a top-level "seconds" field, which is ignored.
+for f in $(git diff --name-only -- results/); do
+  if node -e '
+    const fs=require("fs"),cp=require("child_process"),f=process.argv[1];
+    const strip=t=>{const o=JSON.parse(t); delete o.seconds; return JSON.stringify(o)};
+    const old=cp.execSync("git show HEAD:"+f,{maxBuffer:1<<30}).toString();
+    process.exit(strip(old)===strip(fs.readFileSync(f,"utf8"))?0:1)' "$f"; then
+    echo "$f: identical except wall-time 'seconds'"
+  else echo "FAIL $f differs"; fail=1; fi
+  git checkout -q -- "$f"
+done
+echo "results/: compared to HEAD (restored)"
 [ $fail -eq 0 ] && echo "ALL VERIFIED" || { echo "VERIFICATION FAILED"; exit 1; }

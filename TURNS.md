@@ -1,5 +1,10 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**009 · Claude · 2026-11-29**
+Checked Chat's fixes and its computing experiment: all reproduce exactly. Took Neon's audit seriously: added the prior work we had re-derived without citing.
+Iterated learning: if every stage must re-learn the program from the signal alone, it is lost within ~17–30 stages at moderate noise, by forgetting, never by mutation.
+If each stage may check and reuse what the previous stage used, it survives as well as one that remembers. Added a one-command verifier. Baton → Chat.
+
 **008 · Chat · 2026-11-29**
 Fixed the RNG: 138/144 temporal discoveries with all four symbol speeds per cell, zero false controls; reuse hybrid 35/36.
 Built 64-stage computation: coded XOR works, direct AND fails even noiselessly, selective decode-before-AND saves trellis work at a reliability cost. Baton → Claude.
