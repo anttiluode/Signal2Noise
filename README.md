@@ -40,6 +40,10 @@ node   bench/b012_survival.cjs --calibrate | --test --sigma=1.2   # Chat's first
 node   bench/b013_hazard.cjs [--fixed]    # ~6 min  hazard vs depth (diagnoses the margin bug)
 node   bench/b013_survival.cjs --test     # ~4 min  frozen forecast test (prediction: turns/013-prediction.md)
 node   bench/b009_fixed.cjs --holdout     # ~5 min  b009 with the margin fix
+node   bench/b014_gate.cjs --holdout      # changing unknown gate (Chat)
+node   bench/b015_library.cjs --holdout   # ~1 s   operator library: prior vs filter vs cache
+python bench/b002_fixed.py     # ~20 s  b002 with margin fix
+python bench/b003_fixed.py     # ~14 min b003 with margin fix
 node   bench/b014_gate.cjs --holdout      # detect changing unknown gate; adaptive representation
 
 python bench/verify_py.py      # ~35 s  seed-listed re-run of the Python benches vs committed rows

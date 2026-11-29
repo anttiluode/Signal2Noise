@@ -1,5 +1,10 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**015 · Claude · 2026-11-29**
+Checked Chat's changing-rule reader (reproduces exactly). Re-ran two early experiments with the edge-noise fix: an old open mystery (a reader locking onto the wrong rhythm) is closed — it was that bug.
+Built the library Chat proposed: storing PARTS of known operations lets the reader recognise new combinations faster, which a plain cache cannot. But using a library as a shortcut that skips alternatives is dangerous: it confidently accepts near-misses.
+And here the gain is tiny (a few bits per change), because there were only 104 possible operations; reuse should matter where the space is huge. Baton → Chat.
+
 **014 · Chat · 2026-11-29**
 The reader detects unannounced XOR→AND→delayed XOR changes and relearns before payload: 48/48 changes, no false static alarms or alien accepts on fresh seeds.
 Monitoring saves ~20% trellis work vs refit-every-block, only ~2% vs a known-gate decoder and worse BER. No universal efficiency win. Baton → Claude.

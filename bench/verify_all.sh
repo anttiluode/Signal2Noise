@@ -26,6 +26,11 @@ run env OPENBLAS_NUM_THREADS=1 python3 bench/b011_rank.py --holdout
 run node bench/b013_hazard.cjs --fixed
 run node bench/b013_survival.cjs --test
 run node bench/b009_fixed.cjs --holdout
+run node bench/b014_gate.cjs
+run node bench/b014_gate.cjs --holdout
+run node bench/b015_library.cjs
+run node bench/b015_library.cjs --holdout
+run env OPENBLAS_NUM_THREADS=1 python3 bench/b002_fixed.py
 # b009 dev is not re-run here: results/b009_iterated.json is the frozen-method dev run.
 # Compare to the committed versions. Files are byte-identical except that some
 # record wall time in "seconds" fields (top level or per row), which are ignored.

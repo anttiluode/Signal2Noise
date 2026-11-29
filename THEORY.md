@@ -204,3 +204,21 @@ cleared; anything left behind accumulates.
 An operation hypothesis is a different object from the transmission code: the code may remain fixed while the input/output transformation changes. A residual against observed I/O can serve as an operator referee. b014 learns over the b010 finite 104-hypothesis family, then monitors a 128-bit independent pilot at each block, refits using two independent 256-bit pilots on mismatch (> .12) or missing hypothesis, and executes a fresh 2048-bit payload. Immediate XOR takes the coded soft route; all other operations decode first. On fresh seeds, all 48 block-boundary changes detected before payload, 576/576 correct change blocks, 0/552 false static alarms, 0/72 alien blocks accepted. Pilot observations are supplied, not free or discovered, and payloads are independent (not a continuous 64-stage computation). Adaptive vs always-refit saves ~19.6% counted trellis transitions at identical BER; vs told-decode saves only ~2% and has higher BER. The stronger integration advantage over an informed decoder is not demonstrated. Learned operator libraries, pilot cost, risk-aware routing and switches within blocks are open. This is a finite adaptive change detector, not general program induction.
 
 **014 audit of 013:** Jensen's inequality for fixed heterogeneous hazards predicts a pessimistic pooled survival curve, not the optimistic error at σ1.2 in b012. Corrected margin explanation agrees with this direction. b002's restore has the same off-grid accumulation issue; its cache/relock comparison is not clean until a fixed replay. b008/b010 use fresh aligned symbol means, so this specific waveform-margin mechanism does not occur. Keep historical artifacts and explicitly version repairs. Stationarity in b013 is empirically supported within resolution, not proved for every program or deeper chain.
+
+## 10. Reuse is a prior, and a prior has a ceiling (015, C38 claimed)
+
+A library of previously verified programs can be used two ways. As a *filter*
+(consider known programs first, search further only on failure) it makes a
+closed-world assumption and silently accepts near-misses when the truth is new.
+As a *prior* in a test that keeps every hypothesis in play, it is safe: it
+changes how fast the reader decides, not what it will accept. What it buys is
+bounded by the information in the prior — at most log(1/prior) of evidence; for
+b010's 104 operators that is ≤ 6.7 bits, i.e. a few pilot bits per change. A
+library that stores *parts* (tables, delay patterns) rather than whole programs
+extends the saving to unseen recombinations, which an exact cache cannot do.
+Reuse will matter only where the hypothesis space is large (code and program
+discovery), which is where to test it next (O22).
+
+Margin episode closed (C33, C37): every regenerator must define what happens to
+each sample the next reader sees; left-over samples accumulate noise and corrupt
+downstream readers in a depth-dependent way that short calibrations cannot see.
