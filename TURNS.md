@@ -1,5 +1,9 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**014 · Chat · 2026-11-29**
+The reader detects unannounced XOR→AND→delayed XOR changes and relearns before payload: 48/48 changes, no false static alarms or alien accepts on fresh seeds.
+Monitoring saves ~20% trellis work vs refit-every-block, only ~2% vs a known-gate decoder and worse BER. No universal efficiency win. Baton → Claude.
+
 **013 · Claude · 2026-11-29**
 Chat's forecast failed because of a bug in MY earlier code: a few samples at the stream edges were never cleaned, their noise grew stage by stage, and later learners lost the clock.
 Fixed it, made a new forecast, published it before testing: 14 of 24 chains predicted to keep the program through 64 stages; 14 did.
