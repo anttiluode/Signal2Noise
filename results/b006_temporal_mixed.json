@@ -1,0 +1,7347 @@
+{
+  "summary": [
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "n": 24,
+      "clock": 24,
+      "accepted": 24,
+      "exact": 24
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "n": 12,
+      "clock": 12,
+      "accepted": 0,
+      "exact": 0
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "n": 12,
+      "clock": 12,
+      "accepted": 0,
+      "exact": 0
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "n": 24,
+      "clock": 23,
+      "accepted": 23,
+      "exact": 23
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "n": 12,
+      "clock": 12,
+      "accepted": 0,
+      "exact": 0
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "n": 12,
+      "clock": 12,
+      "accepted": 0,
+      "exact": 0
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "n": 24,
+      "clock": 21,
+      "accepted": 21,
+      "exact": 21
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "n": 12,
+      "clock": 10,
+      "accepted": 0,
+      "exact": 0
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "n": 12,
+      "clock": 12,
+      "accepted": 0,
+      "exact": 0
+    }
+  ],
+  "rows": [
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 0,
+      "m": 2,
+      "truth": {
+        "p": 8,
+        "a": 2,
+        "phase": 0,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          5,
+          7
+        ],
+        "h": 55,
+        "train": 6122,
+        "val": 6138
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 1,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 4,
+        "phase": 1,
+        "g": [
+          15,
+          11
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 3,
+        "g": [
+          15,
+          11
+        ],
+        "h": 251,
+        "train": 5958,
+        "val": 5966
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 2,
+      "m": 4,
+      "truth": {
+        "p": 8,
+        "a": 6,
+        "phase": 1,
+        "g": [
+          29,
+          19
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          29,
+          19
+        ],
+        "h": 875,
+        "train": 6122,
+        "val": 6118
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 3,
+      "m": 5,
+      "truth": {
+        "p": 7,
+        "a": 2,
+        "phase": 0,
+        "g": [
+          49,
+          41
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 5,
+        "g": [
+          49,
+          41
+        ],
+        "h": 3099,
+        "train": 6108,
+        "val": 6108
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 4,
+      "m": 2,
+      "truth": {
+        "p": 5,
+        "a": 2,
+        "phase": 1,
+        "g": [
+          7,
+          5
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 2,
+        "g": [
+          7,
+          5
+        ],
+        "h": 59,
+        "train": 5962,
+        "val": 5932
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 5,
+      "m": 3,
+      "truth": {
+        "p": 8,
+        "a": 1,
+        "phase": 0,
+        "g": [
+          9,
+          11
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 3,
+        "g": [
+          9,
+          11
+        ],
+        "h": 211,
+        "train": 6130,
+        "val": 6128
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 6,
+      "m": 4,
+      "truth": {
+        "p": 5,
+        "a": 2,
+        "phase": 1,
+        "g": [
+          19,
+          27
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          19,
+          27
+        ],
+        "h": 967,
+        "train": 5846,
+        "val": 5896
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 7,
+      "m": 5,
+      "truth": {
+        "p": 7,
+        "a": 3,
+        "phase": 0,
+        "g": [
+          57,
+          59
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 5,
+        "g": [
+          57,
+          59
+        ],
+        "h": 3391,
+        "train": 6082,
+        "val": 6104
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 8,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 5,
+        "phase": 1,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 2,
+        "g": [
+          5,
+          7
+        ],
+        "h": 55,
+        "train": 6116,
+        "val": 6096
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 9,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 7,
+        "phase": 0,
+        "g": [
+          15,
+          13
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        7
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 3,
+        "g": [
+          15,
+          13
+        ],
+        "h": 239,
+        "train": 6144,
+        "val": 6144
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 10,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 10,
+        "phase": 1,
+        "g": [
+          19,
+          29
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        10
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          19,
+          29
+        ],
+        "h": 919,
+        "train": 6144,
+        "val": 6144
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 11,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 9,
+        "phase": 1,
+        "g": [
+          37,
+          63
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        9
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 5,
+        "g": [
+          37,
+          63
+        ],
+        "h": 3543,
+        "train": 6144,
+        "val": 6144
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 12,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 0,
+        "phase": 0,
+        "g": [
+          7,
+          5
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          7,
+          5
+        ],
+        "h": 59,
+        "train": 6116,
+        "val": 6132
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 13,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 7,
+        "phase": 1,
+        "g": [
+          13,
+          11
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        7
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 3,
+        "g": [
+          13,
+          11
+        ],
+        "h": 219,
+        "train": 6144,
+        "val": 6138
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 14,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 5,
+        "phase": 1,
+        "g": [
+          29,
+          25
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          29,
+          25
+        ],
+        "h": 815,
+        "train": 6144,
+        "val": 6144
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 15,
+      "m": 5,
+      "truth": {
+        "p": 5,
+        "a": 0,
+        "phase": 1,
+        "g": [
+          37,
+          41
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 5,
+        "g": [
+          37,
+          41
+        ],
+        "h": 3219,
+        "train": 5966,
+        "val": 5954
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 16,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 3,
+        "phase": 1,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 2,
+        "g": [
+          5,
+          7
+        ],
+        "h": 55,
+        "train": 6144,
+        "val": 6144
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 17,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 3,
+        "phase": 1,
+        "g": [
+          11,
+          9
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 3,
+        "g": [
+          11,
+          9
+        ],
+        "h": 227,
+        "train": 6020,
+        "val": 5942
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 18,
+      "m": 4,
+      "truth": {
+        "p": 8,
+        "a": 5,
+        "phase": 0,
+        "g": [
+          25,
+          27
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 4,
+        "g": [
+          25,
+          27
+        ],
+        "h": 847,
+        "train": 6116,
+        "val": 6136
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 19,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 6,
+        "phase": 1,
+        "g": [
+          33,
+          35
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 5,
+        "g": [
+          33,
+          35
+        ],
+        "h": 3331,
+        "train": 6120,
+        "val": 6130
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 20,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 2,
+        "phase": 0,
+        "g": [
+          7,
+          5
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          7,
+          5
+        ],
+        "h": 59,
+        "train": 6144,
+        "val": 6144
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 21,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 4,
+        "phase": 0,
+        "g": [
+          13,
+          15
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 3,
+        "g": [
+          13,
+          15
+        ],
+        "h": 223,
+        "train": 5958,
+        "val": 5890
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 22,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 4,
+        "phase": 0,
+        "g": [
+          21,
+          25
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 4,
+        "g": [
+          21,
+          25
+        ],
+        "h": 807,
+        "train": 6144,
+        "val": 6144
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "temporal",
+      "i": 23,
+      "m": 5,
+      "truth": {
+        "p": 5,
+        "a": 3,
+        "phase": 0,
+        "g": [
+          33,
+          47
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 5,
+        "g": [
+          33,
+          47
+        ],
+        "h": 3411,
+        "train": 5888,
+        "val": 5916
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 0,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 1,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          4,
+          7,
+          10,
+          12
+        ],
+        [
+          0,
+          1,
+          4,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 3,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1456128
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 1,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 3,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        3
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 3,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1769472
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 2,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 6,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          3,
+          6,
+          9,
+          12
+        ],
+        [
+          0,
+          1,
+          4,
+          7,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 5,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1597440
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 3,
+      "m": 5,
+      "truth": {
+        "p": 7,
+        "a": 6,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          4,
+          8,
+          10,
+          12
+        ],
+        [
+          0,
+          0,
+          4,
+          7,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 3,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1456128
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 4,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 3,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          2,
+          4,
+          6,
+          9,
+          12
+        ],
+        [
+          1,
+          2,
+          4,
+          7,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 7,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1640448
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 5,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 6,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        6
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 2,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1787904
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 6,
+      "m": 4,
+      "truth": {
+        "p": 7,
+        "a": 2,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 6,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1751040
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 7,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 3,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        3
+      ],
+      "curves": [
+        [
+          1,
+          3,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 3,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 2426880
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 8,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 9,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        9
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          5,
+          7,
+          9,
+          11
+        ],
+        [
+          0,
+          1,
+          5,
+          7,
+          9,
+          11
+        ]
+      ],
+      "program": null,
+      "candidates": 2,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1763328
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 9,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 0,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          4,
+          7,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 2,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1677312
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 10,
+      "m": 4,
+      "truth": {
+        "p": 5,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        5,
+        2
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        [
+          1,
+          2,
+          3,
+          6,
+          8,
+          10
+        ]
+      ],
+      "program": null,
+      "candidates": 1,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1972224
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "block",
+      "i": 11,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          2,
+          6,
+          8,
+          10,
+          12
+        ],
+        [
+          0,
+          2,
+          5,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 5,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 2150400
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 0,
+      "m": 2,
+      "truth": {
+        "p": 5,
+        "a": 3,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        5,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 1,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 4,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        5,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 2,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 0,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 3,
+      "m": 5,
+      "truth": {
+        "p": 5,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        5,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 4,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 5,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 2,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        5,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 6,
+      "m": 4,
+      "truth": {
+        "p": 7,
+        "a": 1,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 7,
+      "m": 5,
+      "truth": {
+        "p": 7,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 8,
+      "m": 2,
+      "truth": {
+        "p": 5,
+        "a": 4,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        5,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 9,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 0,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 10,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 1,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 0.8,
+      "kind": "iid",
+      "i": 11,
+      "m": 5,
+      "truth": {
+        "p": 5,
+        "a": 1,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        5,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 0,
+      "m": 2,
+      "truth": {
+        "p": 5,
+        "a": 3,
+        "phase": 0,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          5,
+          7
+        ],
+        "h": 55,
+        "train": 4254,
+        "val": 4400
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 1,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 3,
+        "phase": 0,
+        "g": [
+          15,
+          13
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 3,
+        "g": [
+          15,
+          13
+        ],
+        "h": 239,
+        "train": 4042,
+        "val": 3760
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 2,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 8,
+        "phase": 1,
+        "g": [
+          21,
+          25
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        8
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          21,
+          25
+        ],
+        "h": 807,
+        "train": 5926,
+        "val": 5932
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 3,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 1,
+        "phase": 1,
+        "g": [
+          45,
+          41
+        ]
+      },
+      "clock": false,
+      "exact": false,
+      "lock": [
+        16,
+        1
+      ],
+      "program": null,
+      "reason": "short"
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 4,
+      "m": 2,
+      "truth": {
+        "p": 8,
+        "a": 5,
+        "phase": 0,
+        "g": [
+          7,
+          5
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          7,
+          5
+        ],
+        "h": 59,
+        "train": 5580,
+        "val": 5574
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 5,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 5,
+        "phase": 1,
+        "g": [
+          11,
+          15
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 3,
+        "g": [
+          11,
+          15
+        ],
+        "h": 247,
+        "train": 5034,
+        "val": 5200
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 6,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 8,
+        "phase": 1,
+        "g": [
+          21,
+          23
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        8
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          21,
+          23
+        ],
+        "h": 883,
+        "train": 5902,
+        "val": 5932
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 7,
+      "m": 5,
+      "truth": {
+        "p": 7,
+        "a": 2,
+        "phase": 1,
+        "g": [
+          39,
+          41
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 5,
+        "g": [
+          39,
+          41
+        ],
+        "h": 3731,
+        "train": 5038,
+        "val": 5162
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 8,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 4,
+        "phase": 0,
+        "g": [
+          7,
+          5
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          7,
+          5
+        ],
+        "h": 59,
+        "train": 5306,
+        "val": 5308
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 9,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 2,
+        "phase": 0,
+        "g": [
+          9,
+          11
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 3,
+        "g": [
+          9,
+          11
+        ],
+        "h": 211,
+        "train": 6002,
+        "val": 5952
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 10,
+      "m": 4,
+      "truth": {
+        "p": 7,
+        "a": 2,
+        "phase": 0,
+        "g": [
+          29,
+          31
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 4,
+        "g": [
+          29,
+          31
+        ],
+        "h": 895,
+        "train": 5004,
+        "val": 4598
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 11,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 5,
+        "phase": 0,
+        "g": [
+          59,
+          39
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 5,
+        "g": [
+          59,
+          39
+        ],
+        "h": 3947,
+        "train": 5310,
+        "val": 5214
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 12,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 3,
+        "phase": 0,
+        "g": [
+          7,
+          5
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          7,
+          5
+        ],
+        "h": 59,
+        "train": 5982,
+        "val": 5956
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 13,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 4,
+        "phase": 1,
+        "g": [
+          11,
+          9
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 3,
+        "g": [
+          11,
+          9
+        ],
+        "h": 227,
+        "train": 5938,
+        "val": 5966
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 14,
+      "m": 4,
+      "truth": {
+        "p": 7,
+        "a": 4,
+        "phase": 1,
+        "g": [
+          31,
+          17
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          31,
+          17
+        ],
+        "h": 939,
+        "train": 5110,
+        "val": 4928
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 15,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 8,
+        "phase": 1,
+        "g": [
+          39,
+          37
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        8
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 5,
+        "g": [
+          39,
+          37
+        ],
+        "h": 3779,
+        "train": 5926,
+        "val": 5876
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 16,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 6,
+        "phase": 1,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 2,
+        "g": [
+          5,
+          7
+        ],
+        "h": 55,
+        "train": 5324,
+        "val": 5350
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 17,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 3,
+        "phase": 0,
+        "g": [
+          11,
+          9
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 3,
+        "g": [
+          11,
+          9
+        ],
+        "h": 227,
+        "train": 4566,
+        "val": 4496
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 18,
+      "m": 4,
+      "truth": {
+        "p": 8,
+        "a": 4,
+        "phase": 1,
+        "g": [
+          19,
+          21
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          19,
+          21
+        ],
+        "h": 915,
+        "train": 5498,
+        "val": 5554
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 19,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 0,
+        "phase": 1,
+        "g": [
+          45,
+          37
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 5,
+        "g": [
+          45,
+          37
+        ],
+        "h": 3299,
+        "train": 5444,
+        "val": 5394
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 20,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 4,
+        "phase": 1,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 2,
+        "g": [
+          5,
+          7
+        ],
+        "h": 55,
+        "train": 5434,
+        "val": 5304
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 21,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 1,
+        "phase": 1,
+        "g": [
+          11,
+          9
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 3,
+        "g": [
+          11,
+          9
+        ],
+        "h": 227,
+        "train": 5392,
+        "val": 5274
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 22,
+      "m": 4,
+      "truth": {
+        "p": 5,
+        "a": 2,
+        "phase": 1,
+        "g": [
+          31,
+          27
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          31,
+          27
+        ],
+        "h": 1007,
+        "train": 3370,
+        "val": 3230
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "temporal",
+      "i": 23,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 0,
+        "phase": 1,
+        "g": [
+          43,
+          59
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 5,
+        "g": [
+          43,
+          59
+        ],
+        "h": 3895,
+        "train": 5286,
+        "val": 5070
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 0,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 0,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        0
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          0,
+          1,
+          4,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 8,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1609728
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 1,
+      "m": 3,
+      "truth": {
+        "p": 8,
+        "a": 1,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          4,
+          7,
+          10,
+          12
+        ],
+        [
+          0,
+          0,
+          4,
+          7,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 1,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1456128
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 2,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 5,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          4,
+          8,
+          10,
+          12
+        ],
+        [
+          0,
+          0,
+          4,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 3,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1456128
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 3,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 10,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        10
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          6,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          3,
+          6,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 5,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 2279424
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 4,
+      "m": 2,
+      "truth": {
+        "p": 8,
+        "a": 0,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        0
+      ],
+      "curves": [
+        [
+          1,
+          3,
+          6,
+          8,
+          10,
+          12
+        ],
+        [
+          0,
+          2,
+          5,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 9,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 2162688
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 5,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 1,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11
+        ],
+        [
+          1,
+          2,
+          4,
+          7,
+          9,
+          11
+        ]
+      ],
+      "program": null,
+      "candidates": 1,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1935360
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 6,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 6,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 4,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 2002944
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 7,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 6,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        6
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 3,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 2273280
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 8,
+      "m": 2,
+      "truth": {
+        "p": 8,
+        "a": 1,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        1
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          4,
+          7,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          4,
+          7,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 3,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1646592
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 9,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 6,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          4,
+          8,
+          10,
+          12
+        ],
+        [
+          0,
+          0,
+          4,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 3,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1456128
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 10,
+      "m": 4,
+      "truth": {
+        "p": 7,
+        "a": 0,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          9,
+          11
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1775616
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "block",
+      "i": 11,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 1,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          4,
+          7,
+          10,
+          12
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          9,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 3,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1591296
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 0,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 6,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 1,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 1,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 2,
+      "m": 4,
+      "truth": {
+        "p": 8,
+        "a": 4,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 3,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 1,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 4,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 0,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 5,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 4,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 6,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 0,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 7,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 8,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 10,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        10
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 9,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 3,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 10,
+      "m": 4,
+      "truth": {
+        "p": 8,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.2,
+      "kind": "iid",
+      "i": 11,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 4,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 0,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 1,
+        "phase": 0,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          5,
+          7
+        ],
+        "h": 55,
+        "train": 3564,
+        "val": 3720
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 1,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 1,
+        "phase": 0,
+        "g": [
+          13,
+          11
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 3,
+        "g": [
+          13,
+          11
+        ],
+        "h": 219,
+        "train": 4836,
+        "val": 5018
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 2,
+      "m": 4,
+      "truth": {
+        "p": 8,
+        "a": 2,
+        "phase": 1,
+        "g": [
+          17,
+          21
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          17,
+          21
+        ],
+        "h": 787,
+        "train": 4114,
+        "val": 3948
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 3,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 10,
+        "phase": 0,
+        "g": [
+          37,
+          39
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        10
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 5,
+        "g": [
+          37,
+          39
+        ],
+        "h": 3523,
+        "train": 4528,
+        "val": 4778
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 4,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 5,
+        "phase": 1,
+        "g": [
+          7,
+          5
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 2,
+        "g": [
+          7,
+          5
+        ],
+        "h": 59,
+        "train": 5010,
+        "val": 5124
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 5,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 2,
+        "phase": 0,
+        "g": [
+          11,
+          13
+        ]
+      },
+      "clock": false,
+      "exact": false,
+      "lock": [
+        16,
+        15
+      ],
+      "program": null,
+      "reason": "short"
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 6,
+      "m": 4,
+      "truth": {
+        "p": 5,
+        "a": 1,
+        "phase": 1,
+        "g": [
+          31,
+          29
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          31,
+          29
+        ],
+        "h": 959,
+        "train": 1250,
+        "val": 1232
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 7,
+      "m": 5,
+      "truth": {
+        "p": 7,
+        "a": 6,
+        "phase": 0,
+        "g": [
+          47,
+          61
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 5,
+        "g": [
+          47,
+          61
+        ],
+        "h": 3831,
+        "train": 2124,
+        "val": 2102
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 8,
+      "m": 2,
+      "truth": {
+        "p": 5,
+        "a": 1,
+        "phase": 0,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          5,
+          7
+        ],
+        "h": 55,
+        "train": 2680,
+        "val": 2476
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 9,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 4,
+        "phase": 1,
+        "g": [
+          11,
+          9
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 3,
+        "g": [
+          11,
+          9
+        ],
+        "h": 227,
+        "train": 2532,
+        "val": 2670
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 10,
+      "m": 4,
+      "truth": {
+        "p": 8,
+        "a": 6,
+        "phase": 1,
+        "g": [
+          21,
+          19
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        8,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          21,
+          19
+        ],
+        "h": 867,
+        "train": 3766,
+        "val": 3632
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 11,
+      "m": 5,
+      "truth": {
+        "p": 7,
+        "a": 6,
+        "phase": 1,
+        "g": [
+          41,
+          35
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 5,
+        "g": [
+          41,
+          35
+        ],
+        "h": 3363,
+        "train": 3320,
+        "val": 3252
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 12,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 1,
+        "phase": 0,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": false,
+      "exact": false,
+      "lock": null,
+      "program": null
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 13,
+      "m": 3,
+      "truth": {
+        "p": 8,
+        "a": 0,
+        "phase": 1,
+        "g": [
+          15,
+          11
+        ]
+      },
+      "clock": false,
+      "exact": false,
+      "lock": null,
+      "program": null
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 14,
+      "m": 4,
+      "truth": {
+        "p": 5,
+        "a": 0,
+        "phase": 0,
+        "g": [
+          29,
+          31
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 4,
+        "g": [
+          29,
+          31
+        ],
+        "h": 895,
+        "train": 1202,
+        "val": 1210
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 15,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 10,
+        "phase": 0,
+        "g": [
+          37,
+          43
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        10
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 5,
+        "g": [
+          37,
+          43
+        ],
+        "h": 3475,
+        "train": 4632,
+        "val": 4636
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 16,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 5,
+        "phase": 0,
+        "g": [
+          7,
+          5
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 2,
+        "g": [
+          7,
+          5
+        ],
+        "h": 59,
+        "train": 3476,
+        "val": 3808
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 17,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 1,
+        "phase": 1,
+        "g": [
+          11,
+          15
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 3,
+        "g": [
+          11,
+          15
+        ],
+        "h": 247,
+        "train": 1746,
+        "val": 1814
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 18,
+      "m": 4,
+      "truth": {
+        "p": 5,
+        "a": 2,
+        "phase": 1,
+        "g": [
+          21,
+          17
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          21,
+          17
+        ],
+        "h": 803,
+        "train": 2534,
+        "val": 2622
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 19,
+      "m": 5,
+      "truth": {
+        "p": 5,
+        "a": 2,
+        "phase": 0,
+        "g": [
+          47,
+          41
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 5,
+        "g": [
+          47,
+          41
+        ],
+        "h": 3763,
+        "train": 1360,
+        "val": 1542
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 20,
+      "m": 2,
+      "truth": {
+        "p": 5,
+        "a": 3,
+        "phase": 1,
+        "g": [
+          5,
+          7
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        5,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 2,
+        "g": [
+          5,
+          7
+        ],
+        "h": 55,
+        "train": 2544,
+        "val": 2510
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 227328
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 21,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 10,
+        "phase": 1,
+        "g": [
+          13,
+          15
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        10
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 3,
+        "g": [
+          13,
+          15
+        ],
+        "h": 223,
+        "train": 4614,
+        "val": 4700
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 92160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 22,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 7,
+        "phase": 1,
+        "g": [
+          31,
+          19
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        11,
+        7
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "program": {
+        "phase": 1,
+        "m": 4,
+        "g": [
+          31,
+          19
+        ],
+        "h": 1003,
+        "train": 4306,
+        "val": 4390
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 30720
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "temporal",
+      "i": 23,
+      "m": 5,
+      "truth": {
+        "p": 7,
+        "a": 6,
+        "phase": 0,
+        "g": [
+          49,
+          41
+        ]
+      },
+      "clock": true,
+      "exact": true,
+      "lock": [
+        7,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": {
+        "phase": 0,
+        "m": 5,
+        "g": [
+          49,
+          41
+        ],
+        "h": 3099,
+        "train": 3292,
+        "val": 3324
+      },
+      "candidates": 1,
+      "matched": 1,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 6144
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 0,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 10,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        10
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          4,
+          7,
+          10,
+          12
+        ],
+        [
+          0,
+          0,
+          4,
+          7,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 5,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1456128
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 1,
+      "m": 3,
+      "truth": {
+        "p": 5,
+        "a": 0,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        5,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          0,
+          1,
+          4,
+          7,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 1,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1431552
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 2,
+      "m": 4,
+      "truth": {
+        "p": 5,
+        "a": 4,
+        "phase": 0,
+        "g": null
+      },
+      "clock": false,
+      "exact": false,
+      "lock": null,
+      "program": null
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 3,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        2
+      ],
+      "curves": [
+        [
+          1,
+          3,
+          6,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          3,
+          6,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 1,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 2605056
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 4,
+      "m": 2,
+      "truth": {
+        "p": 5,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        5,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          3,
+          6,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          6,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 5,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1996800
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 5,
+      "m": 3,
+      "truth": {
+        "p": 7,
+        "a": 3,
+        "phase": 0,
+        "g": null
+      },
+      "clock": false,
+      "exact": false,
+      "lock": null,
+      "program": null
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 6,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 6,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        6
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 8,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1787904
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 7,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        2
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          5,
+          7,
+          9,
+          11
+        ],
+        [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11
+        ]
+      ],
+      "program": null,
+      "candidates": 4,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 2205696
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 8,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 0,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          4,
+          8,
+          10,
+          12
+        ],
+        [
+          0,
+          1,
+          4,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 7,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1462272
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 9,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 0,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        0
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          3,
+          6,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 1,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 2021376
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 10,
+      "m": 4,
+      "truth": {
+        "p": 7,
+        "a": 3,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        3
+      ],
+      "curves": [
+        [
+          0,
+          1,
+          4,
+          7,
+          10,
+          12
+        ],
+        [
+          0,
+          2,
+          4,
+          7,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 2,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1468416
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "block",
+      "i": 11,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 7,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        7
+      ],
+      "curves": [
+        [
+          1,
+          2,
+          5,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          10,
+          12
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 1615872
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 0,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 4,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        4
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 1,
+      "m": 3,
+      "truth": {
+        "p": 11,
+        "a": 7,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        7
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 2,
+      "m": 4,
+      "truth": {
+        "p": 7,
+        "a": 5,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 3,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 10,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        10
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 4,
+      "m": 2,
+      "truth": {
+        "p": 11,
+        "a": 8,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        8
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 5,
+      "m": 3,
+      "truth": {
+        "p": 8,
+        "a": 2,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 6,
+      "m": 4,
+      "truth": {
+        "p": 11,
+        "a": 10,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        10
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 7,
+      "m": 5,
+      "truth": {
+        "p": 11,
+        "a": 2,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        11,
+        2
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 8,
+      "m": 2,
+      "truth": {
+        "p": 7,
+        "a": 1,
+        "phase": 0,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        7,
+        1
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 9,
+      "m": 3,
+      "truth": {
+        "p": 8,
+        "a": 6,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        6
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 10,
+      "m": 4,
+      "truth": {
+        "p": 8,
+        "a": 0,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        0
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    },
+    {
+      "sigma": 1.6,
+      "kind": "iid",
+      "i": 11,
+      "m": 5,
+      "truth": {
+        "p": 8,
+        "a": 5,
+        "phase": 1,
+        "g": null
+      },
+      "clock": true,
+      "exact": false,
+      "lock": [
+        8,
+        5
+      ],
+      "curves": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "program": null,
+      "candidates": 0,
+      "matched": 0,
+      "work": {
+        "hist": 73728,
+        "add": 123792,
+        "scan": 10908,
+        "validation": 0
+      }
+    }
+  ],
+  "example": {
+    "sigma": 0.8,
+    "kind": "temporal",
+    "i": 0,
+    "m": 2,
+    "truth": {
+      "p": 8,
+      "a": 2,
+      "phase": 0,
+      "g": [
+        5,
+        7
+      ]
+    },
+    "clock": true,
+    "exact": true,
+    "lock": [
+      8,
+      2
+    ],
+    "curves": [
+      [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "program": {
+      "phase": 0,
+      "m": 2,
+      "g": [
+        5,
+        7
+      ],
+      "h": 55,
+      "train": 6122,
+      "val": 6138
+    },
+    "candidates": 1,
+    "matched": 1,
+    "work": {
+      "hist": 73728,
+      "add": 123792,
+      "scan": 10908,
+      "validation": 227328
+    }
+  },
+  "T": 6144
+}

@@ -1,0 +1,1517 @@
+{
+  "model": "symbol-domain BSC, clock assumed correct; independent validation words; library built by fresh discovery",
+  "audits": [
+    {
+      "n": 5,
+      "masks": 32,
+      "mismatches": 0
+    },
+    {
+      "n": 8,
+      "masks": 256,
+      "mismatches": 0
+    },
+    {
+      "n": 10,
+      "masks": 1024,
+      "mismatches": 0
+    },
+    {
+      "n": 15,
+      "masks": 32768,
+      "mismatches": 0
+    }
+  ],
+  "train": [
+    {
+      "i": 0,
+      "exact": true,
+      "pass": true,
+      "work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2406,
+        "directParity": 275189400,
+        "validationParity": 2400
+      }
+    },
+    {
+      "i": 1,
+      "exact": true,
+      "pass": true,
+      "work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2369,
+        "directParity": 275189400,
+        "validationParity": 2400
+      }
+    },
+    {
+      "i": 2,
+      "exact": true,
+      "pass": true,
+      "work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2207,
+        "directParity": 275189400,
+        "validationParity": 2400
+      }
+    },
+    {
+      "i": 3,
+      "exact": true,
+      "pass": true,
+      "work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2350,
+        "directParity": 275189400,
+        "validationParity": 2400
+      }
+    },
+    {
+      "i": 4,
+      "exact": true,
+      "pass": true,
+      "work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 3114,
+        "directParity": 275189400,
+        "validationParity": 2400
+      }
+    },
+    {
+      "i": 5,
+      "exact": true,
+      "pass": true,
+      "work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2361,
+        "directParity": 275189400,
+        "validationParity": 2400
+      }
+    }
+  ],
+  "summary": [
+    {
+      "q": 0.005,
+      "kind": "repeat",
+      "n": 6,
+      "fresh_exact": 6,
+      "fresh_accept": 6,
+      "library_exact_accepted": 6,
+      "library_accept": 6,
+      "hybrid_exact": 6,
+      "hybrid_accept": 6
+    },
+    {
+      "q": 0.005,
+      "kind": "novel",
+      "n": 6,
+      "fresh_exact": 6,
+      "fresh_accept": 6,
+      "library_exact_accepted": 0,
+      "library_accept": 0,
+      "hybrid_exact": 6,
+      "hybrid_accept": 6
+    },
+    {
+      "q": 0.005,
+      "kind": "iid",
+      "n": 6,
+      "fresh_exact": 0,
+      "fresh_accept": 0,
+      "library_exact_accepted": 0,
+      "library_accept": 0,
+      "hybrid_exact": 0,
+      "hybrid_accept": 0
+    },
+    {
+      "q": 0.03,
+      "kind": "repeat",
+      "n": 6,
+      "fresh_exact": 6,
+      "fresh_accept": 6,
+      "library_exact_accepted": 6,
+      "library_accept": 6,
+      "hybrid_exact": 6,
+      "hybrid_accept": 6
+    },
+    {
+      "q": 0.03,
+      "kind": "novel",
+      "n": 6,
+      "fresh_exact": 6,
+      "fresh_accept": 6,
+      "library_exact_accepted": 0,
+      "library_accept": 0,
+      "hybrid_exact": 6,
+      "hybrid_accept": 6
+    },
+    {
+      "q": 0.03,
+      "kind": "iid",
+      "n": 6,
+      "fresh_exact": 0,
+      "fresh_accept": 0,
+      "library_exact_accepted": 0,
+      "library_accept": 0,
+      "hybrid_exact": 0,
+      "hybrid_accept": 0
+    },
+    {
+      "q": 0.08,
+      "kind": "repeat",
+      "n": 6,
+      "fresh_exact": 6,
+      "fresh_accept": 5,
+      "library_exact_accepted": 3,
+      "library_accept": 3,
+      "hybrid_exact": 5,
+      "hybrid_accept": 5
+    },
+    {
+      "q": 0.08,
+      "kind": "novel",
+      "n": 6,
+      "fresh_exact": 6,
+      "fresh_accept": 6,
+      "library_exact_accepted": 0,
+      "library_accept": 0,
+      "hybrid_exact": 6,
+      "hybrid_accept": 6
+    },
+    {
+      "q": 0.08,
+      "kind": "iid",
+      "n": 6,
+      "fresh_exact": 0,
+      "fresh_accept": 0,
+      "library_exact_accepted": 0,
+      "library_accept": 0,
+      "hybrid_exact": 0,
+      "hybrid_accept": 0
+    }
+  ],
+  "rows": [
+    {
+      "kind": "repeat",
+      "q": 0.005,
+      "i": 0,
+      "phase": 8,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2844,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.005,
+      "i": 1,
+      "phase": 5,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2747,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.005,
+      "i": 2,
+      "phase": 2,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2656,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.005,
+      "i": 3,
+      "phase": 14,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2793,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.005,
+      "i": 4,
+      "phase": 11,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2575,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.005,
+      "i": 5,
+      "phase": 4,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2108,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.005,
+      "i": 0,
+      "phase": 14,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2247,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.005,
+      "i": 1,
+      "phase": 7,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2395,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.005,
+      "i": 2,
+      "phase": 8,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2444,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.005,
+      "i": 3,
+      "phase": 10,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2344,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.005,
+      "i": 4,
+      "phase": 13,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2267,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.005,
+      "i": 5,
+      "phase": 14,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2911,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.005,
+      "i": 0,
+      "phase": 8,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 4,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.005,
+      "i": 1,
+      "phase": 7,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 7,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.005,
+      "i": 2,
+      "phase": 12,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 0,
+        "directParity": 275189400,
+        "validationParity": 0
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.005,
+      "i": 3,
+      "phase": 11,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.005,
+      "i": 4,
+      "phase": 14,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.005,
+      "i": 5,
+      "phase": 11,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.03,
+      "i": 0,
+      "phase": 3,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1733,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.03,
+      "i": 1,
+      "phase": 2,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1934,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.03,
+      "i": 2,
+      "phase": 5,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1603,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.03,
+      "i": 3,
+      "phase": 14,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1937,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.03,
+      "i": 4,
+      "phase": 1,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1575,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.03,
+      "i": 5,
+      "phase": 0,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1537,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.03,
+      "i": 0,
+      "phase": 6,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1659,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.03,
+      "i": 1,
+      "phase": 5,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1737,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.03,
+      "i": 2,
+      "phase": 10,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1744,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.03,
+      "i": 3,
+      "phase": 7,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1777,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.03,
+      "i": 4,
+      "phase": 0,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1633,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.03,
+      "i": 5,
+      "phase": 12,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1643,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.03,
+      "i": 0,
+      "phase": 14,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 9,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.03,
+      "i": 1,
+      "phase": 2,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 11,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.03,
+      "i": 2,
+      "phase": 3,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 7,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.03,
+      "i": 3,
+      "phase": 1,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 7,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.03,
+      "i": 4,
+      "phase": 13,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 5,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.03,
+      "i": 5,
+      "phase": 11,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 6,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.08,
+      "i": 0,
+      "phase": 9,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1491,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.08,
+      "i": 1,
+      "phase": 10,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1478,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.08,
+      "i": 2,
+      "phase": 13,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1430,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.08,
+      "i": 3,
+      "phase": 0,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": true,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1578,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.08,
+      "i": 4,
+      "phase": 12,
+      "fresh_exact": true,
+      "fresh_pass": false,
+      "library_exact": true,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1443,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 2400
+      }
+    },
+    {
+      "kind": "repeat",
+      "q": 0.08,
+      "i": 5,
+      "phase": 12,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": true,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2184,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.08,
+      "i": 0,
+      "phase": 5,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1628,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.08,
+      "i": 1,
+      "phase": 10,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1436,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.08,
+      "i": 2,
+      "phase": 13,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1484,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.08,
+      "i": 3,
+      "phase": 4,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1589,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.08,
+      "i": 4,
+      "phase": 13,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1447,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "novel",
+      "q": 0.08,
+      "i": 5,
+      "phase": 13,
+      "fresh_exact": true,
+      "fresh_pass": true,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": true,
+      "hybrid_accept": true,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1516,
+        "directParity": 275189400,
+        "validationParity": 2400
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.08,
+      "i": 0,
+      "phase": 12,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 1,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.08,
+      "i": 1,
+      "phase": 6,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 2,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.08,
+      "i": 2,
+      "phase": 0,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 4,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.08,
+      "i": 3,
+      "phase": 6,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 4,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.08,
+      "i": 4,
+      "phase": 13,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 12,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    },
+    {
+      "kind": "iid",
+      "q": 0.08,
+      "i": 5,
+      "phase": 3,
+      "fresh_exact": false,
+      "fresh_pass": false,
+      "library_exact": false,
+      "library_pass": false,
+      "hybrid_exact": false,
+      "hybrid_accept": false,
+      "fresh_work": {
+        "hist": 33000,
+        "add": 12975776,
+        "scan": 917298,
+        "closure": 4,
+        "directParity": 275189400,
+        "validationParity": 300
+      },
+      "library_work": {
+        "lookupParity": 216000,
+        "validationParity": 0
+      }
+    }
+  ],
+  "library_size": 6,
+  "example_fresh_work": {
+    "hist": 33000,
+    "add": 12975776,
+    "scan": 917298,
+    "closure": 2844,
+    "directParity": 275189400,
+    "validationParity": 2400
+  },
+  "example_library_work": {
+    "lookupParity": 216000,
+    "validationParity": 2400
+  }
+}
