@@ -46,6 +46,8 @@ python bench/b002_fixed.py     # ~20 s  b002 with margin fix
 python bench/b003_fixed.py     # ~14 min b003 with margin fix
 node   bench/b014_gate.cjs --holdout      # detect changing unknown gate; adaptive representation
 
+node   bench/b016_pilots.cjs --holdout  # sequential coded pilot budgets
+
 python bench/verify_py.py      # ~35 s  seed-listed re-run of the Python benches vs committed rows
 bash   bench/verify_all.sh     # ~20 min everything deterministic, compared to the committed results
 ```

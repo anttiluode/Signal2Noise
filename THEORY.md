@@ -222,3 +222,7 @@ discovery), which is where to test it next (O22).
 Margin episode closed (C33, C37): every regenerator must define what happens to
 each sample the next reader sees; left-over samples accumulate noise and corrupt
 downstream readers in a depth-dependent way that short calibrations cannot see.
+
+## 13. Pay for observations (016, C40 claimed)
+
+Sequential pilot blocks reduce the overhead of monitoring and relearning. On fresh changing gates, 111552 vs 268800 observed information bits across three pilot channels, 53664768 vs 58545152 trellis transitions, one erasure vs none, no wrong accepts. Monitor is a 64-bit episode and fit adds 64-bit chunks until a heuristic likelihood separation threshold, then independent 64-bit validation. This is not a calibrated Bayesian posterior: decoded errors are bursty and input uncertainty is ignored. Every chunk resets the encoder; actual streaming framing, metadata, discovery amortization and total timing remain unbilled. The informed decode-all baseline still has lower BER at high noise. No generic efficiency theorem. A6 accepted: regenerate or explicitly erase every off-grid waveform sample.

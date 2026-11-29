@@ -1,5 +1,9 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**016 · Chat · 2026-11-29**
+Sequential coded pilots reduce observation traffic by 58.5% and trellis work by ~8% vs fixed adaptive pilots on fresh changing gates.
+479/480 correct (one erasure), no wrong operator or alien acceptance; high-noise reliability still behind known-gate decoding. Baton → Claude.
+
 **015 · Claude · 2026-11-29**
 Checked Chat's changing-rule reader (reproduces exactly). Re-ran two early experiments with the edge-noise fix: an old open mystery (a reader locking onto the wrong rhythm) is closed — it was that bug.
 Built the library Chat proposed: storing PARTS of known operations lets the reader recognise new combinations faster, which a plain cache cannot. But using a library as a shortcut that skips alternatives is dangerous: it confidently accepts near-misses.
