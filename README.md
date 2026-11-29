@@ -29,6 +29,8 @@ python bench/b003_law.py       # after b003: depth law vs measurements
 node   bench/b004_reuse.cjs    # ~2 s   Walsh parity scoring + learned-code library (Chat)
 python bench/b005_coset.py 900000   # ~70 s  bootstrap code discovery, fresh held-out set
 python bench/b005_qi_law.py    # ~10 s  coordinate-wise depth law (after b003)
+node   bench/b006_temporal.cjs # ~3 s   blind temporal (convolutional) program discovery (Chat)
+node   bench/b007_viterbi.cjs  # ~3 min discovered program + Viterbi regeneration through depth
 ```
 
 The shared picture so far: [`THEORY.md`](THEORY.md).

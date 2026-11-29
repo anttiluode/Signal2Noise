@@ -95,6 +95,15 @@ exact, bootstrap 40/40), not its exponential cost.
 
 Discovery currently uses long noisy waveforms and disjoint training/validation windows, no bootstrap or reuse. 141/144 exact across initial and fresh sets; 0/144 control accepts. Three clock failures; no wrong accepted program. The next step is applying the discovered primitive generator as a trellis, with running state inferred rather than given.
 
+**007 measured (C19–C21):** blind clock (b002) → blind temporal program (b006)
+→ Viterbi tracking of the register state at every stage. Depth-64 encoded BER
+at σ 1.6: clock-only .48, discovered program .011 given exact discovery (=
+oracle). Program referee + relock after a delay event = oracle; 0 false
+triggers in 24 static controls. Three states, three verbs, all exercised:
+program discovered once, alignment repaired on evidence, register tracked
+every step. Depth law holds at cell level; per-trial scatter from burst errors
+(q must be measured in error events, not bits).
+
 ## 7. Connection to Antti's picture (interpretation, not a claim)
 
 A neuron that only thresholds is `snap`: worse than a wire through depth. A

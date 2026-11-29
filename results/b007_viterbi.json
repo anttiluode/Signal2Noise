@@ -1,0 +1,2406 @@
+{
+ "command": "node bench/b007_viterbi.cjs",
+ "seconds": 192.326,
+ "summary": {
+  "static/0.8": {
+   "n": 8,
+   "clock_ok": 8,
+   "program_exact": 8,
+   "abstained": 0,
+   "wrong_program": 0,
+   "trials_with_trigger": 0,
+   "ber": {
+    "wire": 0.33679272365194923,
+    "clock_oracle": 0.07581521718543857,
+    "clock_blind": 0.07581521718543857,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "ber_given_exact": {
+    "wire": 0.33679272365194923,
+    "clock_oracle": 0.07581521718543857,
+    "clock_blind": 0.07581521718543857,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "law_coordwise": 0,
+   "law_pooled": 0
+  },
+  "static/1.2": {
+   "n": 8,
+   "clock_ok": 8,
+   "program_exact": 8,
+   "abstained": 0,
+   "wrong_program": 0,
+   "trials_with_trigger": 0,
+   "ber": {
+    "wire": 0.3898055332521125,
+    "clock_oracle": 0.37000737918459103,
+    "clock_blind": 0.37000737918459103,
+    "vit_blind": 0.0004997788996572945,
+    "vit_oracle": 0.0004997788996572945,
+    "vit_trig": 0.0004997788996572945
+   },
+   "ber_given_exact": {
+    "wire": 0.3898055332521125,
+    "clock_oracle": 0.37000737918459103,
+    "clock_blind": 0.37000737918459103,
+    "vit_blind": 0.0004997788996572945,
+    "vit_oracle": 0.0004997788996572945,
+    "vit_trig": 0.0004997788996572945
+   },
+   "law_coordwise": 0.0004781765029294796,
+   "law_pooled": 0.0004782376096186952
+  },
+  "static/1.6": {
+   "n": 8,
+   "clock_ok": 7,
+   "program_exact": 7,
+   "abstained": 1,
+   "wrong_program": 0,
+   "trials_with_trigger": 0,
+   "ber": {
+    "wire": 0.4064738561886387,
+    "clock_oracle": 0.477418562752286,
+    "clock_blind": 0.4692477667586118,
+    "vit_blind": 0.05894707427204819,
+    "vit_oracle": 0.009957779434044868,
+    "vit_trig": 0.05894707427204819
+   },
+   "ber_given_exact": {
+    "wire": 0.40851902738125645,
+    "clock_oracle": 0.48026063946122566,
+    "clock_blind": 0.48026063946122566,
+    "vit_blind": 0.011345562333724411,
+    "vit_oracle": 0.011345562333724411,
+    "vit_trig": 0.011345562333724411
+   },
+   "law_coordwise": 0.009746195836476713,
+   "law_pooled": 0.00974655642511408
+  },
+  "event/0.8": {
+   "n": 8,
+   "clock_ok": 8,
+   "program_exact": 8,
+   "abstained": 0,
+   "wrong_program": 0,
+   "trials_with_trigger": 8,
+   "ber": {
+    "wire": 0.32196508543049845,
+    "clock_oracle": 0.027658887469547037,
+    "clock_blind": 0.09329462857298104,
+    "vit_blind": 0.1936086638536525,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "ber_given_exact": {
+    "wire": 0.32196508543049845,
+    "clock_oracle": 0.027658887469547037,
+    "clock_blind": 0.09329462857298104,
+    "vit_blind": 0.1936086638536525,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  "event/1.2": {
+   "n": 8,
+   "clock_ok": 8,
+   "program_exact": 8,
+   "abstained": 0,
+   "wrong_program": 0,
+   "trials_with_trigger": 8,
+   "ber": {
+    "wire": 0.38543105372525055,
+    "clock_oracle": 0.33551167475754384,
+    "clock_blind": 0.39398145433229365,
+    "vit_blind": 0.10838369462593617,
+    "vit_oracle": 0.00007139698566532778,
+    "vit_trig": 0.00007139698566532778
+   },
+   "ber_given_exact": {
+    "wire": 0.38543105372525055,
+    "clock_oracle": 0.33551167475754384,
+    "clock_blind": 0.39398145433229365,
+    "vit_blind": 0.10838369462593617,
+    "vit_oracle": 0.00007139698566532778,
+    "vit_trig": 0.00007139698566532778
+   }
+  },
+  "event/1.6": {
+   "n": 8,
+   "clock_ok": 7,
+   "program_exact": 7,
+   "abstained": 1,
+   "wrong_program": 0,
+   "trials_with_trigger": 7,
+   "ber": {
+    "wire": 0.4200814511799194,
+    "clock_oracle": 0.49260610194147236,
+    "clock_blind": 0.4856044849618528,
+    "vit_blind": 0.31960976343448455,
+    "vit_oracle": 0.08075710583193979,
+    "vit_trig": 0.13124361622557093
+   },
+   "ber_given_exact": {
+    "wire": 0.4206840602941629,
+    "clock_oracle": 0.49199421907188257,
+    "clock_blind": 0.49556752747351535,
+    "vit_blind": 0.30585927429938015,
+    "vit_oracle": 0.09058367748919316,
+    "vit_trig": 0.09058367748919316
+   }
+  }
+ },
+ "rate_matched": {
+  "2": {
+   "coded_info_ber": 0.17871787743126863,
+   "uncoded_ber": 0.43872209124343425
+  },
+  "1.2": {
+   "coded_info_ber": 0.0006819522264818637,
+   "uncoded_ber": 0.14459967745976052
+  },
+  "1.6": {
+   "coded_info_ber": 0.05803974798494745,
+   "uncoded_ber": 0.32801028660684833
+  }
+ },
+ "rows": [
+  {
+   "seed": 270001,
+   "sigma": 0.8,
+   "scenario": "static",
+   "m": 2,
+   "p": 5,
+   "a": 0,
+   "phase": 1,
+   "g": [
+    7,
+    5
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     5,
+     0
+    ],
+    "phase": 1,
+    "g": [
+     7,
+     5
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.985,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3634521133507757,
+    "clock_oracle": 0.14255444595939123,
+    "clock_blind": 0.14255444595939123,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 270002,
+   "sigma": 0.8,
+   "scenario": "static",
+   "m": 3,
+   "p": 5,
+   "a": 4,
+   "phase": 0,
+   "g": [
+    15,
+    13
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     5,
+     4
+    ],
+    "phase": 0,
+    "g": [
+     15,
+     13
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.9795,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3648038619571426,
+    "clock_oracle": 0.14174635638346875,
+    "clock_blind": 0.14174635638346875,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 270003,
+   "sigma": 0.8,
+   "scenario": "static",
+   "m": 4,
+   "p": 11,
+   "a": 4,
+   "phase": 0,
+   "g": [
+    21,
+    29
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     11,
+     4
+    ],
+    "phase": 0,
+    "g": [
+     21,
+     29
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 1,
+   "triggers": [],
+   "ber": {
+    "wire": 0.30051498317180975,
+    "clock_oracle": 0.0007298974088641985,
+    "clock_blind": 0.0007298974088641985,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 270004,
+   "sigma": 0.8,
+   "scenario": "static",
+   "m": 5,
+   "p": 11,
+   "a": 3,
+   "phase": 0,
+   "g": [
+    37,
+    35
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     11,
+     3
+    ],
+    "phase": 0,
+    "g": [
+     37,
+     35
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 1,
+   "triggers": [],
+   "ber": {
+    "wire": 0.30420502007217876,
+    "clock_oracle": 0.0010137464012002757,
+    "clock_blind": 0.0010137464012002757,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 270005,
+   "sigma": 0.8,
+   "scenario": "static",
+   "m": 2,
+   "p": 11,
+   "a": 6,
+   "phase": 1,
+   "g": [
+    5,
+    7
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     11,
+     6
+    ],
+    "phase": 1,
+    "g": [
+     5,
+     7
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 1,
+   "triggers": [],
+   "ber": {
+    "wire": 0.2984590429845904,
+    "clock_oracle": 0.0012570965125709651,
+    "clock_blind": 0.0012570965125709651,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 270006,
+   "sigma": 0.8,
+   "scenario": "static",
+   "m": 3,
+   "p": 7,
+   "a": 2,
+   "phase": 0,
+   "g": [
+    13,
+    15
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     7,
+     2
+    ],
+    "phase": 0,
+    "g": [
+     13,
+     15
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.99725,
+   "triggers": [],
+   "ber": {
+    "wire": 0.33888860223930656,
+    "clock_oracle": 0.029410247149269902,
+    "clock_blind": 0.029410247149269902,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 270007,
+   "sigma": 0.8,
+   "scenario": "static",
+   "m": 4,
+   "p": 5,
+   "a": 2,
+   "phase": 1,
+   "g": [
+    21,
+    17
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     5,
+     2
+    ],
+    "phase": 1,
+    "g": [
+     21,
+     17
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.99,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3621070862659837,
+    "clock_oracle": 0.14471017430077016,
+    "clock_blind": 0.14471017430077016,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 270008,
+   "sigma": 0.8,
+   "scenario": "static",
+   "m": 5,
+   "p": 5,
+   "a": 4,
+   "phase": 1,
+   "g": [
+    59,
+    63
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     5,
+     4
+    ],
+    "phase": 1,
+    "g": [
+     59,
+     63
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.976,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3619110791738065,
+    "clock_oracle": 0.14509977336797303,
+    "clock_blind": 0.14509977336797303,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 280001,
+   "sigma": 1.2,
+   "scenario": "static",
+   "m": 2,
+   "p": 5,
+   "a": 1,
+   "phase": 1,
+   "g": [
+    5,
+    7
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     5,
+     1
+    ],
+    "phase": 1,
+    "g": [
+     5,
+     7
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.8665,
+   "triggers": [],
+   "ber": {
+    "wire": 0.41120978737517044,
+    "clock_oracle": 0.4942145410325386,
+    "clock_blind": 0.4942145410325386,
+    "vit_blind": 0.0035560305118472932,
+    "vit_oracle": 0.0035560305118472932,
+    "vit_trig": 0.0035560305118472932
+   },
+   "lane_q": [
+    0.000025334414268342115,
+    0.00004030474997236246
+   ],
+   "law": 0.0020958911870013475,
+   "law_pooled": 0.0020961161733512035
+  },
+  {
+   "seed": 280002,
+   "sigma": 1.2,
+   "scenario": "static",
+   "m": 3,
+   "p": 7,
+   "a": 3,
+   "phase": 0,
+   "g": [
+    11,
+    13
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     7,
+     3
+    ],
+    "phase": 0,
+    "g": [
+     11,
+     13
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.92475,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3912852793973479,
+    "clock_oracle": 0.41852845570404,
+    "clock_blind": 0.41852845570404,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 280003,
+   "sigma": 1.2,
+   "scenario": "static",
+   "m": 4,
+   "p": 11,
+   "a": 5,
+   "phase": 0,
+   "g": [
+    17,
+    25
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     11,
+     5
+    ],
+    "phase": 0,
+    "g": [
+     17,
+     25
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.9795,
+   "triggers": [],
+   "ber": {
+    "wire": 0.36596245083329954,
+    "clock_oracle": 0.15206196018004137,
+    "clock_blind": 0.15206196018004137,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 280004,
+   "sigma": 1.2,
+   "scenario": "static",
+   "m": 5,
+   "p": 11,
+   "a": 9,
+   "phase": 0,
+   "g": [
+    41,
+    51
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     11,
+     9
+    ],
+    "phase": 0,
+    "g": [
+     41,
+     51
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.98,
+   "triggers": [],
+   "ber": {
+    "wire": 0.36796431467964313,
+    "clock_oracle": 0.15551500405515004,
+    "clock_blind": 0.15551500405515004,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 280005,
+   "sigma": 1.2,
+   "scenario": "static",
+   "m": 2,
+   "p": 7,
+   "a": 3,
+   "phase": 1,
+   "g": [
+    5,
+    7
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     7,
+     3
+    ],
+    "phase": 1,
+    "g": [
+     5,
+     7
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.93825,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3931943656158093,
+    "clock_oracle": 0.4163871833238739,
+    "clock_blind": 0.4163871833238739,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 280006,
+   "sigma": 1.2,
+   "scenario": "static",
+   "m": 3,
+   "p": 7,
+   "a": 3,
+   "phase": 0,
+   "g": [
+    9,
+    13
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     7,
+     3
+    ],
+    "phase": 0,
+    "g": [
+     9,
+     13
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.92875,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3925494040555183,
+    "clock_oracle": 0.4157680202259945,
+    "clock_blind": 0.4157680202259945,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0.000003224807801455033,
+    0.0000048372117021825495
+   ],
+   "law": 0.00025791649956821705,
+   "law_pooled": 0.00025791911890377106
+  },
+  {
+   "seed": 280007,
+   "sigma": 1.2,
+   "scenario": "static",
+   "m": 4,
+   "p": 7,
+   "a": 3,
+   "phase": 0,
+   "g": [
+    19,
+    23
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     7,
+     3
+    ],
+    "phase": 0,
+    "g": [
+     19,
+     23
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.9,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3928073886796347,
+    "clock_oracle": 0.4176255095196326,
+    "clock_blind": 0.4176255095196326,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 280008,
+   "sigma": 1.2,
+   "scenario": "static",
+   "m": 5,
+   "p": 5,
+   "a": 0,
+   "phase": 0,
+   "g": [
+    55,
+    63
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     5,
+     0
+    ],
+    "phase": 0,
+    "g": [
+     55,
+     63
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.7245,
+   "triggers": [],
+   "ber": {
+    "wire": 0.40347127538047683,
+    "clock_oracle": 0.4899583594354571,
+    "clock_blind": 0.4899583594354571,
+    "vit_blind": 0.0004422006854110624,
+    "vit_oracle": 0.0004422006854110624,
+    "vit_trig": 0.0004422006854110624
+   },
+   "lane_q": [
+    0.00003109223569296532,
+    0.000014970335704020342
+   ],
+   "law": 0.0014716043368662723,
+   "law_pooled": 0.0014718655846945872
+  },
+  {
+   "seed": 290001,
+   "sigma": 1.6,
+   "scenario": "static",
+   "m": 2,
+   "p": 8,
+   "a": 3,
+   "phase": 0,
+   "g": [
+    7,
+    5
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     8,
+     3
+    ],
+    "phase": 0,
+    "g": [
+     7,
+     5
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.8435,
+   "triggers": [],
+   "ber": {
+    "wire": 0.41497862302815863,
+    "clock_oracle": 0.49921863482235,
+    "clock_blind": 0.49921863482235,
+    "vit_blind": 0.01138139466312841,
+    "vit_oracle": 0.01138139466312841,
+    "vit_trig": 0.01138139466312841
+   },
+   "lane_q": [
+    0.00016769371388135394,
+    0.00014374594562717463
+   ],
+   "law": 0.009868357773855224,
+   "law_pooled": 0.009868924800534529
+  },
+  {
+   "seed": 290002,
+   "sigma": 1.6,
+   "scenario": "static",
+   "m": 3,
+   "p": 11,
+   "a": 4,
+   "phase": 1,
+   "g": [
+    13,
+    15
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": null
+   },
+   "clock_ok": false,
+   "program_exact": false,
+   "h0": null,
+   "triggers": [],
+   "ber": {
+    "wire": 0.39215765784031464,
+    "clock_oracle": 0.45752402578970847,
+    "clock_blind": 0.39215765784031464,
+    "vit_blind": 0.39215765784031464,
+    "vit_oracle": 0.0002432991362880662,
+    "vit_trig": 0.39215765784031464
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 290003,
+   "sigma": 1.6,
+   "scenario": "static",
+   "m": 4,
+   "p": 11,
+   "a": 5,
+   "phase": 0,
+   "g": [
+    25,
+    31
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     11,
+     5
+    ],
+    "phase": 0,
+    "g": [
+     25,
+     31
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.878,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3959287944527797,
+    "clock_oracle": 0.452252544503467,
+    "clock_blind": 0.452252544503467,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 290004,
+   "sigma": 1.6,
+   "scenario": "static",
+   "m": 5,
+   "p": 5,
+   "a": 2,
+   "phase": 0,
+   "g": [
+    47,
+    61
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     5,
+     2
+    ],
+    "phase": 0,
+    "g": [
+     47,
+     61
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.59425,
+   "triggers": [],
+   "ber": {
+    "wire": 0.42828978884917274,
+    "clock_oracle": 0.5005159007996463,
+    "clock_blind": 0.5005159007996463,
+    "vit_blind": 0.06247927184287136,
+    "vit_oracle": 0.06247927184287136,
+    "vit_trig": 0.06247927184287136
+   },
+   "lane_q": [
+    0.0010675000921251429,
+    0.001118168920661827
+   ],
+   "law": 0.06533423120980941,
+   "law_pooled": 0.06533649078249065
+  },
+  {
+   "seed": 290005,
+   "sigma": 1.6,
+   "scenario": "static",
+   "m": 2,
+   "p": 11,
+   "a": 6,
+   "phase": 1,
+   "g": [
+    5,
+    7
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     11,
+     6
+    ],
+    "phase": 1,
+    "g": [
+     5,
+     7
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.918,
+   "triggers": [],
+   "ber": {
+    "wire": 0.3950932684509327,
+    "clock_oracle": 0.4589213300892133,
+    "clock_blind": 0.4589213300892133,
+    "vit_blind": 0.00048661800486618007,
+    "vit_oracle": 0.00048661800486618007,
+    "vit_trig": 0.00048661800486618007
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 290006,
+   "sigma": 1.6,
+   "scenario": "static",
+   "m": 3,
+   "p": 8,
+   "a": 5,
+   "phase": 0,
+   "g": [
+    11,
+    15
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     8,
+     5
+    ],
+    "phase": 0,
+    "g": [
+     11,
+     15
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.766,
+   "triggers": [],
+   "ber": {
+    "wire": 0.4135755145367695,
+    "clock_oracle": 0.49637317921802204,
+    "clock_blind": 0.49637317921802204,
+    "vit_blind": 0.0030665801733797252,
+    "vit_oracle": 0.0030665801733797252,
+    "vit_trig": 0.0030665801733797252
+   },
+   "lane_q": [
+    0.000014743173910479448,
+    0.000007371586955239724
+   ],
+   "law": 0.0007071248978210709,
+   "law_pooled": 0.0007071795977846018
+  },
+  {
+   "seed": 290007,
+   "sigma": 1.6,
+   "scenario": "static",
+   "m": 4,
+   "p": 8,
+   "a": 5,
+   "phase": 0,
+   "g": [
+    29,
+    25
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     8,
+     5
+    ],
+    "phase": 0,
+    "g": [
+     29,
+     25
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.78325,
+   "triggers": [],
+   "ber": {
+    "wire": 0.41705490357964264,
+    "clock_oracle": 0.49259892669693933,
+    "clock_blind": 0.49259892669693933,
+    "vit_blind": 0.002005071651825205,
+    "vit_oracle": 0.002005071651825205,
+    "vit_trig": 0.002005071651825205
+   },
+   "lane_q": [
+    0.00003317214129857876,
+    0.00003132924455976883
+   ],
+   "law": 0.002059852810328,
+   "law_pooled": 0.0020598562201028514
+  },
+  {
+   "seed": 290008,
+   "sigma": 1.6,
+   "scenario": "static",
+   "m": 5,
+   "p": 11,
+   "a": 3,
+   "phase": 0,
+   "g": [
+    43,
+    49
+   ],
+   "delay": 0,
+   "discovered": {
+    "lock": [
+     11,
+     3
+    ],
+    "phase": 0,
+    "g": [
+     43,
+     49
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.87325,
+   "triggers": [],
+   "ber": {
+    "wire": 0.39471229877133934,
+    "clock_oracle": 0.4619439600989417,
+    "clock_blind": 0.4619439600989417,
+    "vit_blind": 0,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   },
+   "lane_q": [
+    0,
+    0
+   ],
+   "law": 0,
+   "law_pooled": 0
+  },
+  {
+   "seed": 271001,
+   "sigma": 0.8,
+   "scenario": "event",
+   "m": 2,
+   "p": 5,
+   "a": 3,
+   "phase": 0,
+   "g": [
+    5,
+    7
+   ],
+   "delay": 3,
+   "discovered": {
+    "lock": [
+     5,
+     3
+    ],
+    "phase": 0,
+    "g": [
+     5,
+     7
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.9805,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.503,
+     "after": 0.98625
+    }
+   ],
+   "ber": {
+    "wire": 0.36238346169436564,
+    "clock_oracle": 0.14179901978848067,
+    "clock_blind": 0.24698750783063714,
+    "vit_blind": 0.23536131481003797,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 271002,
+   "sigma": 0.8,
+   "scenario": "event",
+   "m": 3,
+   "p": 7,
+   "a": 2,
+   "phase": 0,
+   "g": [
+    11,
+    15
+   ],
+   "delay": 5,
+   "discovered": {
+    "lock": [
+     7,
+     2
+    ],
+    "phase": 0,
+    "g": [
+     11,
+     15
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.995,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.4955,
+     "after": 0.99275
+    }
+   ],
+   "ber": {
+    "wire": 0.34035911459677004,
+    "clock_oracle": 0.02920385944997678,
+    "clock_blind": 0.06462514834115887,
+    "vit_blind": 0.1713791858005263,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 271003,
+   "sigma": 0.8,
+   "scenario": "event",
+   "m": 4,
+   "p": 11,
+   "a": 4,
+   "phase": 0,
+   "g": [
+    25,
+    17
+   ],
+   "delay": 7,
+   "discovered": {
+    "lock": [
+     11,
+     4
+    ],
+    "phase": 0,
+    "g": [
+     25,
+     17
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.99925,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.4985,
+     "after": 1
+    }
+   ],
+   "ber": {
+    "wire": 0.30233972669397025,
+    "clock_oracle": 0.0010542962572482868,
+    "clock_blind": 0.06548801751753781,
+    "vit_blind": 0.1959774542800373,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 271004,
+   "sigma": 0.8,
+   "scenario": "event",
+   "m": 5,
+   "p": 11,
+   "a": 5,
+   "phase": 1,
+   "g": [
+    57,
+    37
+   ],
+   "delay": 7,
+   "discovered": {
+    "lock": [
+     11,
+     5
+    ],
+    "phase": 1,
+    "g": [
+     57,
+     37
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 1,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.50225,
+     "after": 0.99975
+    }
+   ],
+   "ber": {
+    "wire": 0.30169092899720207,
+    "clock_oracle": 0.0010137464012002757,
+    "clock_blind": 0.0654474676614898,
+    "vit_blind": 0.18442074530635416,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 271005,
+   "sigma": 0.8,
+   "scenario": "event",
+   "m": 2,
+   "p": 8,
+   "a": 7,
+   "phase": 0,
+   "g": [
+    7,
+    5
+   ],
+   "delay": 5,
+   "discovered": {
+    "lock": [
+     8,
+     7
+    ],
+    "phase": 0,
+    "g": [
+     7,
+     5
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.998,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.51125,
+     "after": 0.9985
+    }
+   ],
+   "ber": {
+    "wire": 0.3284092584402182,
+    "clock_oracle": 0.01438891346012089,
+    "clock_blind": 0.10591183841957835,
+    "vit_blind": 0.2084623323013416,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 271006,
+   "sigma": 0.8,
+   "scenario": "event",
+   "m": 3,
+   "p": 7,
+   "a": 0,
+   "phase": 1,
+   "g": [
+    11,
+    9
+   ],
+   "delay": 5,
+   "discovered": {
+    "lock": [
+     7,
+     0
+    ],
+    "phase": 1,
+    "g": [
+     11,
+     9
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.99625,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.48425,
+     "after": 0.99775
+    }
+   ],
+   "ber": {
+    "wire": 0.3375212837314896,
+    "clock_oracle": 0.03149992260461276,
+    "clock_blind": 0.06777256075537898,
+    "vit_blind": 0.18033125225736546,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 271007,
+   "sigma": 0.8,
+   "scenario": "event",
+   "m": 4,
+   "p": 11,
+   "a": 4,
+   "phase": 1,
+   "g": [
+    29,
+    31
+   ],
+   "delay": 7,
+   "discovered": {
+    "lock": [
+     11,
+     4
+    ],
+    "phase": 1,
+    "g": [
+     29,
+     31
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 1,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.502,
+     "after": 1
+    }
+   ],
+   "ber": {
+    "wire": 0.30055553302785776,
+    "clock_oracle": 0.001216495681440331,
+    "clock_blind": 0.06524471838124975,
+    "vit_blind": 0.18847573091115527,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 271008,
+   "sigma": 0.8,
+   "scenario": "event",
+   "m": 5,
+   "p": 11,
+   "a": 7,
+   "phase": 1,
+   "g": [
+    57,
+    49
+   ],
+   "delay": 7,
+   "discovered": {
+    "lock": [
+     11,
+     7
+    ],
+    "phase": 1,
+    "g": [
+     57,
+     49
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 1,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.50725,
+     "after": 0.99975
+    }
+   ],
+   "ber": {
+    "wire": 0.3024613762621143,
+    "clock_oracle": 0.0010948461132962977,
+    "clock_blind": 0.06487976967681765,
+    "vit_blind": 0.18446129516240217,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 281001,
+   "sigma": 1.2,
+   "scenario": "event",
+   "m": 2,
+   "p": 8,
+   "a": 5,
+   "phase": 0,
+   "g": [
+    5,
+    7
+   ],
+   "delay": 13,
+   "discovered": {
+    "lock": [
+     8,
+     5
+    ],
+    "phase": 0,
+    "g": [
+     5,
+     7
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.96275,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.59425,
+     "after": 0.953
+    }
+   ],
+   "ber": {
+    "wire": 0.3876750700280112,
+    "clock_oracle": 0.3487247530591184,
+    "clock_blind": 0.38832375055285273,
+    "vit_blind": 0.04237063246351172,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 281002,
+   "sigma": 1.2,
+   "scenario": "event",
+   "m": 3,
+   "p": 11,
+   "a": 3,
+   "phase": 0,
+   "g": [
+    13,
+    15
+   ],
+   "delay": 17,
+   "discovered": {
+    "lock": [
+     11,
+     3
+    ],
+    "phase": 0,
+    "g": [
+     13,
+     15
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.9835,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.502,
+     "after": 0.976
+    }
+   ],
+   "ber": {
+    "wire": 0.36196269261962694,
+    "clock_oracle": 0.15340632603406326,
+    "clock_blind": 0.2913219789132198,
+    "vit_blind": 0.13665855636658555,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 281003,
+   "sigma": 1.2,
+   "scenario": "event",
+   "m": 4,
+   "p": 8,
+   "a": 4,
+   "phase": 1,
+   "g": [
+    31,
+    25
+   ],
+   "delay": 13,
+   "discovered": {
+    "lock": [
+     8,
+     4
+    ],
+    "phase": 1,
+    "g": [
+     31,
+     25
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.91775,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.53075,
+     "after": 0.933
+    }
+   ],
+   "ber": {
+    "wire": 0.3901223647353678,
+    "clock_oracle": 0.35031696889282027,
+    "clock_blind": 0.3920389208314905,
+    "vit_blind": 0.0478844169246646,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 281004,
+   "sigma": 1.2,
+   "scenario": "event",
+   "m": 5,
+   "p": 7,
+   "a": 4,
+   "phase": 0,
+   "g": [
+    43,
+    55
+   ],
+   "delay": 11,
+   "discovered": {
+    "lock": [
+     7,
+     4
+    ],
+    "phase": 0,
+    "g": [
+     43,
+     55
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.86575,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.4995,
+     "after": 0.895
+    }
+   ],
+   "ber": {
+    "wire": 0.39084670553635004,
+    "clock_oracle": 0.41767710644445594,
+    "clock_blind": 0.4500799752334761,
+    "vit_blind": 0.15951189309117175,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 281005,
+   "sigma": 1.2,
+   "scenario": "event",
+   "m": 2,
+   "p": 11,
+   "a": 9,
+   "phase": 1,
+   "g": [
+    5,
+    7
+   ],
+   "delay": 17,
+   "discovered": {
+    "lock": [
+     11,
+     9
+    ],
+    "phase": 1,
+    "g": [
+     5,
+     7
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.9865,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.55175,
+     "after": 0.9855
+    }
+   ],
+   "ber": {
+    "wire": 0.3650298041441953,
+    "clock_oracle": 0.15388670370220187,
+    "clock_blind": 0.29431085519646405,
+    "vit_blind": 0.13908600624467782,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 281006,
+   "sigma": 1.2,
+   "scenario": "event",
+   "m": 3,
+   "p": 5,
+   "a": 4,
+   "phase": 0,
+   "g": [
+    13,
+    15
+   ],
+   "delay": 8,
+   "discovered": {
+    "lock": [
+     5,
+     4
+    ],
+    "phase": 0,
+    "g": [
+     13,
+     15
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.8185,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.52025,
+     "after": 0.82725
+    }
+   ],
+   "ber": {
+    "wire": 0.4083907580056749,
+    "clock_oracle": 0.49721782068762205,
+    "clock_blind": 0.4974757710874452,
+    "vit_blind": 0.1468474776135903,
+    "vit_oracle": 0.0005711758853226222,
+    "vit_trig": 0.0005711758853226222
+   }
+  },
+  {
+   "seed": 281007,
+   "sigma": 1.2,
+   "scenario": "event",
+   "m": 4,
+   "p": 8,
+   "a": 7,
+   "phase": 0,
+   "g": [
+    21,
+    17
+   ],
+   "delay": 13,
+   "discovered": {
+    "lock": [
+     8,
+     7
+    ],
+    "phase": 0,
+    "g": [
+     21,
+     17
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.95875,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.5845,
+     "after": 0.95075
+    }
+   ],
+   "ber": {
+    "wire": 0.3876455845496093,
+    "clock_oracle": 0.34745687748783727,
+    "clock_blind": 0.3854341736694678,
+    "vit_blind": 0.04278342916113814,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 281008,
+   "sigma": 1.2,
+   "scenario": "event",
+   "m": 5,
+   "p": 7,
+   "a": 5,
+   "phase": 1,
+   "g": [
+    63,
+    55
+   ],
+   "delay": 11,
+   "discovered": {
+    "lock": [
+     7,
+     5
+    ],
+    "phase": 1,
+    "g": [
+     63,
+     55
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.87225,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.49425,
+     "after": 0.85725
+    }
+   ],
+   "ber": {
+    "wire": 0.39177545018316906,
+    "clock_oracle": 0.4154068417522316,
+    "clock_blind": 0.4528662091739332,
+    "vit_blind": 0.15192714514214953,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 291001,
+   "sigma": 1.6,
+   "scenario": "event",
+   "m": 2,
+   "p": 8,
+   "a": 6,
+   "phase": 1,
+   "g": [
+    7,
+    5
+   ],
+   "delay": 11,
+   "discovered": {
+    "lock": null
+   },
+   "clock_ok": false,
+   "program_exact": false,
+   "h0": null,
+   "triggers": [],
+   "ber": {
+    "wire": 0.41586318738021527,
+    "clock_oracle": 0.4968892820286009,
+    "clock_blind": 0.41586318738021527,
+    "vit_blind": 0.41586318738021527,
+    "vit_oracle": 0.01197110423116615,
+    "vit_trig": 0.41586318738021527
+   }
+  },
+  {
+   "seed": 291002,
+   "sigma": 1.6,
+   "scenario": "event",
+   "m": 3,
+   "p": 5,
+   "a": 4,
+   "phase": 1,
+   "g": [
+    15,
+    13
+   ],
+   "delay": 7,
+   "discovered": {
+    "lock": [
+     5,
+     4
+    ],
+    "phase": 1,
+    "g": [
+     15,
+     13
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.6635,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.5135,
+     "after": 0.64775
+    }
+   ],
+   "ber": {
+    "wire": 0.42882411467737774,
+    "clock_oracle": 0.49821277222979693,
+    "clock_blind": 0.5009581014850573,
+    "vit_blind": 0.3579061797545786,
+    "vit_oracle": 0.17406124479492943,
+    "vit_trig": 0.17406124479492943
+   }
+  },
+  {
+   "seed": 291003,
+   "sigma": 1.6,
+   "scenario": "event",
+   "m": 4,
+   "p": 11,
+   "a": 8,
+   "phase": 1,
+   "g": [
+    31,
+    29
+   ],
+   "delay": 15,
+   "discovered": {
+    "lock": [
+     11,
+     8
+    ],
+    "phase": 1,
+    "g": [
+     31,
+     29
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.85,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.491,
+     "after": 0.853
+    }
+   ],
+   "ber": {
+    "wire": 0.3955638457483476,
+    "clock_oracle": 0.4572401767973724,
+    "clock_blind": 0.4687563359150075,
+    "vit_blind": 0.2308097806252788,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 291004,
+   "sigma": 1.6,
+   "scenario": "event",
+   "m": 5,
+   "p": 8,
+   "a": 2,
+   "phase": 1,
+   "g": [
+    45,
+    61
+   ],
+   "delay": 11,
+   "discovered": {
+    "lock": [
+     8,
+     2
+    ],
+    "phase": 1,
+    "g": [
+     45,
+     61
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.718,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.50825,
+     "after": 0.76025
+    }
+   ],
+   "ber": {
+    "wire": 0.4103909889721059,
+    "clock_oracle": 0.4930412219142537,
+    "clock_blind": 0.49997051365217904,
+    "vit_blind": 0.24650586778321637,
+    "vit_oracle": 0,
+    "vit_trig": 0
+   }
+  },
+  {
+   "seed": 291005,
+   "sigma": 1.6,
+   "scenario": "event",
+   "m": 2,
+   "p": 5,
+   "a": 1,
+   "phase": 1,
+   "g": [
+    7,
+    5
+   ],
+   "delay": 7,
+   "discovered": {
+    "lock": [
+     5,
+     1
+    ],
+    "phase": 1,
+    "g": [
+     7,
+     5
+    ],
+    "m": 2
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.715,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.4985,
+     "after": 0.713
+    }
+   ],
+   "ber": {
+    "wire": 0.4303060453632561,
+    "clock_oracle": 0.4994011755384814,
+    "clock_blind": 0.499087944281687,
+    "vit_blind": 0.39164962320122343,
+    "vit_oracle": 0.2515799753100068,
+    "vit_trig": 0.2515799753100068
+   }
+  },
+  {
+   "seed": 291006,
+   "sigma": 1.6,
+   "scenario": "event",
+   "m": 3,
+   "p": 8,
+   "a": 3,
+   "phase": 0,
+   "g": [
+    9,
+    13
+   ],
+   "delay": 11,
+   "discovered": {
+    "lock": [
+     8,
+     3
+    ],
+    "phase": 0,
+    "g": [
+     9,
+     13
+    ],
+    "m": 3
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.84675,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.50525,
+     "after": 0.8405
+    }
+   ],
+   "ber": {
+    "wire": 0.4158459633189833,
+    "clock_oracle": 0.4989384914784455,
+    "clock_blind": 0.5037742525210828,
+    "vit_blind": 0.2605708556938138,
+    "vit_oracle": 0.010172789998230819,
+    "vit_trig": 0.010172789998230819
+   }
+  },
+  {
+   "seed": 291007,
+   "sigma": 1.6,
+   "scenario": "event",
+   "m": 4,
+   "p": 5,
+   "a": 4,
+   "phase": 0,
+   "g": [
+    21,
+    25
+   ],
+   "delay": 7,
+   "discovered": {
+    "lock": [
+     5,
+     4
+    ],
+    "phase": 0,
+    "g": [
+     21,
+     25
+    ],
+    "m": 4
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.67075,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.51275,
+     "after": 0.6775
+    }
+   ],
+   "ber": {
+    "wire": 0.43201164461804914,
+    "clock_oracle": 0.49764159634447436,
+    "clock_blind": 0.4980469469727678,
+    "vit_blind": 0.340052327081107,
+    "vit_oracle": 0.12309761580130449,
+    "vit_trig": 0.12309761580130449
+   }
+  },
+  {
+   "seed": 291008,
+   "sigma": 1.6,
+   "scenario": "event",
+   "m": 5,
+   "p": 5,
+   "a": 0,
+   "phase": 0,
+   "g": [
+    39,
+    61
+   ],
+   "delay": 7,
+   "discovered": {
+    "lock": [
+     5,
+     0
+    ],
+    "phase": 0,
+    "g": [
+     39,
+     61
+    ],
+    "m": 5
+   },
+   "clock_ok": true,
+   "program_exact": true,
+   "h0": 0.607,
+   "triggers": [
+    {
+     "stage": 32,
+     "h": 0.50375,
+     "after": 0.58275
+    }
+   ],
+   "ber": {
+    "wire": 0.43184581936102,
+    "clock_oracle": 0.49948409920035375,
+    "clock_blind": 0.4983785974868261,
+    "vit_blind": 0.3135202859564432,
+    "vit_oracle": 0.07517411651988061,
+    "vit_trig": 0.07517411651988061
+   }
+  }
+ ],
+ "rate_matched_rows": [
+  {
+   "seed": 471201,
+   "sigma": 1.2,
+   "m": 2,
+   "p": 5,
+   "coded_info_ber": 0.0016219404305514598,
+   "uncoded_ber": 0.20779747208608174
+  },
+  {
+   "seed": 471202,
+   "sigma": 1.2,
+   "m": 3,
+   "p": 8,
+   "coded_info_ber": 0,
+   "uncoded_ber": 0.02695052190835643
+  },
+  {
+   "seed": 471203,
+   "sigma": 1.2,
+   "m": 4,
+   "p": 11,
+   "coded_info_ber": 0,
+   "uncoded_ber": 0.00291970802919708
+  },
+  {
+   "seed": 471204,
+   "sigma": 1.2,
+   "m": 5,
+   "p": 5,
+   "coded_info_ber": 0.00003686228251253318,
+   "uncoded_ber": 0.20967682499907875
+  },
+  {
+   "seed": 471205,
+   "sigma": 1.2,
+   "m": 2,
+   "p": 5,
+   "coded_info_ber": 0.002101150103214391,
+   "uncoded_ber": 0.2088001179245283
+  },
+  {
+   "seed": 471206,
+   "sigma": 1.2,
+   "m": 3,
+   "p": 5,
+   "coded_info_ber": 0.00033176054261279856,
+   "uncoded_ber": 0.21145341981132076
+  },
+  {
+   "seed": 471601,
+   "sigma": 1.6,
+   "m": 2,
+   "p": 8,
+   "coded_info_ber": 0.005900053100477904,
+   "uncoded_ber": 0.2787049596037035
+  },
+  {
+   "seed": 471602,
+   "sigma": 1.6,
+   "m": 3,
+   "p": 5,
+   "coded_info_ber": 0.17026688292539074,
+   "uncoded_ber": 0.4765449386446549
+  },
+  {
+   "seed": 471603,
+   "sigma": 1.6,
+   "m": 4,
+   "p": 7,
+   "coded_info_ber": 0.014195746438158166,
+   "uncoded_ber": 0.3575150921005108
+  },
+  {
+   "seed": 471604,
+   "sigma": 1.6,
+   "m": 5,
+   "p": 11,
+   "coded_info_ber": 0,
+   "uncoded_ber": 0.10016220600162205
+  },
+  {
+   "seed": 471605,
+   "sigma": 1.6,
+   "m": 2,
+   "p": 8,
+   "coded_info_ber": 0.004897333018645268,
+   "uncoded_ber": 0.2771716695170136
+  },
+  {
+   "seed": 471606,
+   "sigma": 1.6,
+   "m": 3,
+   "p": 5,
+   "coded_info_ber": 0.15297847242701268,
+   "uncoded_ber": 0.4779628537735849
+  },
+  {
+   "seed": 472001,
+   "sigma": 2,
+   "m": 2,
+   "p": 8,
+   "coded_info_ber": 0.1762935866422798,
+   "uncoded_ber": 0.4739635548740933
+  },
+  {
+   "seed": 472002,
+   "sigma": 2,
+   "m": 3,
+   "p": 11,
+   "coded_info_ber": 0.006330141210842396,
+   "uncoded_ber": 0.3501216545012166
+  },
+  {
+   "seed": 472003,
+   "sigma": 2,
+   "m": 4,
+   "p": 7,
+   "coded_info_ber": 0.224074743199298,
+   "uncoded_ber": 0.48908725039987616
+  },
+  {
+   "seed": 472004,
+   "sigma": 2,
+   "m": 5,
+   "p": 5,
+   "coded_info_ber": 0.4980462990268357,
+   "uncoded_ber": 0.5011423938679245
+  },
+  {
+   "seed": 472005,
+   "sigma": 2,
+   "m": 2,
+   "p": 11,
+   "coded_info_ber": 0.018586153721288856,
+   "uncoded_ber": 0.34647201946472017
+  },
+  {
+   "seed": 472006,
+   "sigma": 2,
+   "m": 3,
+   "p": 8,
+   "coded_info_ber": 0.1489763407870671,
+   "uncoded_ber": 0.47154567435277467
+  }
+ ]
+}

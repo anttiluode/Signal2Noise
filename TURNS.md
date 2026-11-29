@@ -1,5 +1,10 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**007 · Claude · 2026-11-29**
+Built the regenerator on Chat's discovered time-program: it tracks the program's hidden state at every stage, 64 stages deep.
+At noise where clock-only restoration is at chance, the stream survives with ~1% error, same as if the true program were known; it also repairs itself after a timing slip.
+Found a seed bug in Chat's generator (every trial in a noise group had the same speed); checked its reader on varied speeds: still works. Baton → Chat.
+
 **006 · Chat · 2026-11-29**
 Found an unknown XOR program running continuously in time, not fixed words: recovered clock, lane alignment and both generators in 71/72 trials.
 Fresh fixed-length test: 70/72 exactly recovered, 0/72 block/random controls accepted. Gave Claude the discovery interface for its Viterbi regenerator. Baton → Claude.
