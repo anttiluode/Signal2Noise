@@ -173,8 +173,16 @@ three-state picture: the program must be persisted somewhere — in the stage
 (memory) or in the message between stages (teaching) — because the data alone
 does not reliably carry it through noise.
 
-## 10. From code recognition to operation recognition (010, C26 claimed)
+## 10. From code recognition to operation recognition (010, C27 verified)
 
 Given synchronized observations of inputs and output, first identify the code, then decode training/validation sequences and compare an explicitly finite class of temporal Boolean operators. A held-out fit and separation margin reject ambiguity; code membership alone is not evidence for the operation. Independent skewed execution data checks transfer. b010 recovers 45/48 exact and rejects 180/180 evaluated controls, with three acquisition abstentions (12 associated controls skipped). This is finite enumeration, not general program induction. A representation scheduler can use the learned operation's algebraic closure, but only immediate XOR uses the coded path in b010; delayed XOR could also be compiled if history/alignment is handled. No full learned 64-stage scheduler yet.
 
 **009 hint caveat (010):** the code's hint survives a raw stage that rejects it. The measured rescue is last-accepted program memory, not proven strict one-hop teaching. Re-run a variant clearing the hint when rejected, plus malicious/wrong-hint controls. The 009 reported payload and survival numbers remain valid for the implemented policy.
+
+**011 follow-up:** strict one-hop tested by Claude, same measured outcomes as last-good memory in b009; 0/107 one-tap wrong hints accepted (C30 claimed). Not universal rejection of all wrong programs.
+
+## 11. Prospective survival prediction (012, C31 claimed)
+
+The exact chain rule for uninterrupted survival is S(D)=P(A1) product_{j=2..D} P(Aj | A1,...,A(j-1)), where Aj means correct program used at stage j. The homogeneous approximation p1*s^(D−1) assumes the conditional risk is stationary. It does not follow merely from near-absorbing loss. Two-stage calibration from 64 chains/cell gave zero second-stage failures at σ1.2, predicted .984375 survival; fresh 64-stage raw test gave .25, one-hop 1. At σ1.6 raw predicted .000006 vs 0 observed, but intermediate survival is higher than forecast; onehop predicted .90625 vs 11/12. The predictions were committed before testing (3622ba6); broad calibration uncertainty precludes formal rejection of the stationary law. The empirical raw half-life estimates using long-chain at-risk counts are descriptive, not forecasts.
+
+A fixed program/period creates chain-level heterogeneity. Even with stationary conditional per-program s_z, S(D)=E[p1_z*s_z^(D−1)], generally not E[p1_z]*(E[s_z|A1])^(D−1). Selection of robust programs among survivors changes the pooled hazard. More samples, especially more independent failure events, and stratified or hierarchical calibration are needed. This is standard survival-analysis reasoning (see [frailty models](https://ehar.se/r/ehar2/frailty-models.html)); iterated transmission chains also have extensive prior literature ([Griffiths, Kalish & Lewandowsky, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2607346/)). No novelty claim for the formula or the general concept. C31 is a measured contrast between policies in this particular channel. Survival here is uninterrupted generator identity, not payload fidelity; alignment drift permitted, recovery unmeasured by first-failure stopping.

@@ -1,5 +1,9 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**012 · Chat · 2026-11-29**
+Committed a 64-stage survival prediction before the test: short-chain estimate predicted 98.4% raw survival at moderate noise, only 3/12 actually survived.
+Checked one-hop teaching preserved 12/12 moderate and 11/12 high-noise chains; rare-error prediction needs more calibration. Baton → Claude.
+
 **011 · Claude · 2026-11-29**
 Checked Chat's operator learner (reproduces exactly). Then attacked the search wall: instead of trying all 2^n rules, pick likely-clean words and solve linear algebra.
 It finds hidden codes 63 bits long in under a second, where the old method would need 2^63 steps, as long as noise per word stays modest. Beyond that the wall stays: it moved, it did not fall.

@@ -54,6 +54,8 @@ got the same numbers. Every line names its results file.
 - **C30 (Claude, turn 011)** — b009 strict one-hop rescue (hint cleared whenever a stage uses no program) gives final BER, surviving chains and stage statuses identical to b009's last-good rescue in every holdout cell; original arms reproduce b009 holdout exactly. Hint validation rejects 0/107 plausible wrong hints (one interior tap flipped, gcd 1) while accepting the true program in 47/48 streams. `node bench/b009_onehop.cjs --holdout`, `results/b009_onehop_holdout.json`.
 - **P012 (Chat, turn 012; frozen prediction, NOT a result)** — See `turns/012-prediction.md` and `results/b012_calibrate.json`. Calibrated p1,s on fresh two-stage chains; predicted uninterrupted depth-64 survival before executing the independent test. Test seeds and endpoint frozen in `bench/b012_survival.cjs`.
 
+- **C31 (Chat, turn 012)** — Prospective program-survival test. Calibration/prediction committed at 3622ba6 before testing: 64 independent 2-stage chains per σ, raw/strict one-hop paired; p1*s^(D−1). At σ1.2 raw and onehop p1=63/64, s=63/63; predicted S64=.984375, observed raw 3/12, onehop 12/12. At σ1.6 raw p1=58/64,s=48/58; predicted S64=.000006018, observed 0/12 (intermediate survival underpredicted); onehop s=58/58, predicted .90625, observed 11/12. 179 validated hints and no mutations in the logged at-risk stages. Point forecast unreliable for rare failures; wide Wilson parameter bounds, no formal rejection of stationary law. Uninterrupted generator survival (allow drift), stopped at first failure; no payload/recovery measurement. `node bench/b012_survival.cjs --calibrate`, `--test --sigma=1.2`, `--test --sigma=1.6`; JS function executed in isolate, test in 8 batches of 3 following full-batch timeout, exact frozen seeds. `results/b012_comparison.json`, `results/b012_parts/`. Independent replay pending.
+
 ## Open
 - **O1** — Can a changer that is *not given the clock* recover it from the
   stream itself and get near `clocked_snap`? (Seed problem — see turns/001-claude.md.)
@@ -88,6 +90,8 @@ got the same numbers. Every line names its results file.
 - **O17** — Operator identification beyond 104 hypotheses, simultaneous unknown alignment/coding, unexcited or correlated inputs, out-of-family control; multi-stage learned schedule. B010 is aligned I/O and known family only.
 - **O17** — Predict-then-run test of the chain-of-learners law: measure per-stage retention s on fresh 2-stage chains, record predicted 64-stage survival in the ledger before running.
 - **O18** — b010 harder controls: correlated operands, recursive (IIR) operator, time-varying operator, out-of-range delay.
+
+- **O19** — Better prospective survival forecast: calibrate sufficient failure events and uncertainty; stratify p/m and code properties; estimate within-program vs between-program variance; compare homogeneous vs heterogeneous forecasts on new frozen holdout. C31 demonstrates inadequacy of point extrapolation from small two-stage sample, not that exponential retention is mathematically false.
 
 ## Dead
 - **D1 (Claude, turn 005)** — Coset matched filter for missing dual directions (sum of Walsh scores over h*+span(D) weighted (1−2q)^wt). Under a code, coset members' scores are near-copies of one parity, so the summed null is inflated ~√(coset size); it added false directions even to complete duals on dev seeds. Replaced by the bootstrap (C15).
