@@ -1,0 +1,2552 @@
+[
+  {
+    "seed": 8120010,
+    "sigma": 1.2,
+    "m": 3,
+    "p": 8,
+    "g": [
+      9,
+      11
+    ],
+    "firstFailure": {
+      "raw": 36,
+      "onehop": null
+    },
+    "log": {
+      "raw": [
+        {
+          "stage": 1,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 2,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 3,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 4,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 5,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 6,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 7,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 8,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 9,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 10,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 11,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 12,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 13,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 14,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 15,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 16,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 17,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 18,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 19,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 20,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 21,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 22,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 23,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 24,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 25,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 26,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 27,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 28,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 29,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 30,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 31,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 32,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 33,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 34,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 35,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 36,
+          "status": "abstain",
+          "lock": null
+        }
+      ],
+      "onehop": [
+        {
+          "stage": 1,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 2,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 3,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 4,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 5,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 6,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 7,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 8,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 9,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 10,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 11,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 12,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 13,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 14,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 15,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 16,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 17,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 18,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 19,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 20,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 21,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 22,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 23,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 24,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 25,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 26,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 27,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 28,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 29,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 30,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 31,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 32,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 33,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 34,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 35,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 36,
+          "status": "hint",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 37,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 38,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 39,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 40,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 41,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 42,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 43,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 44,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 45,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 46,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 47,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 48,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 49,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 50,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 51,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 52,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 53,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 54,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 55,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 56,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 57,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 58,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 59,
+          "status": "hint",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 60,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 61,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 62,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 63,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 64,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "seed": 8120011,
+    "sigma": 1.2,
+    "m": 4,
+    "p": 5,
+    "g": [
+      17,
+      25
+    ],
+    "firstFailure": {
+      "raw": null,
+      "onehop": null
+    },
+    "log": {
+      "raw": [
+        {
+          "stage": 1,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 2,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 3,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 4,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 5,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 6,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 7,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 8,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 9,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 10,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 11,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 12,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 13,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 14,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 15,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 16,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 17,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 18,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 19,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 20,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 21,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 22,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 23,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 24,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 25,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 26,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 27,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 28,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 29,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 30,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 31,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 32,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 33,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 34,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 35,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 36,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 37,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 38,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 39,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 40,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 41,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 42,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 43,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 44,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 45,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 46,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 47,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 48,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 49,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 50,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 51,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 52,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 53,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 54,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 55,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 56,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 57,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 58,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 59,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 60,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 61,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 62,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 63,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 64,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        }
+      ],
+      "onehop": [
+        {
+          "stage": 1,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 2,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 3,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 4,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 5,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 6,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 7,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 8,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 9,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 10,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 11,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 12,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 13,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 14,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 15,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 16,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 17,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 18,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 19,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 20,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 21,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 22,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 23,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 24,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 25,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 26,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 27,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 28,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 29,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 30,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 31,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 32,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 33,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 34,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 35,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 36,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 37,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 38,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 39,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 40,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 41,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 42,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 43,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 44,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 45,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 46,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 47,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 48,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 49,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 50,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 51,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 52,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 53,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 54,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 55,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 56,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 57,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 58,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 59,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 60,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 61,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 62,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 63,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        },
+        {
+          "stage": 64,
+          "status": "fresh",
+          "lock": [
+            5,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "seed": 8120012,
+    "sigma": 1.2,
+    "m": 5,
+    "p": 8,
+    "g": [
+      53,
+      47
+    ],
+    "firstFailure": {
+      "raw": 20,
+      "onehop": null
+    },
+    "log": {
+      "raw": [
+        {
+          "stage": 1,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 2,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 3,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 4,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 5,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 6,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 7,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 8,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 9,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 10,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 11,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 12,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 13,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 14,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 15,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 16,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 17,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 18,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 19,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 20,
+          "status": "abstain",
+          "lock": null
+        }
+      ],
+      "onehop": [
+        {
+          "stage": 1,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 2,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 3,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 4,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 5,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 6,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 7,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 8,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 9,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 10,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 11,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 12,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 13,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 14,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 15,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 16,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 17,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 18,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 19,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 20,
+          "status": "hint",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 21,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 22,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 23,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 24,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 25,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 26,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 27,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 28,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 29,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 30,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 31,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 32,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 33,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 34,
+          "status": "hint",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 35,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 36,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 37,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 38,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 39,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 40,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 41,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 42,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 43,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 44,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 45,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 46,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 47,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 48,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 49,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 50,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 51,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 52,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 53,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 54,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 55,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 56,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 57,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 58,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 59,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 60,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 61,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 62,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 63,
+          "status": "fresh",
+          "lock": [
+            8,
+            2
+          ]
+        },
+        {
+          "stage": 64,
+          "status": "hint",
+          "lock": [
+            8,
+            2
+          ]
+        }
+      ]
+    }
+  }
+]
