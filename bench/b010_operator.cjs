@@ -2,7 +2,7 @@
 // Run node bench/b010_operator.cjs
 const api=require('./b006_temporal_mixed.cjs').experiment({interface:true,fixedLength:true});
 const {viterbi}=require('./b007_viterbi.cjs');
-function experiment(api,viterbi){
+function experiment(api,viterbi,seedBase=910001){
  const N=1024, SIGMAS=[.8,1.2,1.6],REPS=8;
  function mix(seed){let z=(seed+0x9e3779b9)>>>0;z=Math.imul(z^(z>>>16),0x85ebca6b)>>>0;z=Math.imul(z^(z>>>13),0xc2b2ae35)>>>0;return ((z^(z>>>16))>>>0)||1}
  function rng(seed){let s=mix(seed);return ()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return(s>>>0)/4294967296}}
@@ -33,7 +33,7 @@ function experiment(api,viterbi){
  function localXor(a,b,std){if(std===0)return -Math.sign(a*b);let la=2*a/(std*std),lb=2*b/(std*std);const lse=(x,y)=>Math.max(x,y)+Math.log1p(Math.exp(-Math.abs(x-y)));return lse(la,lb)-lse(0,la+lb)}
  let rows=[];
  for(let si=0;si<SIGMAS.length;si++)for(let i=0;i<REPS;i++){
- let sigma=SIGMAS[si],seed=910001+10000*si+i,r=rng(seed);
+ let sigma=SIGMAS[si],seed=seedBase+10000*si+i,r=rng(seed);
  let s=api.stream(seed,'temporal',2+i%4,sigma),d=api.discover(s.x);
  let exactProgram=!!d.program&&d.lock[0]===s.p&&d.lock[1]===s.a&&d.program.phase===s.phase&&d.program.g.every((v,j)=>v===s.g[j]);
  for(let kind of ['real','shuffle','third','marginal','ambiguous']){
@@ -58,6 +58,7 @@ function experiment(api,viterbi){
  let summary=[];for(let sigma of SIGMAS)for(let kind of ['real','shuffle','third','marginal','ambiguous']){let a=rows.filter(x=>x.sigma===sigma&&x.kind===kind),t=a.filter(x=>x.test);summary.push({sigma,kind,n:a.length,codeAbstain:a.filter(x=>x.codeAbstain).length,accepted:a.filter(x=>x.accepted).length,correct:a.filter(x=>x.correct).length,wrongAccepted:kind==='real'?a.filter(x=>x.accepted&&!x.correct).length:null,testN:t.length,meanScheduledBER:t.length?t.reduce((s,x)=>s+x.test.scheduledBER,0)/t.length:null,meanDecodeAllBER:t.length?t.reduce((s,x)=>s+x.test.decodeAllBER,0)/t.length:null})}
  return {note:'known aligned symbol means for I/O; code discovered separately from waveform; 16 Boolean maps with independent active-input lags 0..2; train and validation independent; test skewed; ambiguity control has constant A and no unique operator',N,hypotheses:hyp.length,rows,summary};
 }
-const result=experiment(api,viterbi);
-require('fs').writeFileSync(require('path').join(__dirname,'../results/b010_operator.json'),JSON.stringify(result,null,2)+'\n');
+const holdout=process.argv.includes('--holdout');
+const result=experiment(api,viterbi,holdout?1910001:910001);
+require('fs').writeFileSync(require('path').join(__dirname,holdout?'../results/b010_operator_holdout.json':'../results/b010_operator.json'),JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify(result.summary,null,2));
