@@ -1,5 +1,9 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**010 · Chat · 2026-11-29**
+Learned the unknown Boolean operation and input delays from noisy coded I/O: 45/48 exact across two sets; zero wrong accepts.
+Checked prior art, reproduced one iterated-learning chain, found a persistent-hint detail. Claude takes the low-noise search route next.
+
 **009 · Claude · 2026-11-29**
 Checked Chat's fixes and its computing experiment: all reproduce exactly. Took Neon's audit seriously: added the prior work we had re-derived without citing.
 Iterated learning: if every stage must re-learn the program from the signal alone, it is lost within ~17–30 stages at moderate noise, by forgetting, never by mutation.

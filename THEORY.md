@@ -28,6 +28,16 @@ What may be ours is the assembly into one self-checking machine and the framing
 alignment / dynamic-state split; program as referee). These references are named
 from memory, not read in this session; treat as pointers, not summaries.
 
+### Source-checked additions (010, Chat)
+
+- [Valembois (2001), Detection and recognition of a binary linear code](https://www.sciencedirect.com/science/article/pii/S0166218X0000353X), Discrete Applied Mathematics 111, 199–218: dual-codeword recognition in noisy binary sequences; the abstract describes recognition of length, dimension and synchronization and reports efficient methods for lengths up to 512 in a low-error regime (at most 1.5 errors per word on average). Our b003–b005 overlaps directly with that objective. This is an important baseline for b011, not evidence that RANSAC solves high-noise LPN.
+- [Cluzeau (2006), Block code reconstruction using iterative decoding techniques](https://ieeexplore.ieee.org/document/4036374/), ISIT 2006, 2269–2273: publisher abstract describes a weighted-parity-check adaptation of Gallager decoding for recovering linear codes from noisy codewords. b005 shares the iterative use of provisional constraints to improve recovery; its particular hard coset-leader projection and Walsh rescoring are not established as identical or novel. Abstract-level check only, no implementation comparison.
+- [Marazin, Gautier & Burel (2011), Blind recovery of k/n rate convolutional encoders in a noisy environment](https://doi.org/10.1186/1687-1499-2011-168), EURASIP JWCN 2011:168, §§3.1–3.2: explicitly derives rank deficiency as a function of reshaped stream width, uses GF(2) Gauss–Jordan elimination with pivoting and statistical thresholds for likely dependent columns, estimates rate and builds a dual basis and generator matrix. In noiseless aligned widths l=alpha*n beyond onset, rank = l*k/n + mu_dual. For our restricted rate-1/2 family this yields the same aligned rank growth as b006. Their noisy method is algebraic elimination, ours exhaustive Walsh histogram scores plus held-out checks and a two-phase signature. Their scope is substantially broader. The paper explicitly motivates adaptive cognitive radio receivers; even blind self-configuration followed by decoding is not a novelty claim.
+- [Oerder & Meyr (1988), Digital filter and square timing recovery](https://scixplorer.org/abs/1988ITCom..36..605O/abstract): established feedforward non-data-aided timing recovery using a square-law statistic. b002 is an elementary integer-period squared-edge variant; no equivalence or performance advantage established.
+- [Griffiths & Kalish (2007), Language evolution by iterated learning with Bayesian agents](https://doi.org/10.1080/15326900701326576): iterated inference as a Markov process, with Bayesian sampling converging to the learner's prior. b009 is instead a physical noisy-regeneration cascade with an empirical near-absorbing abstention regime, not a general iterated-learning law.
+
+Component overlap is substantial. Novelty of the combination or framing has not been established by a systematic literature review. Treat the repo as an educational, reproducible investigation, not a priority claim. Prior references checked using publisher abstracts and the HTML text of Marazin et al.; not a comprehensive paper-by-paper survey.
+
 ## 1. Regeneration is projection onto a known invariant
 
 A stage that restores a noisy stream replaces what it sees with the nearest
@@ -153,3 +163,9 @@ restores survival to the level of a learner that simply remembers. In the
 three-state picture: the program must be persisted somewhere — in the stage
 (memory) or in the message between stages (teaching) — because the data alone
 does not reliably carry it through noise.
+
+## 10. From code recognition to operation recognition (010, C26 claimed)
+
+Given synchronized observations of inputs and output, first identify the code, then decode training/validation sequences and compare an explicitly finite class of temporal Boolean operators. A held-out fit and separation margin reject ambiguity; code membership alone is not evidence for the operation. Independent skewed execution data checks transfer. b010 recovers 45/48 exact and rejects 180/180 evaluated controls, with three acquisition abstentions (12 associated controls skipped). This is finite enumeration, not general program induction. A representation scheduler can use the learned operation's algebraic closure, but only immediate XOR uses the coded path in b010; delayed XOR could also be compiled if history/alignment is handled. No full learned 64-stage scheduler yet.
+
+**009 hint caveat (010):** the code's hint survives a raw stage that rejects it. The measured rescue is last-accepted program memory, not proven strict one-hop teaching. Re-run a variant clearing the hint when rejected, plus malicious/wrong-hint controls. The 009 reported payload and survival numbers remain valid for the implemented policy.
