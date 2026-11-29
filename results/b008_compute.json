@@ -1,0 +1,6593 @@
+{
+  "note": "symbol means simulate Gaussian averaging exactly; separate noisy waveform discovery; no timing event; known operation schedule; rate matched uncoded; conditional BER, abstentions explicit",
+  "N": 2048,
+  "DEPTH": 64,
+  "rows": [
+    {
+      "seed": 810001,
+      "sigma": 0,
+      "scenario": "xor",
+      "p": 11,
+      "m": 3,
+      "g": [
+        13,
+        9
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810002,
+      "sigma": 0,
+      "scenario": "xor",
+      "p": 8,
+      "m": 4,
+      "g": [
+        19,
+        29
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810003,
+      "sigma": 0,
+      "scenario": "xor",
+      "p": 11,
+      "m": 5,
+      "g": [
+        61,
+        63
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810004,
+      "sigma": 0,
+      "scenario": "xor",
+      "p": 11,
+      "m": 2,
+      "g": [
+        5,
+        7
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810005,
+      "sigma": 0,
+      "scenario": "xor",
+      "p": 8,
+      "m": 3,
+      "g": [
+        13,
+        15
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810006,
+      "sigma": 0,
+      "scenario": "xor",
+      "p": 8,
+      "m": 4,
+      "g": [
+        21,
+        23
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810007,
+      "sigma": 0,
+      "scenario": "xor",
+      "p": 8,
+      "m": 5,
+      "g": [
+        41,
+        63
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810008,
+      "sigma": 0,
+      "scenario": "xor",
+      "p": 8,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810001,
+      "sigma": 0,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 3,
+      "g": [
+        13,
+        9
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.34226190476190477,
+            "coded_hard": 0.34226190476190477,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3323412698412698,
+            "coded_hard": 0.3323412698412698,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.36904761904761907,
+            "coded_hard": 0.36904761904761907,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3482142857142857,
+            "coded_hard": 0.3482142857142857,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.3482142857142857,
+        "coded_hard": 0.3482142857142857,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810002,
+      "sigma": 0,
+      "scenario": "mixed",
+      "p": 8,
+      "m": 4,
+      "g": [
+        19,
+        29
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 5242880,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4191468253968254,
+            "coded_hard": 0.4191468253968254,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.47767857142857145,
+            "coded_hard": 0.47767857142857145,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4419642857142857,
+            "coded_hard": 0.4419642857142857,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.44543650793650796,
+            "coded_hard": 0.44543650793650796,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.44543650793650796,
+        "coded_hard": 0.44543650793650796,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810003,
+      "sigma": 0,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 5,
+      "g": [
+        61,
+        63
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 10485760,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.43898809523809523,
+            "coded_hard": 0.43898809523809523,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3740079365079365,
+            "coded_hard": 0.3740079365079365,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.42311507936507936,
+            "coded_hard": 0.42311507936507936,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.40625,
+            "coded_hard": 0.40625,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.40625,
+        "coded_hard": 0.40625,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810004,
+      "sigma": 0,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 2,
+      "g": [
+        5,
+        7
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 1310720,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3402777777777778,
+            "coded_hard": 0.3402777777777778,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3834325396825397,
+            "coded_hard": 0.3834325396825397,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3353174603174603,
+            "coded_hard": 0.3353174603174603,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3412698412698413,
+            "coded_hard": 0.3412698412698413,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.3412698412698413,
+        "coded_hard": 0.3412698412698413,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810005,
+      "sigma": 0,
+      "scenario": "mixed",
+      "p": 8,
+      "m": 3,
+      "g": [
+        13,
+        15
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3794642857142857,
+            "coded_hard": 0.3794642857142857,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.40625,
+            "coded_hard": 0.40625,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4087301587301587,
+            "coded_hard": 0.4087301587301587,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.41369047619047616,
+            "coded_hard": 0.41369047619047616,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.41369047619047616,
+        "coded_hard": 0.41369047619047616,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810006,
+      "sigma": 0,
+      "scenario": "mixed",
+      "p": 8,
+      "m": 4,
+      "g": [
+        21,
+        23
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 5242880,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3898809523809524,
+            "coded_hard": 0.3898809523809524,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.39037698412698413,
+            "coded_hard": 0.39037698412698413,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.42658730158730157,
+            "coded_hard": 0.42658730158730157,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.39037698412698413,
+            "coded_hard": 0.39037698412698413,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.39037698412698413,
+        "coded_hard": 0.39037698412698413,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810007,
+      "sigma": 0,
+      "scenario": "mixed",
+      "p": 8,
+      "m": 5,
+      "g": [
+        41,
+        63
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 10485760,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4791666666666667,
+            "coded_hard": 0.4791666666666667,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.5054563492063492,
+            "coded_hard": 0.5054563492063492,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.46130952380952384,
+            "coded_hard": 0.46130952380952384,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4806547619047619,
+            "coded_hard": 0.4806547619047619,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.4806547619047619,
+        "coded_hard": 0.4806547619047619,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 810008,
+      "sigma": 0,
+      "scenario": "mixed",
+      "p": 8,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 1310720,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3308531746031746,
+            "coded_hard": 0.3308531746031746,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3665674603174603,
+            "coded_hard": 0.3665674603174603,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3472222222222222,
+            "coded_hard": 0.3472222222222222,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3630952380952381,
+            "coded_hard": 0.3630952380952381,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.3630952380952381,
+        "coded_hard": 0.3630952380952381,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820001,
+      "sigma": 0.8,
+      "scenario": "xor",
+      "p": 7,
+      "m": 3,
+      "g": [
+        15,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820002,
+      "sigma": 0.8,
+      "scenario": "xor",
+      "p": 11,
+      "m": 4,
+      "g": [
+        27,
+        19
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820003,
+      "sigma": 0.8,
+      "scenario": "xor",
+      "p": 8,
+      "m": 5,
+      "g": [
+        63,
+        47
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820004,
+      "sigma": 0.8,
+      "scenario": "xor",
+      "p": 7,
+      "m": 2,
+      "g": [
+        5,
+        7
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0.000496031746031746
+      }
+    },
+    {
+      "seed": 820005,
+      "sigma": 0.8,
+      "scenario": "xor",
+      "p": 5,
+      "m": 3,
+      "g": [
+        13,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.001488095238095238
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.003472222222222222
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0.003472222222222222
+      }
+    },
+    {
+      "seed": 820006,
+      "sigma": 0.8,
+      "scenario": "xor",
+      "p": 11,
+      "m": 4,
+      "g": [
+        27,
+        31
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820007,
+      "sigma": 0.8,
+      "scenario": "xor",
+      "p": 7,
+      "m": 5,
+      "g": [
+        33,
+        61
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820008,
+      "sigma": 0.8,
+      "scenario": "xor",
+      "p": 5,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.001984126984126984
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.006448412698412698
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0.006448412698412698
+      }
+    },
+    {
+      "seed": 820001,
+      "sigma": 0.8,
+      "scenario": "mixed",
+      "p": 7,
+      "m": 3,
+      "g": [
+        15,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.37202380952380953,
+            "coded_hard": 0.37202380952380953,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.40128968253968256,
+            "coded_hard": 0.40128968253968256,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3933531746031746,
+            "coded_hard": 0.3933531746031746,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.41220238095238093,
+            "coded_hard": 0.41220238095238093,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.41220238095238093,
+        "coded_hard": 0.41220238095238093,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820002,
+      "sigma": 0.8,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 4,
+      "g": [
+        27,
+        19
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 5242880,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3878968253968254,
+            "coded_hard": 0.3878968253968254,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4156746031746032,
+            "coded_hard": 0.4156746031746032,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4052579365079365,
+            "coded_hard": 0.4052579365079365,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.43452380952380953,
+            "coded_hard": 0.43452380952380953,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.43452380952380953,
+        "coded_hard": 0.43452380952380953,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820003,
+      "sigma": 0.8,
+      "scenario": "mixed",
+      "p": 8,
+      "m": 5,
+      "g": [
+        63,
+        47
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 10485760,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.37549603174603174,
+            "coded_hard": 0.37549603174603174,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.40773809523809523,
+            "coded_hard": 0.40773809523809523,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4052579365079365,
+            "coded_hard": 0.4052579365079365,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4201388888888889,
+            "coded_hard": 0.4201388888888889,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.4201388888888889,
+        "coded_hard": 0.4201388888888889,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820004,
+      "sigma": 0.8,
+      "scenario": "mixed",
+      "p": 7,
+      "m": 2,
+      "g": [
+        5,
+        7
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 1310720,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.32242063492063494,
+            "coded_hard": 0.32242063492063494,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.376984126984127,
+            "coded_hard": 0.376984126984127,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3551587301587302,
+            "coded_hard": 0.3551587301587302,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.37797619047619047,
+            "coded_hard": 0.37797619047619047,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.37797619047619047,
+        "coded_hard": 0.37797619047619047,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820005,
+      "sigma": 0.8,
+      "scenario": "mixed",
+      "p": 5,
+      "m": 3,
+      "g": [
+        13,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3804563492063492,
+            "coded_hard": 0.3804563492063492,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.40029761904761907,
+            "coded_hard": 0.40029761904761907,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.41121031746031744,
+            "coded_hard": 0.41121031746031744,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3864087301587302,
+            "coded_hard": 0.3869047619047619,
+            "uncoded": 0.000992063492063492
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.3864087301587302,
+        "coded_hard": 0.3869047619047619,
+        "uncoded": 0.000992063492063492
+      }
+    },
+    {
+      "seed": 820006,
+      "sigma": 0.8,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 4,
+      "g": [
+        27,
+        31
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 5242880,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4037698412698413,
+            "coded_hard": 0.4037698412698413,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.42063492063492064,
+            "coded_hard": 0.42063492063492064,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4126984126984127,
+            "coded_hard": 0.4126984126984127,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.42162698412698413,
+            "coded_hard": 0.42162698412698413,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.42162698412698413,
+        "coded_hard": 0.42162698412698413,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820007,
+      "sigma": 0.8,
+      "scenario": "mixed",
+      "p": 7,
+      "m": 5,
+      "g": [
+        33,
+        61
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 10485760,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.46825396825396826,
+            "coded_hard": 0.46825396825396826,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.46081349206349204,
+            "coded_hard": 0.46081349206349204,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4826388888888889,
+            "coded_hard": 0.4826388888888889,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.46378968253968256,
+            "coded_hard": 0.46378968253968256,
+            "uncoded": 0
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.46378968253968256,
+        "coded_hard": 0.46378968253968256,
+        "uncoded": 0
+      }
+    },
+    {
+      "seed": 820008,
+      "sigma": 0.8,
+      "scenario": "mixed",
+      "p": 5,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 1310720,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.32936507936507936,
+            "coded_hard": 0.32936507936507936,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.36408730158730157,
+            "coded_hard": 0.36408730158730157,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3566468253968254,
+            "coded_hard": 0.3566468253968254,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.37996031746031744,
+            "coded_hard": 0.37996031746031744,
+            "uncoded": 0.000992063492063492
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.37996031746031744,
+        "coded_hard": 0.37996031746031744,
+        "uncoded": 0.000992063492063492
+      }
+    },
+    {
+      "seed": 830001,
+      "sigma": 1.2,
+      "scenario": "xor",
+      "p": 5,
+      "m": 3,
+      "g": [
+        15,
+        13
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.013888888888888888,
+            "uncoded": 0.00992063492063492
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.001488095238095238,
+            "decode_all": 0,
+            "coded_only": 0.001488095238095238,
+            "coded_hard": 0.03273809523809524,
+            "uncoded": 0.030257936507936508
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.006944444444444444,
+            "decode_all": 0,
+            "coded_only": 0.006944444444444444,
+            "coded_hard": 0.10714285714285714,
+            "uncoded": 0.06944444444444445
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.016865079365079364,
+            "decode_all": 0,
+            "coded_only": 0.016865079365079364,
+            "coded_hard": 0.30009920634920634,
+            "uncoded": 0.20337301587301587
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.03373015873015873,
+            "decode_all": 0.001488095238095238,
+            "coded_only": 0.03373015873015873,
+            "coded_hard": 0.43353174603174605,
+            "uncoded": 0.32688492063492064
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.03373015873015873,
+        "decode_all": 0.001488095238095238,
+        "coded_only": 0.03373015873015873,
+        "coded_hard": 0.43353174603174605,
+        "uncoded": 0.32688492063492064
+      }
+    },
+    {
+      "seed": 830002,
+      "sigma": 1.2,
+      "scenario": "xor",
+      "p": 11,
+      "m": 4,
+      "g": [
+        17,
+        21
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000992063492063492
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.003472222222222222
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.000992063492063492,
+            "uncoded": 0.00496031746031746
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0.000992063492063492,
+        "uncoded": 0.00496031746031746
+      }
+    },
+    {
+      "seed": 830003,
+      "sigma": 1.2,
+      "scenario": "xor",
+      "p": 7,
+      "m": 5,
+      "g": [
+        61,
+        37
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.00248015873015873
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.00496031746031746
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.000496031746031746,
+            "uncoded": 0.013888888888888888
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.008928571428571428,
+            "uncoded": 0.05654761904761905
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.025793650793650792,
+            "uncoded": 0.11458333333333333
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0.025793650793650792,
+        "uncoded": 0.11458333333333333
+      }
+    },
+    {
+      "seed": 830004,
+      "sigma": 1.2,
+      "scenario": "xor",
+      "p": 7,
+      "m": 2,
+      "g": [
+        5,
+        7
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.001488095238095238,
+            "uncoded": 0.001984126984126984
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.00248015873015873,
+            "uncoded": 0.005456349206349206
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.01240079365079365,
+            "uncoded": 0.01636904761904762
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.032242063492063495,
+            "uncoded": 0.05654761904761905
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.06646825396825397,
+            "uncoded": 0.10962301587301587
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0.06646825396825397,
+        "uncoded": 0.10962301587301587
+      }
+    },
+    {
+      "seed": 830005,
+      "sigma": 1.2,
+      "scenario": "xor",
+      "p": 7,
+      "m": 3,
+      "g": [
+        13,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.004464285714285714,
+            "uncoded": 0.002976190476190476
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.009424603174603174,
+            "uncoded": 0.003472222222222222
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.013392857142857142,
+            "uncoded": 0.011904761904761904
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.041666666666666664,
+            "uncoded": 0.05654761904761905
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.001488095238095238,
+            "decode_all": 0,
+            "coded_only": 0.001488095238095238,
+            "coded_hard": 0.07787698412698413,
+            "uncoded": 0.10317460317460317
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.001488095238095238,
+        "decode_all": 0,
+        "coded_only": 0.001488095238095238,
+        "coded_hard": 0.07787698412698413,
+        "uncoded": 0.10317460317460317
+      }
+    },
+    {
+      "seed": 830006,
+      "sigma": 1.2,
+      "scenario": "xor",
+      "p": 5,
+      "m": 4,
+      "g": [
+        17,
+        19
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.019345238095238096,
+            "uncoded": 0.007936507936507936
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.000496031746031746,
+            "decode_all": 0,
+            "coded_only": 0.000496031746031746,
+            "coded_hard": 0.03819444444444445,
+            "uncoded": 0.022817460317460316
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.001488095238095238,
+            "decode_all": 0,
+            "coded_only": 0.001488095238095238,
+            "coded_hard": 0.0882936507936508,
+            "uncoded": 0.06299603174603174
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.013888888888888888,
+            "decode_all": 0.000992063492063492,
+            "coded_only": 0.013888888888888888,
+            "coded_hard": 0.3060515873015873,
+            "uncoded": 0.20833333333333334
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.030257936507936508,
+            "decode_all": 0.001488095238095238,
+            "coded_only": 0.030257936507936508,
+            "coded_hard": 0.44146825396825395,
+            "uncoded": 0.33779761904761907
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.030257936507936508,
+        "decode_all": 0.001488095238095238,
+        "coded_only": 0.030257936507936508,
+        "coded_hard": 0.44146825396825395,
+        "uncoded": 0.33779761904761907
+      }
+    },
+    {
+      "seed": 830007,
+      "sigma": 1.2,
+      "scenario": "xor",
+      "p": 5,
+      "m": 5,
+      "g": [
+        51,
+        47
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.00496031746031746,
+            "uncoded": 0.00992063492063492
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.020337301587301588,
+            "uncoded": 0.02628968253968254
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.05853174603174603,
+            "uncoded": 0.06944444444444445
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.013392857142857142,
+            "decode_all": 0,
+            "coded_only": 0.013392857142857142,
+            "coded_hard": 0.26785714285714285,
+            "uncoded": 0.22817460317460317
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.014384920634920634,
+            "decode_all": 0,
+            "coded_only": 0.014384920634920634,
+            "coded_hard": 0.37996031746031744,
+            "uncoded": 0.3323412698412698
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.014384920634920634,
+        "decode_all": 0,
+        "coded_only": 0.014384920634920634,
+        "coded_hard": 0.37996031746031744,
+        "uncoded": 0.3323412698412698
+      }
+    },
+    {
+      "seed": 830008,
+      "sigma": 1.2,
+      "scenario": "xor",
+      "p": 8,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.000992063492063492,
+            "uncoded": 0.000992063492063492
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.001488095238095238,
+            "uncoded": 0.006944444444444444
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.01488095238095238,
+            "uncoded": 0.023809523809523808
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.024305555555555556,
+            "uncoded": 0.0496031746031746
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0.024305555555555556,
+        "uncoded": 0.0496031746031746
+      }
+    },
+    {
+      "seed": 830001,
+      "sigma": 1.2,
+      "scenario": "mixed",
+      "p": 5,
+      "m": 3,
+      "g": [
+        15,
+        13
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.013888888888888888,
+            "uncoded": 0.00992063492063492
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.39186507936507936,
+            "coded_hard": 0.39533730158730157,
+            "uncoded": 0.018353174603174604
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3968253968253968,
+            "coded_hard": 0.3864087301587302,
+            "uncoded": 0.031746031746031744
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.001488095238095238,
+            "decode_all": 0,
+            "coded_only": 0.41021825396825395,
+            "coded_hard": 0.41865079365079366,
+            "uncoded": 0.039186507936507936
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.00248015873015873,
+            "decode_all": 0,
+            "coded_only": 0.3869047619047619,
+            "coded_hard": 0.4211309523809524,
+            "uncoded": 0.0441468253968254
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.00248015873015873,
+        "decode_all": 0,
+        "coded_only": 0.3869047619047619,
+        "coded_hard": 0.4211309523809524,
+        "uncoded": 0.0441468253968254
+      }
+    },
+    {
+      "seed": 830002,
+      "sigma": 1.2,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 4,
+      "g": [
+        17,
+        21
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 5242880,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.345734126984127,
+            "coded_hard": 0.345734126984127,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3551587301587302,
+            "coded_hard": 0.3551587301587302,
+            "uncoded": 0.000992063492063492
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.37003968253968256,
+            "coded_hard": 0.37003968253968256,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3869047619047619,
+            "coded_hard": 0.3869047619047619,
+            "uncoded": 0.000496031746031746
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.3869047619047619,
+        "coded_hard": 0.3869047619047619,
+        "uncoded": 0.000496031746031746
+      }
+    },
+    {
+      "seed": 830003,
+      "sigma": 1.2,
+      "scenario": "mixed",
+      "p": 7,
+      "m": 5,
+      "g": [
+        61,
+        37
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 10485760,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.00248015873015873
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.44742063492063494,
+            "coded_hard": 0.44742063492063494,
+            "uncoded": 0.001984126984126984
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.466765873015873,
+            "coded_hard": 0.466765873015873,
+            "uncoded": 0.00496031746031746
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.46130952380952384,
+            "coded_hard": 0.47470238095238093,
+            "uncoded": 0.007936507936507936
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4573412698412698,
+            "coded_hard": 0.4712301587301587,
+            "uncoded": 0.008928571428571428
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.4573412698412698,
+        "coded_hard": 0.4712301587301587,
+        "uncoded": 0.008928571428571428
+      }
+    },
+    {
+      "seed": 830004,
+      "sigma": 1.2,
+      "scenario": "mixed",
+      "p": 7,
+      "m": 2,
+      "g": [
+        5,
+        7
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 1310720,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.001488095238095238,
+            "uncoded": 0.001984126984126984
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3333333333333333,
+            "coded_hard": 0.33382936507936506,
+            "uncoded": 0.001488095238095238
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.376984126984127,
+            "coded_hard": 0.3784722222222222,
+            "uncoded": 0.003472222222222222
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3501984126984127,
+            "coded_hard": 0.3462301587301587,
+            "uncoded": 0.009424603174603174
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3695436507936508,
+            "coded_hard": 0.3680555555555556,
+            "uncoded": 0.010912698412698412
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.3695436507936508,
+        "coded_hard": 0.3680555555555556,
+        "uncoded": 0.010912698412698412
+      }
+    },
+    {
+      "seed": 830005,
+      "sigma": 1.2,
+      "scenario": "mixed",
+      "p": 7,
+      "m": 3,
+      "g": [
+        13,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.004464285714285714,
+            "uncoded": 0.002976190476190476
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.35813492063492064,
+            "coded_hard": 0.35962301587301587,
+            "uncoded": 0.001984126984126984
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.44146825396825395,
+            "coded_hard": 0.4384920634920635,
+            "uncoded": 0.008432539682539682
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4211309523809524,
+            "coded_hard": 0.43353174603174605,
+            "uncoded": 0.005952380952380952
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4146825396825397,
+            "coded_hard": 0.4211309523809524,
+            "uncoded": 0.006448412698412698
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.4146825396825397,
+        "coded_hard": 0.4211309523809524,
+        "uncoded": 0.006448412698412698
+      }
+    },
+    {
+      "seed": 830006,
+      "sigma": 1.2,
+      "scenario": "mixed",
+      "p": 5,
+      "m": 4,
+      "g": [
+        17,
+        19
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 5242880,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.019345238095238096,
+            "uncoded": 0.007936507936507936
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3482142857142857,
+            "coded_hard": 0.35714285714285715,
+            "uncoded": 0.00992063492063492
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.000496031746031746,
+            "decode_all": 0,
+            "coded_only": 0.3888888888888889,
+            "coded_hard": 0.3948412698412698,
+            "uncoded": 0.02976190476190476
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.002976190476190476,
+            "decode_all": 0,
+            "coded_only": 0.37648809523809523,
+            "coded_hard": 0.37996031746031744,
+            "uncoded": 0.03373015873015873
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.001488095238095238,
+            "decode_all": 0.000496031746031746,
+            "coded_only": 0.404265873015873,
+            "coded_hard": 0.41418650793650796,
+            "uncoded": 0.043154761904761904
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.001488095238095238,
+        "decode_all": 0.000496031746031746,
+        "coded_only": 0.404265873015873,
+        "coded_hard": 0.41418650793650796,
+        "uncoded": 0.043154761904761904
+      }
+    },
+    {
+      "seed": 830007,
+      "sigma": 1.2,
+      "scenario": "mixed",
+      "p": 5,
+      "m": 5,
+      "g": [
+        51,
+        47
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 10485760,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.00496031746031746,
+            "uncoded": 0.00992063492063492
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4722222222222222,
+            "coded_hard": 0.4712301587301587,
+            "uncoded": 0.013392857142857142
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4593253968253968,
+            "coded_hard": 0.4732142857142857,
+            "uncoded": 0.03422619047619048
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.000496031746031746,
+            "decode_all": 0,
+            "coded_only": 0.46081349206349204,
+            "coded_hard": 0.4885912698412698,
+            "uncoded": 0.03720238095238095
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.46924603174603174,
+            "coded_hard": 0.4791666666666667,
+            "uncoded": 0.03422619047619048
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.46924603174603174,
+        "coded_hard": 0.4791666666666667,
+        "uncoded": 0.03422619047619048
+      }
+    },
+    {
+      "seed": 830008,
+      "sigma": 1.2,
+      "scenario": "mixed",
+      "p": 8,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 1310720,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.30257936507936506,
+            "coded_hard": 0.30257936507936506,
+            "uncoded": 0.000496031746031746
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.36259920634920634,
+            "coded_hard": 0.36160714285714285,
+            "uncoded": 0.002976190476190476
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.36259920634920634,
+            "coded_hard": 0.36507936507936506,
+            "uncoded": 0.003472222222222222
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.34375,
+            "coded_hard": 0.34325396825396826,
+            "uncoded": 0.004464285714285714
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.34375,
+        "coded_hard": 0.34325396825396826,
+        "uncoded": 0.004464285714285714
+      }
+    },
+    {
+      "seed": 840001,
+      "sigma": 1.6,
+      "scenario": "xor",
+      "p": 11,
+      "m": 3,
+      "g": [
+        15,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.003472222222222222
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.001488095238095238,
+            "decode_all": 0,
+            "coded_only": 0.001488095238095238,
+            "coded_hard": 0.002976190476190476,
+            "uncoded": 0.013888888888888888
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.001488095238095238,
+            "decode_all": 0,
+            "coded_only": 0.001488095238095238,
+            "coded_hard": 0.008432539682539682,
+            "uncoded": 0.029265873015873016
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.001488095238095238,
+            "decode_all": 0,
+            "coded_only": 0.001488095238095238,
+            "coded_hard": 0.05257936507936508,
+            "uncoded": 0.10218253968253968
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.002976190476190476,
+            "decode_all": 0,
+            "coded_only": 0.002976190476190476,
+            "coded_hard": 0.11210317460317461,
+            "uncoded": 0.1884920634920635
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.002976190476190476,
+        "decode_all": 0,
+        "coded_only": 0.002976190476190476,
+        "coded_hard": 0.11210317460317461,
+        "uncoded": 0.1884920634920635
+      }
+    },
+    {
+      "seed": 840002,
+      "sigma": 1.6,
+      "scenario": "xor",
+      "p": 11,
+      "m": 4,
+      "g": [
+        19,
+        25
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.00248015873015873,
+            "uncoded": 0.003472222222222222
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.004464285714285714,
+            "uncoded": 0.011408730158730158
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.006944444444444444,
+            "uncoded": 0.025297619047619048
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.05803571428571429,
+            "uncoded": 0.09821428571428571
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.10218253968253968,
+            "uncoded": 0.17311507936507936
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0.10218253968253968,
+        "uncoded": 0.17311507936507936
+      }
+    },
+    {
+      "seed": 840003,
+      "sigma": 1.6,
+      "scenario": "xor",
+      "p": 8,
+      "m": 5,
+      "g": [
+        47,
+        43
+      ],
+      "discovery": false,
+      "accepted": false,
+      "abstain": true
+    },
+    {
+      "seed": 840004,
+      "sigma": 1.6,
+      "scenario": "xor",
+      "p": 11,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.001488095238095238,
+            "uncoded": 0.002976190476190476
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.001488095238095238,
+            "uncoded": 0.012896825396825396
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.019345238095238096,
+            "uncoded": 0.029265873015873016
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.001488095238095238,
+            "decode_all": 0,
+            "coded_only": 0.001488095238095238,
+            "coded_hard": 0.08482142857142858,
+            "uncoded": 0.10515873015873016
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.003968253968253968,
+            "decode_all": 0.000496031746031746,
+            "coded_only": 0.003968253968253968,
+            "coded_hard": 0.17261904761904762,
+            "uncoded": 0.1765873015873016
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.003968253968253968,
+        "decode_all": 0.000496031746031746,
+        "coded_only": 0.003968253968253968,
+        "coded_hard": 0.17261904761904762,
+        "uncoded": 0.1765873015873016
+      }
+    },
+    {
+      "seed": 840005,
+      "sigma": 1.6,
+      "scenario": "xor",
+      "p": 11,
+      "m": 3,
+      "g": [
+        13,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.000496031746031746,
+            "uncoded": 0.00248015873015873
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.010416666666666666,
+            "uncoded": 0.010912698412698412
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.024305555555555556,
+            "uncoded": 0.025297619047619048
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.002976190476190476,
+            "decode_all": 0,
+            "coded_only": 0.002976190476190476,
+            "coded_hard": 0.12053571428571429,
+            "uncoded": 0.10813492063492064
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.003472222222222222,
+            "decode_all": 0,
+            "coded_only": 0.003472222222222222,
+            "coded_hard": 0.19692460317460317,
+            "uncoded": 0.17410714285714285
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.003472222222222222,
+        "decode_all": 0,
+        "coded_only": 0.003472222222222222,
+        "coded_hard": 0.19692460317460317,
+        "uncoded": 0.17410714285714285
+      }
+    },
+    {
+      "seed": 840006,
+      "sigma": 1.6,
+      "scenario": "xor",
+      "p": 11,
+      "m": 4,
+      "g": [
+        31,
+        23
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.000992063492063492,
+            "uncoded": 0.001984126984126984
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.002976190476190476,
+            "uncoded": 0.008928571428571428
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.00992063492063492,
+            "uncoded": 0.023809523809523808
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.002976190476190476,
+            "decode_all": 0,
+            "coded_only": 0.002976190476190476,
+            "coded_hard": 0.06349206349206349,
+            "uncoded": 0.09771825396825397
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.002976190476190476,
+            "decode_all": 0,
+            "coded_only": 0.002976190476190476,
+            "coded_hard": 0.12301587301587301,
+            "uncoded": 0.1765873015873016
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.002976190476190476,
+        "decode_all": 0,
+        "coded_only": 0.002976190476190476,
+        "coded_hard": 0.12301587301587301,
+        "uncoded": 0.1765873015873016
+      }
+    },
+    {
+      "seed": 840007,
+      "sigma": 1.6,
+      "scenario": "xor",
+      "p": 11,
+      "m": 5,
+      "g": [
+        35,
+        47
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 64,
+        "AND": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.002976190476190476
+          }
+        },
+        {
+          "stage": 3,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.00744047619047619,
+            "uncoded": 0.008928571428571428
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.023809523809523808,
+            "uncoded": 0.031746031746031744
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.052083333333333336,
+            "uncoded": 0.09871031746031746
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.09523809523809523,
+            "uncoded": 0.17113095238095238
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0.09523809523809523,
+        "uncoded": 0.17113095238095238
+      }
+    },
+    {
+      "seed": 840008,
+      "sigma": 1.6,
+      "scenario": "xor",
+      "p": 8,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": false,
+      "accepted": false,
+      "abstain": true
+    },
+    {
+      "seed": 840001,
+      "sigma": 1.6,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 3,
+      "g": [
+        15,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.003472222222222222
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0.000496031746031746,
+            "decode_all": 0,
+            "coded_only": 0.38938492063492064,
+            "coded_hard": 0.3878968253968254,
+            "uncoded": 0.009424603174603174
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.000496031746031746,
+            "decode_all": 0,
+            "coded_only": 0.3759920634920635,
+            "coded_hard": 0.37648809523809523,
+            "uncoded": 0.011904761904761904
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.000992063492063492,
+            "decode_all": 0,
+            "coded_only": 0.37648809523809523,
+            "coded_hard": 0.4052579365079365,
+            "uncoded": 0.020337301587301588
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.000496031746031746,
+            "decode_all": 0,
+            "coded_only": 0.3878968253968254,
+            "coded_hard": 0.3864087301587302,
+            "uncoded": 0.018353174603174604
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.000496031746031746,
+        "decode_all": 0,
+        "coded_only": 0.3878968253968254,
+        "coded_hard": 0.3864087301587302,
+        "uncoded": 0.018353174603174604
+      }
+    },
+    {
+      "seed": 840002,
+      "sigma": 1.6,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 4,
+      "g": [
+        19,
+        25
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 5242880,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.00248015873015873,
+            "uncoded": 0.003472222222222222
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.46279761904761907,
+            "coded_hard": 0.46081349206349204,
+            "uncoded": 0.003472222222222222
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4523809523809524,
+            "coded_hard": 0.45882936507936506,
+            "uncoded": 0.011904761904761904
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4642857142857143,
+            "coded_hard": 0.45882936507936506,
+            "uncoded": 0.019345238095238096
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4712301587301587,
+            "coded_hard": 0.44841269841269843,
+            "uncoded": 0.018849206349206348
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.4712301587301587,
+        "coded_hard": 0.44841269841269843,
+        "uncoded": 0.018849206349206348
+      }
+    },
+    {
+      "seed": 840003,
+      "sigma": 1.6,
+      "scenario": "mixed",
+      "p": 8,
+      "m": 5,
+      "g": [
+        47,
+        43
+      ],
+      "discovery": false,
+      "accepted": false,
+      "abstain": true
+    },
+    {
+      "seed": 840004,
+      "sigma": 1.6,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 1310720,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 2097152,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 1048576,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.001488095238095238,
+            "uncoded": 0.002976190476190476
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.35466269841269843,
+            "coded_hard": 0.3566468253968254,
+            "uncoded": 0.008432539682539682
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3621031746031746,
+            "coded_hard": 0.36507936507936506,
+            "uncoded": 0.013888888888888888
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.376984126984127,
+            "coded_hard": 0.3680555555555556,
+            "uncoded": 0.017857142857142856
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.36061507936507936,
+            "coded_hard": 0.3665674603174603,
+            "uncoded": 0.017361111111111112
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.36061507936507936,
+        "coded_hard": 0.3665674603174603,
+        "uncoded": 0.017361111111111112
+      }
+    },
+    {
+      "seed": 840005,
+      "sigma": 1.6,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 3,
+      "g": [
+        13,
+        11
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.000496031746031746,
+            "uncoded": 0.00248015873015873
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.3804563492063492,
+            "coded_hard": 0.38392857142857145,
+            "uncoded": 0.005456349206349206
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.41021825396825395,
+            "coded_hard": 0.4176587301587302,
+            "uncoded": 0.012896825396825396
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.000992063492063492,
+            "decode_all": 0,
+            "coded_only": 0.3958333333333333,
+            "coded_hard": 0.3948412698412698,
+            "uncoded": 0.015873015873015872
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.43253968253968256,
+            "coded_hard": 0.44146825396825395,
+            "uncoded": 0.01488095238095238
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.43253968253968256,
+        "coded_hard": 0.44146825396825395,
+        "uncoded": 0.01488095238095238
+      }
+    },
+    {
+      "seed": 840006,
+      "sigma": 1.6,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 4,
+      "g": [
+        31,
+        23
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 5242880,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 8388608,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 4194304,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0.000992063492063492,
+            "uncoded": 0.001984126984126984
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4027777777777778,
+            "coded_hard": 0.4027777777777778,
+            "uncoded": 0.00496031746031746
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.41517857142857145,
+            "coded_hard": 0.4146825396825397,
+            "uncoded": 0.010416666666666666
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.000496031746031746,
+            "decode_all": 0,
+            "coded_only": 0.4131944444444444,
+            "coded_hard": 0.40476190476190477,
+            "uncoded": 0.017857142857142856
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0.000496031746031746,
+            "decode_all": 0,
+            "coded_only": 0.4107142857142857,
+            "coded_hard": 0.41121031746031744,
+            "uncoded": 0.017361111111111112
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0.000496031746031746,
+        "decode_all": 0,
+        "coded_only": 0.4107142857142857,
+        "coded_hard": 0.41121031746031744,
+        "uncoded": 0.017361111111111112
+      }
+    },
+    {
+      "seed": 840007,
+      "sigma": 1.6,
+      "scenario": "mixed",
+      "p": 11,
+      "m": 5,
+      "g": [
+        35,
+        47
+      ],
+      "discovery": true,
+      "accepted": true,
+      "abstain": false,
+      "opCounts": {
+        "XOR": 48,
+        "AND": 16
+      },
+      "work": {
+        "selective": {
+          "trellis": 10485760,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 16777216,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 8388608,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      },
+      "history": [
+        {
+          "stage": 1,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0,
+            "coded_hard": 0,
+            "uncoded": 0.002976190476190476
+          }
+        },
+        {
+          "stage": 3,
+          "op": "AND",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4280753968253968,
+            "coded_hard": 0.42658730158730157,
+            "uncoded": 0.005456349206349206
+          }
+        },
+        {
+          "stage": 8,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4558531746031746,
+            "coded_hard": 0.4459325396825397,
+            "uncoded": 0.018849206349206348
+          }
+        },
+        {
+          "stage": 32,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4548611111111111,
+            "coded_hard": 0.4632936507936508,
+            "uncoded": 0.016865079365079364
+          }
+        },
+        {
+          "stage": 64,
+          "op": "XOR",
+          "ber": {
+            "selective": 0,
+            "decode_all": 0,
+            "coded_only": 0.4469246031746032,
+            "coded_hard": 0.4568452380952381,
+            "uncoded": 0.01636904761904762
+          }
+        }
+      ],
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.4469246031746032,
+        "coded_hard": 0.4568452380952381,
+        "uncoded": 0.01636904761904762
+      }
+    },
+    {
+      "seed": 840008,
+      "sigma": 1.6,
+      "scenario": "mixed",
+      "p": 8,
+      "m": 2,
+      "g": [
+        7,
+        5
+      ],
+      "discovery": false,
+      "accepted": false,
+      "abstain": true
+    }
+  ],
+  "summary": [
+    {
+      "sigma": 0,
+      "scenario": "xor",
+      "n": 8,
+      "discovered": 8,
+      "exact": 8,
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      }
+    },
+    {
+      "sigma": 0,
+      "scenario": "mixed",
+      "n": 8,
+      "discovered": 8,
+      "exact": 8,
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.3986235119047619,
+        "coded_hard": 0.3986235119047619,
+        "uncoded": 0
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      }
+    },
+    {
+      "sigma": 0.8,
+      "scenario": "xor",
+      "n": 8,
+      "discovered": 8,
+      "exact": 8,
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0,
+        "coded_hard": 0,
+        "uncoded": 0.0013020833333333333
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      }
+    },
+    {
+      "sigma": 0.8,
+      "scenario": "mixed",
+      "n": 8,
+      "discovered": 8,
+      "exact": 8,
+      "ber": {
+        "selective": 0,
+        "decode_all": 0,
+        "coded_only": 0.412078373015873,
+        "coded_hard": 0.412140376984127,
+        "uncoded": 0.000248015873015873
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      }
+    },
+    {
+      "sigma": 1.2,
+      "scenario": "xor",
+      "n": 8,
+      "discovered": 8,
+      "exact": 8,
+      "ber": {
+        "selective": 0.00998263888888889,
+        "decode_all": 0.0003720238095238095,
+        "coded_only": 0.00998263888888889,
+        "coded_hard": 0.18129960317460317,
+        "uncoded": 0.17237103174603174
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      }
+    },
+    {
+      "sigma": 1.2,
+      "scenario": "mixed",
+      "n": 8,
+      "discovered": 8,
+      "exact": 8,
+      "ber": {
+        "selective": 0.000496031746031746,
+        "decode_all": 0.00006200396825396825,
+        "coded_only": 0.4040798611111111,
+        "coded_hard": 0.41313244047619047,
+        "uncoded": 0.019097222222222227
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      }
+    },
+    {
+      "sigma": 1.6,
+      "scenario": "xor",
+      "n": 8,
+      "discovered": 6,
+      "exact": 6,
+      "ber": {
+        "selective": 0.002232142857142857,
+        "decode_all": 0.00008267195767195767,
+        "coded_only": 0.002232142857142857,
+        "coded_hard": 0.13368055555555555,
+        "uncoded": 0.17666997354497352
+      },
+      "work": {
+        "selective": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      }
+    },
+    {
+      "sigma": 1.6,
+      "scenario": "mixed",
+      "n": 8,
+      "discovered": 6,
+      "exact": 6,
+      "ber": {
+        "selective": 0.00016534391534391533,
+        "decode_all": 0,
+        "coded_only": 0.4183201058201058,
+        "coded_hard": 0.41848544973544977,
+        "uncoded": 0.017195767195767195
+      },
+      "work": {
+        "selective": {
+          "trellis": 2621440,
+          "encode": 65536,
+          "symbolOps": 229376
+        },
+        "decode_all": {
+          "trellis": 4194304,
+          "encode": 262144,
+          "symbolOps": 131072
+        },
+        "coded_only": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        },
+        "coded_hard": {
+          "trellis": 2097152,
+          "encode": 0,
+          "symbolOps": 262144
+        }
+      }
+    }
+  ]
+}
