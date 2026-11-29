@@ -115,6 +115,15 @@ are true checks at the true framing — the program walks itself into
 alignment. Moves the noise threshold of discovery (q .10–.12: greedy ≤4/40
 exact, bootstrap 40/40), not its exponential cost.
 
+**011 (C29): rank sampling through the low-noise wall.** Null vectors of any
+collected word set are true checks whenever the clean words in it span the
+code — noise only shrinks the null space. So no 2^n enumeration is needed;
+discovery cost is polynomial in n while clean words are common. With soft
+reliability (log P(word clean), noise variance estimated from the data) the
+reader picks probably-clean words without labels and works while
+(1−q)^n ≳ 0.2 — n=63 at q=.02 in under a second. Beyond that the clean-word
+supply is exponentially small in n·q: the LPN wall moved, not removed.
+
 ## 6. Temporal programs: a third kind of state (proposal, O10)
 
 | state | example | timescale | reader's verb |

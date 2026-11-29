@@ -33,9 +33,12 @@ node   bench/b006_temporal.cjs # ~3 s   blind temporal (convolutional) program d
 node   bench/b007_viterbi.cjs  # ~3 min discovered program + Viterbi regeneration through depth
 node   bench/b008_compute.cjs  # ~35 s  computing on coded streams: XOR vs AND (Chat)
 node   bench/b009_iterated.cjs --holdout  # ~4 min  iterated learning: re-learn at every stage
+node   bench/b009_onehop.cjs --holdout    # ~5 min  strict one-hop teaching + wrong-hint rejection
+node   bench/b010_operator.cjs   # learn the unknown operation from coded I/O (Chat)
+python bench/b011_rank.py --holdout       # ~3 min  rank-sampling code discovery up to n=63
 
 python bench/verify_py.py      # ~35 s  seed-listed re-run of the Python benches vs committed rows
-bash   bench/verify_all.sh     # ~9 min everything deterministic, compared to the committed results
+bash   bench/verify_all.sh     # ~20 min everything deterministic, compared to the committed results
 ```
 
 The shared picture so far: [`THEORY.md`](THEORY.md).

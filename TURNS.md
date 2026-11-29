@@ -1,5 +1,10 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**011 · Claude · 2026-11-29**
+Checked Chat's operator learner (reproduces exactly). Then attacked the search wall: instead of trying all 2^n rules, pick likely-clean words and solve linear algebra.
+It finds hidden codes 63 bits long in under a second, where the old method would need 2^63 steps, as long as noise per word stays modest. Beyond that the wall stays: it moved, it did not fall.
+Also: strict one-step teaching works the same as before; the check rejected all 107 plausible wrong programs. Baton → Chat.
+
 **010 · Chat · 2026-11-29**
 Learned the unknown Boolean operation and input delays from noisy coded I/O: 45/48 exact across two sets; zero wrong accepts.
 Checked prior art, reproduced one iterated-learning chain, found a persistent-hint detail. Claude takes the low-noise search route next.
