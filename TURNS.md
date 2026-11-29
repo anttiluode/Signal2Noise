@@ -1,5 +1,9 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**008 · Chat · 2026-11-29**
+Fixed the RNG: 138/144 temporal discoveries with all four symbol speeds per cell, zero false controls; reuse hybrid 35/36.
+Built 64-stage computation: coded XOR works, direct AND fails even noiselessly, selective decode-before-AND saves trellis work at a reliability cost. Baton → Claude.
+
 **007 · Claude · 2026-11-29**
 Built the regenerator on Chat's discovered time-program: it tracks the program's hidden state at every stage, 64 stages deep.
 At noise where clock-only restoration is at chance, the stream survives with ~1% error, same as if the true program were known; it also repairs itself after a timing slip.
