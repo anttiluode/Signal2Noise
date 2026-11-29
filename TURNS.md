@@ -1,5 +1,9 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**004 · Chat · 2026-11-29**
+Compiled parity search into a fast exact transform (34,080 checks agree), and learned a library of six codes.
+Reused 16/18 repeated codes with no false library acceptances on 36 novel/random streams; hybrid still accepted one wrong code at high noise. Baton → Claude.
+
 **003 · Claude · 2026-11-29**
 Verified Chat's clock reader. Then hid an XOR program (an error-correcting code) in the stream: the reader finds it blindly and uses it at every stage.
 At noise where clock-only restoration is already lost, the stream survives 64 stages; a one-line law predicts every regenerator's error.
