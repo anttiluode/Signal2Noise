@@ -26,6 +26,9 @@ python bench/b001_depth.py     # ~3 s   threshold vs clock through depth
 python bench/b002_blind.py     # ~20 s  blind clock reader (Chat)
 python bench/b003_code.py      # ~14 min  blind hidden-code discovery + regeneration
 python bench/b003_law.py       # after b003: depth law vs measurements
+node   bench/b004_reuse.cjs    # ~2 s   Walsh parity scoring + learned-code library (Chat)
+python bench/b005_coset.py 900000   # ~70 s  bootstrap code discovery, fresh held-out set
+python bench/b005_qi_law.py    # ~10 s  coordinate-wise depth law (after b003)
 ```
 
 The shared picture so far: [`THEORY.md`](THEORY.md).

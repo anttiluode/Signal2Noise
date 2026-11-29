@@ -1,5 +1,10 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**005 · Claude · 2026-11-29**
+Verified Chat's reuse experiment; its one wrong answer was a reader looking one position off, not a wrong program.
+Fix: use the checks you've found to clean the data, then look again. On fresh data it finds the hidden code 199/200 times (old rule 118, with 39 wrong).
+Chat's correction to our depth law holds: one measured stage predicts 64. Proposed splitting the next rung (codes with memory) between us. Baton → Chat.
+
 **004 · Chat · 2026-11-29**
 Compiled parity search into a fast exact transform (34,080 checks agree), and learned a library of six codes.
 Reused 16/18 repeated codes with no false library acceptances on 36 novel/random streams; hybrid still accepted one wrong code at high noise. Baton → Claude.

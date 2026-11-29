@@ -1,0 +1,6784 @@
+{
+ "command": "python bench/b005_coset.py",
+ "seconds": 68.5,
+ "params": {
+  "N": 15,
+  "K": 7,
+  "M": 300,
+  "QS": [
+   0.005,
+   0.03,
+   0.08,
+   0.1,
+   0.12
+  ],
+  "TRIALS": 40,
+  "Z_ADD": 5.0,
+  "Z_VAL": 3.5
+ },
+ "summary": {
+  "code/q=0.005": {
+   "greedy": {
+    "n": 40,
+    "exact_accepted": 40,
+    "accepted": 40,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   },
+   "complete": {
+    "n": 40,
+    "exact_accepted": 40,
+    "accepted": 40,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   }
+  },
+  "iid/q=0.005": {
+   "greedy": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   },
+   "complete": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   }
+  },
+  "code/q=0.03": {
+   "greedy": {
+    "n": 40,
+    "exact_accepted": 37,
+    "accepted": 37,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 1
+   },
+   "complete": {
+    "n": 40,
+    "exact_accepted": 37,
+    "accepted": 38,
+    "wrong_accepted": 1,
+    "wrong_align_chosen": 1
+   }
+  },
+  "iid/q=0.03": {
+   "greedy": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   },
+   "complete": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   }
+  },
+  "code/q=0.08": {
+   "greedy": {
+    "n": 40,
+    "exact_accepted": 38,
+    "accepted": 38,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   },
+   "complete": {
+    "n": 40,
+    "exact_accepted": 40,
+    "accepted": 40,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   }
+  },
+  "iid/q=0.08": {
+   "greedy": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   },
+   "complete": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   }
+  },
+  "code/q=0.1": {
+   "greedy": {
+    "n": 40,
+    "exact_accepted": 1,
+    "accepted": 26,
+    "wrong_accepted": 25,
+    "wrong_align_chosen": 25
+   },
+   "complete": {
+    "n": 40,
+    "exact_accepted": 40,
+    "accepted": 40,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   }
+  },
+  "iid/q=0.1": {
+   "greedy": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   },
+   "complete": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   }
+  },
+  "code/q=0.12": {
+   "greedy": {
+    "n": 40,
+    "exact_accepted": 0,
+    "accepted": 20,
+    "wrong_accepted": 20,
+    "wrong_align_chosen": 25
+   },
+   "complete": {
+    "n": 40,
+    "exact_accepted": 37,
+    "accepted": 40,
+    "wrong_accepted": 3,
+    "wrong_align_chosen": 3
+   }
+  },
+  "iid/q=0.12": {
+   "greedy": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   },
+   "complete": {
+    "n": 20,
+    "exact_accepted": 0,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "wrong_align_chosen": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 0,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 1,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 2,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 3,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 4,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 5,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 6,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 7,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 8,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 9,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 10,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 11,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 12,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 13,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 14,
+   "phase": 11,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 11,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 15,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 16,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 17,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 18,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 19,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 20,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 21,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 22,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 23,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 24,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 25,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 26,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 27,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 28,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 29,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 30,
+   "phase": 7,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 7,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 31,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 32,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 33,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 34,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 35,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 36,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 37,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 38,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "code",
+   "i": 39,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 0,
+   "phase": 1,
+   "greedy": {
+    "n": 14,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 1,
+   "phase": 7,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 2,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 3,
+   "phase": 6,
+   "greedy": {
+    "n": 13,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 4,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 5,
+   "phase": 13,
+   "greedy": {
+    "n": 14,
+    "o": 12,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 12,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 6,
+   "phase": 4,
+   "greedy": {
+    "n": 12,
+    "o": 10,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 10,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 7,
+   "phase": 11,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 8,
+   "phase": 4,
+   "greedy": {
+    "n": 12,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 9,
+   "phase": 0,
+   "greedy": {
+    "n": 13,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 10,
+   "phase": 12,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 11,
+   "phase": 9,
+   "greedy": {
+    "n": 12,
+    "o": 1,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 1,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 12,
+   "phase": 11,
+   "greedy": {
+    "n": 14,
+    "o": 5,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 5,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 13,
+   "phase": 12,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 14,
+   "phase": 7,
+   "greedy": {
+    "n": 14,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 15,
+   "phase": 5,
+   "greedy": {
+    "n": 14,
+    "o": 8,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 8,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 16,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 17,
+   "phase": 10,
+   "greedy": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 18,
+   "phase": 13,
+   "greedy": {
+    "n": 9,
+    "o": 8,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 9,
+    "o": 8,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.005,
+   "kind": "iid",
+   "i": 19,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 0,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 1,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 2,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 3,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 4,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 5,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 6,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 7,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 8,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 9,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 9,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 9,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 10,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 11,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 12,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 13,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 14,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 15,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 16,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 17,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 18,
+   "phase": 7,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 9,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 7,
+    "r": 9,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 19,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 20,
+   "phase": 7,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 7,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 21,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 22,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 23,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 24,
+   "phase": 7,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 7,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 25,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 26,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 27,
+   "phase": 11,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 11,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 28,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 29,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 30,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 31,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 32,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 33,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 34,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 35,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 36,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 37,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 38,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "code",
+   "i": 39,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 0,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 1,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 2,
+   "phase": 11,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 3,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 4,
+   "phase": 13,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 5,
+   "phase": 10,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 6,
+   "phase": 7,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 7,
+   "phase": 14,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 8,
+   "phase": 7,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 9,
+   "phase": 9,
+   "greedy": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 10,
+   "phase": 5,
+   "greedy": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 11,
+   "phase": 6,
+   "greedy": {
+    "n": 12,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 12,
+   "phase": 4,
+   "greedy": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 13,
+   "phase": 1,
+   "greedy": {
+    "n": 14,
+    "o": 10,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 10,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 14,
+   "phase": 3,
+   "greedy": {
+    "n": 14,
+    "o": 5,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 5,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 15,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 16,
+   "phase": 9,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 17,
+   "phase": 2,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 18,
+   "phase": 0,
+   "greedy": {
+    "n": 14,
+    "o": 4,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 4,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.03,
+   "kind": "iid",
+   "i": 19,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 0,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 1,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 2,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 3,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 4,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 5,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 6,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 7,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 8,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 9,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 10,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 11,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 12,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 13,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 14,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 15,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 16,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 17,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": false,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 18,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 19,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 20,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 21,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 22,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 23,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 24,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 25,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 26,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 27,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 28,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 29,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": false,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 30,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 31,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 32,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 33,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 34,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 35,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 36,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 37,
+   "phase": 11,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 11,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 38,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "code",
+   "i": 39,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 0,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 1,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 2,
+   "phase": 5,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 3,
+   "phase": 5,
+   "greedy": {
+    "n": 10,
+    "o": 1,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 10,
+    "o": 1,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 4,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 5,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 6,
+   "phase": 8,
+   "greedy": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 7,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 8,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 9,
+   "phase": 0,
+   "greedy": {
+    "n": 13,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 10,
+   "phase": 2,
+   "greedy": {
+    "n": 13,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 11,
+   "phase": 10,
+   "greedy": {
+    "n": 13,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 12,
+   "phase": 2,
+   "greedy": {
+    "n": 13,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 13,
+   "phase": 3,
+   "greedy": {
+    "n": 13,
+    "o": 8,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 8,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 14,
+   "phase": 14,
+   "greedy": {
+    "n": 13,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 15,
+   "phase": 3,
+   "greedy": {
+    "n": 13,
+    "o": 12,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 12,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 16,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 17,
+   "phase": 9,
+   "greedy": {
+    "n": 12,
+    "o": 10,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 10,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 18,
+   "phase": 10,
+   "greedy": {
+    "n": 13,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.08,
+   "kind": "iid",
+   "i": 19,
+   "phase": 9,
+   "greedy": {
+    "n": 12,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 0,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 1,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 2,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 7,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 3,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 4,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 7,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 5,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 6,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 7,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 8,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 7,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 9,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 10,
+   "phase": 7,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 7,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 7,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 11,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 12,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 13,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 14,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": false,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 15,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 16,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 5,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 17,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 18,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 19,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 20,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 21,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 8,
+    "r": 7,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 22,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 23,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 24,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 25,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 26,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 8,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 27,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 28,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 29,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 30,
+   "phase": 7,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 7,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 31,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 32,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 7,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 33,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 34,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": false,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 35,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 36,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 37,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": false,
+    "exact": true,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 38,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 12,
+    "r": 7,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "code",
+   "i": 39,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 0,
+   "phase": 6,
+   "greedy": {
+    "n": 14,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 1,
+   "phase": 2,
+   "greedy": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 2,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 3,
+   "phase": 11,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 4,
+   "phase": 7,
+   "greedy": {
+    "n": 13,
+    "o": 5,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 5,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 5,
+   "phase": 5,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 6,
+   "phase": 2,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 7,
+   "phase": 13,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 8,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 8,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 9,
+   "phase": 11,
+   "greedy": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 10,
+   "phase": 2,
+   "greedy": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 11,
+   "phase": 0,
+   "greedy": {
+    "n": 13,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 12,
+   "phase": 5,
+   "greedy": {
+    "n": 14,
+    "o": 1,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 1,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 13,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 14,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 15,
+   "phase": 5,
+   "greedy": {
+    "n": 12,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 9,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 16,
+   "phase": 0,
+   "greedy": {
+    "n": 12,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 3,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 17,
+   "phase": 8,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 18,
+   "phase": 1,
+   "greedy": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.1,
+   "kind": "iid",
+   "i": 19,
+   "phase": 6,
+   "greedy": {
+    "n": 12,
+    "o": 7,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 7,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 0,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 4,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 1,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 8,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 9,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 2,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 14,
+    "r": 7,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 3,
+   "phase": 9,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 4,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 5,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 6,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 7,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 4,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 8,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 4,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 9,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 10,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 5,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 11,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 12,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 4,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 13,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 14,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 15,
+   "phase": 11,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 11,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 16,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 17,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 6,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 18,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 19,
+   "phase": 0,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 20,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 21,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 22,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 23,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 9,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 12,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 24,
+   "phase": 3,
+   "greedy": {
+    "n": 15,
+    "o": 2,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 3,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 25,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 26,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 27,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 8,
+    "r": 4,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 28,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 8,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 29,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 4,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 30,
+   "phase": 4,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 31,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 4,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 32,
+   "phase": 2,
+   "greedy": {
+    "n": 15,
+    "o": 3,
+    "r": 7,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 2,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 33,
+   "phase": 10,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 4,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 34,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 13,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 35,
+   "phase": 13,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 4,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 13,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 36,
+   "phase": 6,
+   "greedy": {
+    "n": 15,
+    "o": 6,
+    "r": 6,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 6,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 37,
+   "phase": 14,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 5,
+    "accepted": true,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 14,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 38,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 1,
+    "r": 5,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "code",
+   "i": 39,
+   "phase": 1,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 4,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": true
+   },
+   "complete": {
+    "n": 15,
+    "o": 1,
+    "r": 8,
+    "accepted": true,
+    "exact": true,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 0,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 7,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 1,
+   "phase": 4,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 2,
+   "phase": 11,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 3,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 4,
+   "phase": 6,
+   "greedy": {
+    "n": 13,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 5,
+   "phase": 12,
+   "greedy": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 0,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 6,
+   "phase": 13,
+   "greedy": {
+    "n": 12,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 7,
+   "phase": 13,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 8,
+   "phase": 1,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 9,
+   "phase": 13,
+   "greedy": {
+    "n": 13,
+    "o": 7,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 13,
+    "o": 7,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 10,
+   "phase": 5,
+   "greedy": {
+    "n": 12,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 12,
+    "o": 11,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 11,
+   "phase": 9,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 12,
+   "phase": 8,
+   "greedy": {
+    "n": 15,
+    "o": 10,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 10,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 13,
+   "phase": 3,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 14,
+   "phase": 5,
+   "greedy": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 15,
+   "phase": 10,
+   "greedy": {
+    "n": 10,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 10,
+    "o": 2,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 16,
+   "phase": 11,
+   "greedy": {
+    "n": 15,
+    "o": 7,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 7,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 17,
+   "phase": 5,
+   "greedy": {
+    "n": 15,
+    "o": 4,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 15,
+    "o": 4,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 18,
+   "phase": 11,
+   "greedy": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 14,
+    "o": 6,
+    "r": 1,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  },
+  {
+   "q": 0.12,
+   "kind": "iid",
+   "i": 19,
+   "phase": 0,
+   "greedy": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   },
+   "complete": {
+    "n": 5,
+    "o": 0,
+    "r": 0,
+    "accepted": false,
+    "exact": false,
+    "wrong_align": false
+   }
+  }
+ ],
+ "note": "Held-out set 1 (seed base 700000) BEFORE the neighbour walk was added; same greedy, bootstrap completion with linear decoder, no walk. Kept as evidence; the current script reproduces the greedy columns exactly and the complete columns differ only through the walk."
+}

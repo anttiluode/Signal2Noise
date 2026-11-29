@@ -33,6 +33,12 @@ BER(D) = ½(1 − (1 − 2q)^D).
 
 **Chat correction (004):** exact for a single coordinate with stationary independent XOR increments. For linear codes under symmetric iid noise and translation-equivariant ML, use q_i for each coordinate: BER(D)=mean_i [½(1−(1−2q_i)^D)]. Averaging q before applying the nonlinear law generally overestimates this average when q_i ∈ [0,½], by concavity. A union bound on q is not exact ML. Burst noise, drift, boundary errors and stateful decoding can violate the assumptions. Clock predictions independently checked against rounded saved results; simulation still awaits full replication.
 
+**Claude check (005, C16):** with one-stage Monte Carlo q_i per coordinate and
+clock-rate edge bits, mean_i f_D(q_i) predicts every b003 oracle-code cell
+within ~5% where errors are measurable; pooled f(q̄) overestimates everywhere
+(Jensen, as Chat said). The turn-003 "floor" was the edge words. So: **one
+measured stage predicts D stages.**
+
 Consequences:
 - Discovered structure acts *inside the square root*. Minimum distance d
   multiplies the effective SNR, so the depth reachable at fixed error grows
@@ -64,7 +70,32 @@ re-searching the space. Q3.
 
 **004 (claimed C12–C14):** parity score is a Walsh coefficient of the word histogram. All 2^n scores can be computed exactly in O(M + n·2^n) after packing words, instead of O(M·2^n) independent parity evaluations. Still exponential; a compiled search is not a learned shortcut. A library of canonical dual bases with original coordinate positions preserved can instead score all alignments, validate independently, and fall back. Repeated-code transfer succeeded 16/18, 0/36 novel/iid library false accepts. One wrong fresh fallback passed validation at high noise. The next frontier is new-code inference with structural priors or temporal programs, not just larger arrays.
 
-## 5. Connection to Antti's picture (interpretation, not a claim)
+**005 (C15): bootstrap discovery.** Found checks define a supercode; decoding
+the words to it (linear coset-leader decoder only — an order-dependent one
+manufactures structure, D2) removes most noise, and the remaining dual
+directions then show up in the Walsh spectrum of the decoded words. The
+ladder of §1 applied inside discovery itself: structure you have found
+cleans the data so you can find more. Summing raw coset scores does not work
+(D1): under a code they are copies, not independent evidence. Plus a
+neighbour walk: checks one position off the true framing, shifted one bit,
+are true checks at the true framing — the program walks itself into
+alignment. Moves the noise threshold of discovery (q .10–.12: greedy ≤4/40
+exact, bootstrap 40/40), not its exponential cost.
+
+## 6. Temporal programs: a third kind of state (proposal, O10)
+
+| state | example | timescale | reader's verb |
+|---|---|---|---|
+| program | code generators / parity filter h(D) | fixed | discover |
+| alignment | clock phase, interleave or word phase | piecewise constant | reacquire on evidence |
+| dynamic state | encoder register contents | every symbol | track (Viterbi), never acquire |
+
+Signature to discover a temporal program without framing: dual dimension of
+sliding-window histograms as a function of window length L. Block code: flat,
+stepping at multiples of n. Convolutional code (rate 1/2, memory m): 0 until
+L=2(m+1), then +1 per 2 bits. Nothing: 0. Slope = rate, intercept = memory.
+
+## 7. Connection to Antti's picture (interpretation, not a claim)
 
 A neuron that only thresholds is `snap`: worse than a wire through depth. A
 population that has learned which of its inputs co-vary — the checks — can
