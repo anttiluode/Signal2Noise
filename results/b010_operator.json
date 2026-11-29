@@ -1,0 +1,3769 @@
+{
+  "note": "known aligned symbol means for I/O; code discovered separately from waveform; 16 Boolean maps with independent active-input lags 0..2; train and validation independent; test skewed; ambiguity control has constant A and no unique operator",
+  "N": 1024,
+  "hypotheses": 104,
+  "rows": [
+    {
+      "sigma": 0.8,
+      "i": 0,
+      "seed": 910001,
+      "kind": "real",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 6,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 6,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.2247983870967742,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": true,
+        "trellisDecodes": 1
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 0,
+      "seed": 910001,
+      "kind": "shuffle",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 2,
+          "a": 2,
+          "b": 2
+        },
+        "trainError": 0.46673387096774194,
+        "margin": 0,
+        "valError": 0.49294354838709675,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 0,
+      "seed": 910001,
+      "kind": "third",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 2,
+          "a": 1,
+          "b": 1
+        },
+        "trainError": 0.44556451612903225,
+        "margin": 0.005040322580645185,
+        "valError": 0.4959677419354839,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 0,
+      "seed": 910001,
+      "kind": "marginal",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.22681451612903225,
+        "margin": 0.1088709677419355,
+        "valError": 0.24092741935483872,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 0,
+      "seed": 910001,
+      "kind": "ambiguous",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 1,
+      "seed": 910002,
+      "kind": "real",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 8,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 8,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.2247983870967742,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 1,
+      "seed": 910002,
+      "kind": "shuffle",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 6,
+          "a": 1,
+          "b": 0
+        },
+        "trainError": 0.4747983870967742,
+        "margin": 0,
+        "valError": 0.5110887096774194,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 1,
+      "seed": 910002,
+      "kind": "third",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 1,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.4566532258064516,
+        "margin": 0.0040322580645161255,
+        "valError": 0.48286290322580644,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 1,
+      "seed": 910002,
+      "kind": "marginal",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.23487903225806453,
+        "margin": 0.09979838709677416,
+        "valError": 0.23487903225806453,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 1,
+      "seed": 910002,
+      "kind": "ambiguous",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 2,
+      "seed": 910003,
+      "kind": "real",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 14,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 14,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 14,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.22782258064516128,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 2,
+      "seed": 910003,
+      "kind": "shuffle",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 1,
+          "a": 2,
+          "b": 1
+        },
+        "trainError": 0.46068548387096775,
+        "margin": 0.005040322580645129,
+        "valError": 0.48588709677419356,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 2,
+      "seed": 910003,
+      "kind": "third",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 9,
+          "a": 0,
+          "b": 2
+        },
+        "trainError": 0.46774193548387094,
+        "margin": 0.0010080645161290591,
+        "valError": 0.5020161290322581,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 2,
+      "seed": 910003,
+      "kind": "marginal",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.24193548387096775,
+        "margin": 0.10584677419354838,
+        "valError": 0.2600806451612903,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 2,
+      "seed": 910003,
+      "kind": "ambiguous",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 3,
+      "seed": 910004,
+      "kind": "real",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 5,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 5,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 5,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.23084677419354838,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 3,
+      "seed": 910004,
+      "kind": "shuffle",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 8,
+          "a": 1,
+          "b": 0
+        },
+        "trainError": 0.4737903225806452,
+        "margin": 0.0010080645161290036,
+        "valError": 0.4778225806451613,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 3,
+      "seed": 910004,
+      "kind": "third",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 1,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.47681451612903225,
+        "margin": 0,
+        "valError": 0.4747983870967742,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 3,
+      "seed": 910004,
+      "kind": "marginal",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.2540322580645161,
+        "margin": 0.09072580645161293,
+        "valError": 0.24899193548387097,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 3,
+      "seed": 910004,
+      "kind": "ambiguous",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 4,
+      "seed": 910005,
+      "kind": "real",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 2,
+        "b": 1
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 6,
+          "a": 2,
+          "b": 1
+        },
+        "best": {
+          "f": 6,
+          "a": 2,
+          "b": 1
+        },
+        "trainError": 0,
+        "margin": 0.23387096774193547,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 4,
+      "seed": 910005,
+      "kind": "shuffle",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 13,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.46875,
+        "margin": 0.0010080645161290591,
+        "valError": 0.5050403225806451,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 4,
+      "seed": 910005,
+      "kind": "third",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 9,
+          "a": 0,
+          "b": 1
+        },
+        "trainError": 0.47580645161290325,
+        "margin": 0.0040322580645161255,
+        "valError": 0.5262096774193549,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 4,
+      "seed": 910005,
+      "kind": "marginal",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.24596774193548387,
+        "margin": 0.09677419354838707,
+        "valError": 0.2590725806451613,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 4,
+      "seed": 910005,
+      "kind": "ambiguous",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 5,
+      "seed": 910006,
+      "kind": "real",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 1,
+        "b": 2
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 8,
+          "a": 1,
+          "b": 2
+        },
+        "best": {
+          "f": 8,
+          "a": 1,
+          "b": 2
+        },
+        "trainError": 0,
+        "margin": 0.22782258064516128,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 5,
+      "seed": 910006,
+      "kind": "shuffle",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 14,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.46774193548387094,
+        "margin": 0.003024193548387122,
+        "valError": 0.5221774193548387,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 5,
+      "seed": 910006,
+      "kind": "third",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 3,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.4657258064516129,
+        "margin": 0.0010080645161290591,
+        "valError": 0.4899193548387097,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 5,
+      "seed": 910006,
+      "kind": "marginal",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.2651209677419355,
+        "margin": 0.08770161290322581,
+        "valError": 0.2550403225806452,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 5,
+      "seed": 910006,
+      "kind": "ambiguous",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 6,
+      "seed": 910007,
+      "kind": "real",
+      "p": 5,
+      "m": 4,
+      "truth": {
+        "f": 9,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 9,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 9,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.22278225806451613,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 6,
+      "seed": 910007,
+      "kind": "shuffle",
+      "p": 5,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 7,
+          "a": 1,
+          "b": 0
+        },
+        "trainError": 0.4536290322580645,
+        "margin": 0.010080645161290314,
+        "valError": 0.49294354838709675,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 6,
+      "seed": 910007,
+      "kind": "third",
+      "p": 5,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 5,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.4576612903225806,
+        "margin": 0.007056451612903247,
+        "valError": 0.4879032258064516,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 6,
+      "seed": 910007,
+      "kind": "marginal",
+      "p": 5,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.2590725806451613,
+        "margin": 0.07560483870967738,
+        "valError": 0.24193548387096775,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 6,
+      "seed": 910007,
+      "kind": "ambiguous",
+      "p": 5,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 7,
+      "seed": 910008,
+      "kind": "real",
+      "p": 5,
+      "m": 5,
+      "truth": {
+        "f": 10,
+        "a": 2,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 10,
+          "a": 2,
+          "b": 0
+        },
+        "best": {
+          "f": 10,
+          "a": 2,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.23487903225806453,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 7,
+      "seed": 910008,
+      "kind": "shuffle",
+      "p": 5,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 13,
+          "a": 1,
+          "b": 1
+        },
+        "trainError": 0.4566532258064516,
+        "margin": 0.0040322580645161255,
+        "valError": 0.501008064516129,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 7,
+      "seed": 910008,
+      "kind": "third",
+      "p": 5,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 6,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.46673387096774194,
+        "margin": 0.003024193548387122,
+        "valError": 0.4737903225806452,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 7,
+      "seed": 910008,
+      "kind": "marginal",
+      "p": 5,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.27419354838709675,
+        "margin": 0.09173387096774194,
+        "valError": 0.25806451612903225,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 0.8,
+      "i": 7,
+      "seed": 910008,
+      "kind": "ambiguous",
+      "p": 5,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 0,
+      "seed": 920001,
+      "kind": "real",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 6,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 6,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.23790322580645162,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": true,
+        "trellisDecodes": 1
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 0,
+      "seed": 920001,
+      "kind": "shuffle",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 5,
+          "a": 1,
+          "b": 0
+        },
+        "trainError": 0.46975806451612906,
+        "margin": 0.0010080645161290036,
+        "valError": 0.5413306451612904,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 0,
+      "seed": 920001,
+      "kind": "third",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 11,
+          "a": 0,
+          "b": 2
+        },
+        "trainError": 0.45161290322580644,
+        "margin": 0.0010080645161290591,
+        "valError": 0.5141129032258065,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 0,
+      "seed": 920001,
+      "kind": "marginal",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.2560483870967742,
+        "margin": 0.10483870967741937,
+        "valError": 0.2600806451612903,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 0,
+      "seed": 920001,
+      "kind": "ambiguous",
+      "p": 7,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 1,
+      "seed": 920002,
+      "kind": "real",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 8,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 8,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.23487903225806453,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 1,
+      "seed": 920002,
+      "kind": "shuffle",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 8,
+          "a": 2,
+          "b": 0
+        },
+        "trainError": 0.4586693548387097,
+        "margin": 0.005040322580645129,
+        "valError": 0.5151209677419355,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 1,
+      "seed": 920002,
+      "kind": "third",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 4,
+          "a": 0,
+          "b": 1
+        },
+        "trainError": 0.4717741935483871,
+        "margin": 0.0010080645161290036,
+        "valError": 0.4939516129032258,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 1,
+      "seed": 920002,
+      "kind": "marginal",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.26814516129032256,
+        "margin": 0.09778225806451613,
+        "valError": 0.2610887096774194,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 1,
+      "seed": 920002,
+      "kind": "ambiguous",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 2,
+      "seed": 920003,
+      "kind": "real",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 14,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 14,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 14,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.23084677419354838,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 2,
+      "seed": 920003,
+      "kind": "shuffle",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 7,
+          "a": 0,
+          "b": 2
+        },
+        "trainError": 0.4627016129032258,
+        "margin": 0.0020161290322580627,
+        "valError": 0.49899193548387094,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 2,
+      "seed": 920003,
+      "kind": "third",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 9,
+          "a": 2,
+          "b": 0
+        },
+        "trainError": 0.47681451612903225,
+        "margin": 0,
+        "valError": 0.5090725806451613,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 2,
+      "seed": 920003,
+      "kind": "marginal",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.26713709677419356,
+        "margin": 0.08568548387096775,
+        "valError": 0.2661290322580645,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 2,
+      "seed": 920003,
+      "kind": "ambiguous",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 3,
+      "seed": 920004,
+      "kind": "real",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 5,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 5,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 5,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.23084677419354838,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 3,
+      "seed": 920004,
+      "kind": "shuffle",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 14,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.4586693548387097,
+        "margin": 0.0010080645161290036,
+        "valError": 0.5171370967741935,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 3,
+      "seed": 920004,
+      "kind": "third",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 7,
+          "a": 2,
+          "b": 0
+        },
+        "trainError": 0.4647177419354839,
+        "margin": 0.0020161290322580627,
+        "valError": 0.5211693548387096,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 3,
+      "seed": 920004,
+      "kind": "marginal",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.2620967741935484,
+        "margin": 0.09778225806451613,
+        "valError": 0.24193548387096775,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 3,
+      "seed": 920004,
+      "kind": "ambiguous",
+      "p": 8,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 4,
+      "seed": 920005,
+      "kind": "real",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 2,
+        "b": 1
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 6,
+          "a": 2,
+          "b": 1
+        },
+        "best": {
+          "f": 6,
+          "a": 2,
+          "b": 1
+        },
+        "trainError": 0,
+        "margin": 0.24193548387096775,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 4,
+      "seed": 920005,
+      "kind": "shuffle",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 6,
+          "a": 1,
+          "b": 2
+        },
+        "trainError": 0.4657258064516129,
+        "margin": 0,
+        "valError": 0.4909274193548387,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 4,
+      "seed": 920005,
+      "kind": "third",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 5,
+          "a": 2,
+          "b": 0
+        },
+        "trainError": 0.47076612903225806,
+        "margin": 0.003024193548387122,
+        "valError": 0.5262096774193549,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 4,
+      "seed": 920005,
+      "kind": "marginal",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.2661290322580645,
+        "margin": 0.08467741935483875,
+        "valError": 0.27318548387096775,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 4,
+      "seed": 920005,
+      "kind": "ambiguous",
+      "p": 8,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 5,
+      "seed": 920006,
+      "kind": "real",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 1,
+        "b": 2
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 8,
+          "a": 1,
+          "b": 2
+        },
+        "best": {
+          "f": 8,
+          "a": 1,
+          "b": 2
+        },
+        "trainError": 0,
+        "margin": 0.21169354838709678,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 5,
+      "seed": 920006,
+      "kind": "shuffle",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 2,
+          "a": 1,
+          "b": 2
+        },
+        "trainError": 0.45161290322580644,
+        "margin": 0.0020161290322580627,
+        "valError": 0.5030241935483871,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 5,
+      "seed": 920006,
+      "kind": "third",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 11,
+          "a": 1,
+          "b": 0
+        },
+        "trainError": 0.45463709677419356,
+        "margin": 0.0040322580645161255,
+        "valError": 0.48185483870967744,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 5,
+      "seed": 920006,
+      "kind": "marginal",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.2701612903225806,
+        "margin": 0.08770161290322581,
+        "valError": 0.2560483870967742,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 5,
+      "seed": 920006,
+      "kind": "ambiguous",
+      "p": 8,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 6,
+      "seed": 920007,
+      "kind": "real",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 9,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 9,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 9,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.22580645161290322,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 6,
+      "seed": 920007,
+      "kind": "shuffle",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 1,
+          "a": 0,
+          "b": 1
+        },
+        "trainError": 0.4647177419354839,
+        "margin": 0.0040322580645161255,
+        "valError": 0.501008064516129,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 6,
+      "seed": 920007,
+      "kind": "third",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 3,
+          "a": 0,
+          "b": 1
+        },
+        "trainError": 0.4526209677419355,
+        "margin": 0.005040322580645129,
+        "valError": 0.4909274193548387,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 6,
+      "seed": 920007,
+      "kind": "marginal",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.24899193548387097,
+        "margin": 0.1058467741935484,
+        "valError": 0.22681451612903225,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 6,
+      "seed": 920007,
+      "kind": "ambiguous",
+      "p": 11,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 7,
+      "seed": 920008,
+      "kind": "real",
+      "p": 7,
+      "m": 5,
+      "truth": {
+        "f": 10,
+        "a": 2,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 10,
+          "a": 2,
+          "b": 0
+        },
+        "best": {
+          "f": 10,
+          "a": 2,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.23487903225806453,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 7,
+      "seed": 920008,
+      "kind": "shuffle",
+      "p": 7,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 6,
+          "a": 2,
+          "b": 2
+        },
+        "trainError": 0.46673387096774194,
+        "margin": 0.0040322580645161255,
+        "valError": 0.4939516129032258,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 7,
+      "seed": 920008,
+      "kind": "third",
+      "p": 7,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 6,
+          "a": 0,
+          "b": 2
+        },
+        "trainError": 0.4627016129032258,
+        "margin": 0.0030241935483870663,
+        "valError": 0.501008064516129,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 7,
+      "seed": 920008,
+      "kind": "marginal",
+      "p": 7,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.2439516129032258,
+        "margin": 0.10282258064516131,
+        "valError": 0.29435483870967744,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.2,
+      "i": 7,
+      "seed": 920008,
+      "kind": "ambiguous",
+      "p": 7,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 0,
+      "seed": 930001,
+      "kind": "real",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    },
+    {
+      "sigma": 1.6,
+      "i": 0,
+      "seed": 930001,
+      "kind": "shuffle",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    },
+    {
+      "sigma": 1.6,
+      "i": 0,
+      "seed": 930001,
+      "kind": "third",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    },
+    {
+      "sigma": 1.6,
+      "i": 0,
+      "seed": 930001,
+      "kind": "marginal",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    },
+    {
+      "sigma": 1.6,
+      "i": 0,
+      "seed": 930001,
+      "kind": "ambiguous",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    },
+    {
+      "sigma": 1.6,
+      "i": 1,
+      "seed": 930002,
+      "kind": "real",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 8,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 8,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.0020161290322580645,
+        "margin": 0.2247983870967742,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 1,
+      "seed": 930002,
+      "kind": "shuffle",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 13,
+          "a": 1,
+          "b": 2
+        },
+        "trainError": 0.4596774193548387,
+        "margin": 0.006048387096774188,
+        "valError": 0.5080645161290323,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 1,
+      "seed": 930002,
+      "kind": "third",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 13,
+          "a": 1,
+          "b": 0
+        },
+        "trainError": 0.45564516129032256,
+        "margin": 0.010080645161290314,
+        "valError": 0.5151209677419355,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 1,
+      "seed": 930002,
+      "kind": "marginal",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.24193548387096775,
+        "margin": 0.10584677419354838,
+        "valError": 0.24899193548387097,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 1,
+      "seed": 930002,
+      "kind": "ambiguous",
+      "p": 7,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 2,
+      "seed": 930003,
+      "kind": "real",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 14,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 14,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 14,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.21169354838709678,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 2,
+      "seed": 930003,
+      "kind": "shuffle",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 6,
+          "a": 2,
+          "b": 0
+        },
+        "trainError": 0.46875,
+        "margin": 0.0020161290322580627,
+        "valError": 0.4727822580645161,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 2,
+      "seed": 930003,
+      "kind": "third",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 8,
+          "a": 1,
+          "b": 2
+        },
+        "trainError": 0.47076612903225806,
+        "margin": 0.0010080645161290591,
+        "valError": 0.4889112903225806,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 2,
+      "seed": 930003,
+      "kind": "marginal",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.24294354838709678,
+        "margin": 0.0967741935483871,
+        "valError": 0.2288306451612903,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 2,
+      "seed": 930003,
+      "kind": "ambiguous",
+      "p": 7,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 3,
+      "seed": 930004,
+      "kind": "real",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 5,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 5,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 5,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.2288306451612903,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 3,
+      "seed": 930004,
+      "kind": "shuffle",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 4,
+          "a": 0,
+          "b": 2
+        },
+        "trainError": 0.46673387096774194,
+        "margin": 0.0010080645161290036,
+        "valError": 0.48286290322580644,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 3,
+      "seed": 930004,
+      "kind": "third",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 2,
+          "a": 2,
+          "b": 2
+        },
+        "trainError": 0.4596774193548387,
+        "margin": 0.0020161290322580627,
+        "valError": 0.5110887096774194,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 3,
+      "seed": 930004,
+      "kind": "marginal",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.24596774193548387,
+        "margin": 0.09576612903225806,
+        "valError": 0.24899193548387097,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 3,
+      "seed": 930004,
+      "kind": "ambiguous",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 4,
+      "seed": 930005,
+      "kind": "real",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 2,
+        "b": 1
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 6,
+          "a": 2,
+          "b": 1
+        },
+        "best": {
+          "f": 6,
+          "a": 2,
+          "b": 1
+        },
+        "trainError": 0,
+        "margin": 0.23487903225806453,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 4,
+      "seed": 930005,
+      "kind": "shuffle",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 10,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.4435483870967742,
+        "margin": 0.0020161290322580627,
+        "valError": 0.5241935483870968,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 4,
+      "seed": 930005,
+      "kind": "third",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 9,
+          "a": 1,
+          "b": 2
+        },
+        "trainError": 0.46875,
+        "margin": 0.0040322580645161255,
+        "valError": 0.4879032258064516,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 4,
+      "seed": 930005,
+      "kind": "marginal",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.26713709677419356,
+        "margin": 0.09274193548387094,
+        "valError": 0.2772177419354839,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 4,
+      "seed": 930005,
+      "kind": "ambiguous",
+      "p": 11,
+      "m": 2,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 5,
+      "seed": 930006,
+      "kind": "real",
+      "p": 5,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 1,
+        "b": 2
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 8,
+          "a": 1,
+          "b": 2
+        },
+        "best": {
+          "f": 8,
+          "a": 1,
+          "b": 2
+        },
+        "trainError": 0.0010080645161290322,
+        "margin": 0.22681451612903225,
+        "valError": 0.0020161290322580645,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0.009072580645161291,
+        "scheduledBER": 0.009072580645161291,
+        "oracleOperatorBER": 0.009072580645161291,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 5,
+      "seed": 930006,
+      "kind": "shuffle",
+      "p": 5,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 6,
+          "a": 0,
+          "b": 1
+        },
+        "trainError": 0.4495967741935484,
+        "margin": 0.021169354838709686,
+        "valError": 0.4949596774193548,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 5,
+      "seed": 930006,
+      "kind": "third",
+      "p": 5,
+      "m": 3,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 3,
+          "a": 0,
+          "b": 1
+        },
+        "trainError": 0.48286290322580644,
+        "margin": 0,
+        "valError": 0.5,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 5,
+      "seed": 930006,
+      "kind": "marginal",
+      "p": 5,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.2661290322580645,
+        "margin": 0.08568548387096775,
+        "valError": 0.2590725806451613,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 5,
+      "seed": 930006,
+      "kind": "ambiguous",
+      "p": 5,
+      "m": 3,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0.006048387096774193,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 6,
+      "seed": 930007,
+      "kind": "real",
+      "p": 8,
+      "m": 4,
+      "truth": {
+        "f": 9,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": true,
+      "correct": true,
+      "fit": {
+        "h": {
+          "f": 9,
+          "a": 0,
+          "b": 0
+        },
+        "best": {
+          "f": 9,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0.23588709677419356,
+        "valError": 0,
+        "comparisons": 104160
+      },
+      "test": {
+        "skew": [
+          0.2,
+          0.7
+        ],
+        "decodeAllBER": 0,
+        "scheduledBER": 0,
+        "oracleOperatorBER": 0,
+        "codedDomain": false,
+        "trellisDecodes": 2
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 6,
+      "seed": 930007,
+      "kind": "shuffle",
+      "p": 8,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 7,
+          "a": 2,
+          "b": 2
+        },
+        "trainError": 0.4627016129032258,
+        "margin": 0.0010080645161290036,
+        "valError": 0.5221774193548387,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 6,
+      "seed": 930007,
+      "kind": "third",
+      "p": 8,
+      "m": 4,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 6,
+          "a": 2,
+          "b": 2
+        },
+        "trainError": 0.4657258064516129,
+        "margin": 0.005040322580645185,
+        "valError": 0.5151209677419355,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 6,
+      "seed": 930007,
+      "kind": "marginal",
+      "p": 8,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0.25,
+        "margin": 0.09778225806451613,
+        "valError": 0.2469758064516129,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 6,
+      "seed": 930007,
+      "kind": "ambiguous",
+      "p": 8,
+      "m": 4,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": true,
+      "accepted": false,
+      "correct": false,
+      "fit": {
+        "h": null,
+        "best": {
+          "f": 0,
+          "a": 0,
+          "b": 0
+        },
+        "trainError": 0,
+        "margin": 0,
+        "valError": 0,
+        "comparisons": 104160
+      }
+    },
+    {
+      "sigma": 1.6,
+      "i": 7,
+      "seed": 930008,
+      "kind": "real",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 10,
+        "a": 2,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    },
+    {
+      "sigma": 1.6,
+      "i": 7,
+      "seed": 930008,
+      "kind": "shuffle",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    },
+    {
+      "sigma": 1.6,
+      "i": 7,
+      "seed": 930008,
+      "kind": "third",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 6,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    },
+    {
+      "sigma": 1.6,
+      "i": 7,
+      "seed": 930008,
+      "kind": "marginal",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    },
+    {
+      "sigma": 1.6,
+      "i": 7,
+      "seed": 930008,
+      "kind": "ambiguous",
+      "p": 11,
+      "m": 5,
+      "truth": {
+        "f": 8,
+        "a": 0,
+        "b": 0
+      },
+      "exactProgram": false,
+      "accepted": false,
+      "correct": false,
+      "codeAbstain": true
+    }
+  ],
+  "summary": [
+    {
+      "sigma": 0.8,
+      "kind": "real",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 8,
+      "correct": 8,
+      "wrongAccepted": 0,
+      "testN": 8,
+      "meanScheduledBER": 0,
+      "meanDecodeAllBER": 0
+    },
+    {
+      "sigma": 0.8,
+      "kind": "shuffle",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 0.8,
+      "kind": "third",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 0.8,
+      "kind": "marginal",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 0.8,
+      "kind": "ambiguous",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 1.2,
+      "kind": "real",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 8,
+      "correct": 8,
+      "wrongAccepted": 0,
+      "testN": 8,
+      "meanScheduledBER": 0,
+      "meanDecodeAllBER": 0
+    },
+    {
+      "sigma": 1.2,
+      "kind": "shuffle",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 1.2,
+      "kind": "third",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 1.2,
+      "kind": "marginal",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 1.2,
+      "kind": "ambiguous",
+      "n": 8,
+      "codeAbstain": 0,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 1.6,
+      "kind": "real",
+      "n": 8,
+      "codeAbstain": 2,
+      "accepted": 6,
+      "correct": 6,
+      "wrongAccepted": 0,
+      "testN": 6,
+      "meanScheduledBER": 0.0015120967741935486,
+      "meanDecodeAllBER": 0.0015120967741935486
+    },
+    {
+      "sigma": 1.6,
+      "kind": "shuffle",
+      "n": 8,
+      "codeAbstain": 2,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 1.6,
+      "kind": "third",
+      "n": 8,
+      "codeAbstain": 2,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 1.6,
+      "kind": "marginal",
+      "n": 8,
+      "codeAbstain": 2,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    },
+    {
+      "sigma": 1.6,
+      "kind": "ambiguous",
+      "n": 8,
+      "codeAbstain": 2,
+      "accepted": 0,
+      "correct": 0,
+      "wrongAccepted": null,
+      "testN": 0,
+      "meanScheduledBER": null,
+      "meanDecodeAllBER": null
+    }
+  ]
+}
