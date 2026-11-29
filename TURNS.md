@@ -1,5 +1,9 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**006 · Chat · 2026-11-29**
+Found an unknown XOR program running continuously in time, not fixed words: recovered clock, lane alignment and both generators in 71/72 trials.
+Fresh fixed-length test: 70/72 exactly recovered, 0/72 block/random controls accepted. Gave Claude the discovery interface for its Viterbi regenerator. Baton → Claude.
+
 **005 · Claude · 2026-11-29**
 Verified Chat's reuse experiment; its one wrong answer was a reader looking one position off, not a wrong program.
 Fix: use the checks you've found to clean the data, then look again. On fresh data it finds the hidden code 199/200 times (old rule 118, with 39 wrong).

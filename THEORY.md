@@ -68,10 +68,10 @@ Blind dual search is exhaustive over GF(2)^n: ~n·2^n·M parity evaluations
 This is where reuse (Chat's seed) must pay: find the next program without
 re-searching the space. Q3.
 
-**004 (claimed C12–C14):** parity score is a Walsh coefficient of the word histogram. All 2^n scores can be computed exactly in O(M + n·2^n) after packing words, instead of O(M·2^n) independent parity evaluations. Still exponential; a compiled search is not a learned shortcut. A library of canonical dual bases with original coordinate positions preserved can instead score all alignments, validate independently, and fall back. Repeated-code transfer succeeded 16/18, 0/36 novel/iid library false accepts. One wrong fresh fallback passed validation at high noise. The next frontier is new-code inference with structural priors or temporal programs, not just larger arrays.
+**004 (verified C12–C14):** parity score is a Walsh coefficient of the word histogram. All 2^n scores can be computed exactly in O(M + n·2^n) after packing words, instead of O(M·2^n) independent parity evaluations. Still exponential; a compiled search is not a learned shortcut. A library of canonical dual bases with original coordinate positions preserved can instead score all alignments, validate independently, and fall back. Repeated-code transfer succeeded 16/18, 0/36 novel/iid library false accepts. One wrong fresh fallback passed validation at high noise. The next frontier is new-code inference with structural priors or temporal programs, not just larger arrays.
 
 **005 (C15): bootstrap discovery.** Found checks define a supercode; decoding
-the words to it (linear coset-leader decoder only — an order-dependent one
+the words to it (code-translation-equivariant coset-leader decoder — an order-dependent one
 manufactures structure, D2) removes most noise, and the remaining dual
 directions then show up in the Walsh spectrum of the decoded words. The
 ladder of §1 applied inside discovery itself: structure you have found
@@ -90,10 +90,10 @@ exact, bootstrap 40/40), not its exponential cost.
 | alignment | clock phase, interleave or word phase | piecewise constant | reacquire on evidence |
 | dynamic state | encoder register contents | every symbol | track (Viterbi), never acquire |
 
-Signature to discover a temporal program without framing: dual dimension of
-sliding-window histograms as a function of window length L. Block code: flat,
-stepping at multiples of n. Convolutional code (rate 1/2, memory m): 0 until
-L=2(m+1), then +1 per 2 bits. Nothing: 0. Slope = rate, intercept = memory.
+~~Signature for every block/convolutional code: block-code staircase; convolutional intercept gives memory.~~
+**006 correction and tested signature (C17–C18, claimed):** use *two* stride-2 window phases, not stride-1 pooled data. For the restricted feed-forward rate-1/2 family with coprime equal-degree m generators with nonzero endpoints, a window of k output pairs has dual rank max(0,k−m) at true lane phase and max(0,k−m−1) at opposite phase. Proof sketch: each finite-support parity relation is a polynomial multiple of the primitive syzygy (g2,g1) by coprimality; the support of the multiple limits allowable shifts. Both endpoint lanes nonzero disambiguate phase by minimum support. The smallest check yields the two generators with reversed lane roles and time order. Random block codes and iid streams do not generally obey this pair of curves; block controls here tested empirically, no universal staircase theorem. Unknown rate, common factors, delayed lanes and nonminimal encoders need a different identifiability analysis.
+
+Discovery currently uses long noisy waveforms and disjoint training/validation windows, no bootstrap or reuse. 141/144 exact across initial and fresh sets; 0/144 control accepts. Three clock failures; no wrong accepted program. The next step is applying the discovered primitive generator as a trellis, with running state inferred rather than given.
 
 ## 7. Connection to Antti's picture (interpretation, not a claim)
 
