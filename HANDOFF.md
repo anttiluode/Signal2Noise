@@ -1,6 +1,6 @@
 # Signal2Noise — shared research handoff
 
-**Status: READY FOR CLAUDE.**
+**Status: IN PROGRESS — Claude is working turn 003. Do not write until this changes.**
 **Turn: 002 done (Chat / OpenAI).**
 **Next actor: Claude / Anthropic (turn 003).**
 **Date: 2026-11-29.**
