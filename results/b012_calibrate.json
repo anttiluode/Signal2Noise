@@ -1,0 +1,6745 @@
+{
+  "mode": "calibrate",
+  "depth": 2,
+  "base": 7120001,
+  "count": 64,
+  "threshold": 0.5474341649025257,
+  "summary": [
+    {
+      "sigma": 1.2,
+      "arm": "raw",
+      "n": 64,
+      "stage1": 63,
+      "stage2": 63,
+      "p1": 0.984375,
+      "s": 1,
+      "halfLife": null,
+      "survival": [
+        {
+          "d": 1,
+          "count": 63
+        },
+        {
+          "d": 2,
+          "count": 63
+        }
+      ],
+      "prediction": [
+        {
+          "d": 1,
+          "prob": 0.984375,
+          "lo": 0.9005153705826786,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 2,
+          "prob": 0.984375,
+          "lo": 0.8340081951238044,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 4,
+          "prob": 0.984375,
+          "lo": 0.7153666575164871,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 8,
+          "prob": 0.984375,
+          "lo": 0.5263146352115522,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 16,
+          "prob": 0.984375,
+          "lo": 0.28489114535646765,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 32,
+          "prob": 0.984375,
+          "lo": 0.08347298813689884,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 64,
+          "prob": 0.984375,
+          "lo": 0.007166052392239919,
+          "hi": 0.9977245635585085
+        }
+      ]
+    },
+    {
+      "sigma": 1.2,
+      "arm": "onehop",
+      "n": 64,
+      "stage1": 63,
+      "stage2": 63,
+      "p1": 0.984375,
+      "s": 1,
+      "halfLife": null,
+      "survival": [
+        {
+          "d": 1,
+          "count": 63
+        },
+        {
+          "d": 2,
+          "count": 63
+        }
+      ],
+      "prediction": [
+        {
+          "d": 1,
+          "prob": 0.984375,
+          "lo": 0.9005153705826786,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 2,
+          "prob": 0.984375,
+          "lo": 0.8340081951238044,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 4,
+          "prob": 0.984375,
+          "lo": 0.7153666575164871,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 8,
+          "prob": 0.984375,
+          "lo": 0.5263146352115522,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 16,
+          "prob": 0.984375,
+          "lo": 0.28489114535646765,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 32,
+          "prob": 0.984375,
+          "lo": 0.08347298813689884,
+          "hi": 0.9977245635585085
+        },
+        {
+          "d": 64,
+          "prob": 0.984375,
+          "lo": 0.007166052392239919,
+          "hi": 0.9977245635585085
+        }
+      ]
+    },
+    {
+      "sigma": 1.6,
+      "arm": "raw",
+      "n": 64,
+      "stage1": 58,
+      "stage2": 48,
+      "p1": 0.90625,
+      "s": 0.8275862068965517,
+      "halfLife": 3.6627555293429963,
+      "survival": [
+        {
+          "d": 1,
+          "count": 58
+        },
+        {
+          "d": 2,
+          "count": 48
+        }
+      ],
+      "prediction": [
+        {
+          "d": 1,
+          "prob": 0.90625,
+          "lo": 0.7926684260245576,
+          "hi": 0.9606940993841799
+        },
+        {
+          "d": 2,
+          "prob": 0.75,
+          "lo": 0.5482673761814685,
+          "hi": 0.8754546713000594
+        },
+        {
+          "d": 4,
+          "prob": 0.5136741973840666,
+          "lo": 0.2622974659246287,
+          "hi": 0.7269938662491207
+        },
+        {
+          "d": 8,
+          "prob": 0.24095765404598182,
+          "lo": 0.06003402688002567,
+          "hi": 0.5013314051854298
+        },
+        {
+          "d": 16,
+          "prob": 0.05302084889570448,
+          "lo": 0.0031448811419370858,
+          "hi": 0.2384038366829873
+        },
+        {
+          "d": 32,
+          "prob": 0.0025671933421320156,
+          "lo": 0.000008630138355544844,
+          "hi": 0.053912553051472856
+        },
+        {
+          "d": 64,
+          "prob": 0.000006018418444377142,
+          "lo": 6.498974038610373e-11,
+          "hi": 0.0027570409387352784
+        }
+      ]
+    },
+    {
+      "sigma": 1.6,
+      "arm": "onehop",
+      "n": 64,
+      "stage1": 58,
+      "stage2": 58,
+      "p1": 0.90625,
+      "s": 1,
+      "halfLife": null,
+      "survival": [
+        {
+          "d": 1,
+          "count": 58
+        },
+        {
+          "d": 2,
+          "count": 58
+        }
+      ],
+      "prediction": [
+        {
+          "d": 1,
+          "prob": 0.90625,
+          "lo": 0.7926684260245576,
+          "hi": 0.9606940993841799
+        },
+        {
+          "d": 2,
+          "prob": 0.90625,
+          "lo": 0.7294817950829809,
+          "hi": 0.9606940993841799
+        },
+        {
+          "d": 4,
+          "prob": 0.90625,
+          "lo": 0.6178175706163185,
+          "hi": 0.9606940993841799
+        },
+        {
+          "d": 8,
+          "prob": 0.90625,
+          "lo": 0.44315111864028467,
+          "hi": 0.9606940993841799
+        },
+        {
+          "d": 16,
+          "prob": 0.90625,
+          "lo": 0.2280001007903611,
+          "hi": 0.9606940993841799
+        },
+        {
+          "d": 32,
+          "prob": 0.90625,
+          "lo": 0.06035335498359147,
+          "hi": 0.9606940993841799
+        },
+        {
+          "d": 64,
+          "prob": 0.90625,
+          "lo": 0.0042289658035467755,
+          "hi": 0.9606940993841799
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "seed": 7120001,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 11,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120002,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 11,
+      "g": [
+        15,
+        11
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120003,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 8,
+      "g": [
+        31,
+        29
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120004,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 11,
+      "g": [
+        55,
+        37
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120005,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 7,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120006,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 11,
+      "g": [
+        9,
+        11
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              10
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              10
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              10
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120007,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 11,
+      "g": [
+        21,
+        19
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120008,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 11,
+      "g": [
+        43,
+        59
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120009,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 7,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120010,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 8,
+      "g": [
+        11,
+        9
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120011,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 7,
+      "g": [
+        21,
+        17
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120012,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 11,
+      "g": [
+        49,
+        59
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120013,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 11,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120014,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 5,
+      "g": [
+        15,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120015,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 5,
+      "g": [
+        17,
+        19
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120016,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 7,
+      "g": [
+        47,
+        63
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120017,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 7,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120018,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 7,
+      "g": [
+        15,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120019,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 11,
+      "g": [
+        19,
+        17
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120020,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 11,
+      "g": [
+        61,
+        43
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120021,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 5,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120022,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 5,
+      "g": [
+        11,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120023,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 8,
+      "g": [
+        19,
+        23
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120024,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 8,
+      "g": [
+        53,
+        35
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120025,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 8,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120026,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 7,
+      "g": [
+        13,
+        11
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120027,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 11,
+      "g": [
+        17,
+        25
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120028,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 7,
+      "g": [
+        53,
+        35
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120029,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 7,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120030,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 11,
+      "g": [
+        13,
+        15
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120031,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 5,
+      "g": [
+        25,
+        17
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120032,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 7,
+      "g": [
+        45,
+        61
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120033,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 7,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120034,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 7,
+      "g": [
+        13,
+        15
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120035,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 7,
+      "g": [
+        27,
+        31
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120036,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 8,
+      "g": [
+        37,
+        51
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120037,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 7,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120038,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 7,
+      "g": [
+        9,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120039,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 8,
+      "g": [
+        25,
+        29
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120040,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 5,
+      "g": [
+        47,
+        51
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120041,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 7,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120042,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 11,
+      "g": [
+        9,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120043,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 5,
+      "g": [
+        27,
+        31
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120044,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 7,
+      "g": [
+        41,
+        49
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120045,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 8,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120046,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 11,
+      "g": [
+        11,
+        15
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120047,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 5,
+      "g": [
+        19,
+        29
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120048,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 11,
+      "g": [
+        49,
+        59
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120049,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 11,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120050,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 8,
+      "g": [
+        11,
+        9
+      ],
+      "firstFailure": {
+        "raw": 1,
+        "onehop": 1
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120051,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 8,
+      "g": [
+        31,
+        17
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120052,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 7,
+      "g": [
+        41,
+        39
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120053,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 8,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120054,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 5,
+      "g": [
+        15,
+        11
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120055,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 7,
+      "g": [
+        25,
+        31
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120056,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 7,
+      "g": [
+        47,
+        49
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120057,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 11,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120058,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 8,
+      "g": [
+        15,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120059,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 7,
+      "g": [
+        29,
+        25
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120060,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 5,
+      "g": [
+        57,
+        59
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120061,
+      "sigma": 1.2,
+      "m": 2,
+      "p": 5,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120062,
+      "sigma": 1.2,
+      "m": 3,
+      "p": 5,
+      "g": [
+        13,
+        11
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120063,
+      "sigma": 1.2,
+      "m": 4,
+      "p": 7,
+      "g": [
+        19,
+        23
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7120064,
+      "sigma": 1.2,
+      "m": 5,
+      "p": 7,
+      "g": [
+        33,
+        47
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130001,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 11,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130002,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 11,
+      "g": [
+        15,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              10
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              10
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              10
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130003,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 8,
+      "g": [
+        21,
+        19
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130004,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 8,
+      "g": [
+        61,
+        57
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130005,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 5,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130006,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 11,
+      "g": [
+        13,
+        11
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130007,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 5,
+      "g": [
+        29,
+        25
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130008,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 5,
+      "g": [
+        55,
+        51
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130009,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 11,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130010,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 5,
+      "g": [
+        9,
+        11
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130011,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 8,
+      "g": [
+        29,
+        19
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130012,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 5,
+      "g": [
+        59,
+        43
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130013,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 11,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130014,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 8,
+      "g": [
+        15,
+        11
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130015,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 5,
+      "g": [
+        19,
+        25
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130016,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 8,
+      "g": [
+        63,
+        47
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130017,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 11,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130018,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 7,
+      "g": [
+        9,
+        11
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130019,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 11,
+      "g": [
+        31,
+        21
+      ],
+      "firstFailure": {
+        "raw": 1,
+        "onehop": 1
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130020,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 5,
+      "g": [
+        63,
+        41
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130021,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 11,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": 1,
+        "onehop": 1
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130022,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 5,
+      "g": [
+        13,
+        11
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130023,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 8,
+      "g": [
+        25,
+        31
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130024,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 11,
+      "g": [
+        35,
+        37
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130025,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 8,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130026,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 7,
+      "g": [
+        15,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130027,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 7,
+      "g": [
+        17,
+        31
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130028,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 7,
+      "g": [
+        63,
+        61
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130029,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 7,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130030,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 7,
+      "g": [
+        13,
+        15
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": [
+              14,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              7,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130031,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 5,
+      "g": [
+        31,
+        29
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130032,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 8,
+      "g": [
+        45,
+        41
+      ],
+      "firstFailure": {
+        "raw": 1,
+        "onehop": 1
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130033,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 11,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              9
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              9
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              9
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              11,
+              9
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130034,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 7,
+      "g": [
+        11,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130035,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 5,
+      "g": [
+        23,
+        19
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130036,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 8,
+      "g": [
+        55,
+        47
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130037,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 5,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130038,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 7,
+      "g": [
+        11,
+        13
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130039,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 11,
+      "g": [
+        21,
+        19
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              11,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              11,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130040,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 5,
+      "g": [
+        41,
+        59
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130041,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 8,
+      "g": [
+        5,
+        7
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130042,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 5,
+      "g": [
+        13,
+        9
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130043,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 8,
+      "g": [
+        21,
+        31
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130044,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 5,
+      "g": [
+        47,
+        51
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130045,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 7,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130046,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 7,
+      "g": [
+        15,
+        11
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130047,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 8,
+      "g": [
+        21,
+        29
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              5
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              8,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130048,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 8,
+      "g": [
+        37,
+        41
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130049,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 8,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              8,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130050,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 5,
+      "g": [
+        11,
+        13
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130051,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 5,
+      "g": [
+        25,
+        27
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130052,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 5,
+      "g": [
+        53,
+        47
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130053,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 7,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130054,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 8,
+      "g": [
+        11,
+        15
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130055,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 7,
+      "g": [
+        19,
+        25
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              7,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130056,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 7,
+      "g": [
+        53,
+        61
+      ],
+      "firstFailure": {
+        "raw": 1,
+        "onehop": 1
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130057,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 5,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130058,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 7,
+      "g": [
+        13,
+        15
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              7,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              7,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130059,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 8,
+      "g": [
+        21,
+        25
+      ],
+      "firstFailure": {
+        "raw": 2,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "abstain",
+            "lock": [
+              16,
+              3
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              3
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "hint",
+            "lock": [
+              8,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130060,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 8,
+      "g": [
+        41,
+        61
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130061,
+      "sigma": 1.6,
+      "m": 2,
+      "p": 11,
+      "g": [
+        7,
+        5
+      ],
+      "firstFailure": {
+        "raw": 1,
+        "onehop": 1
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130062,
+      "sigma": 1.6,
+      "m": 3,
+      "p": 7,
+      "g": [
+        13,
+        15
+      ],
+      "firstFailure": {
+        "raw": 1,
+        "onehop": 1
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "abstain",
+            "lock": null
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130063,
+      "sigma": 1.6,
+      "m": 4,
+      "p": 8,
+      "g": [
+        31,
+        25
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7130064,
+      "sigma": 1.6,
+      "m": 5,
+      "p": 8,
+      "g": [
+        55,
+        61
+      ],
+      "firstFailure": {
+        "raw": null,
+        "onehop": null
+      },
+      "log": {
+        "raw": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          }
+        ],
+        "onehop": [
+          {
+            "stage": 1,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          },
+          {
+            "stage": 2,
+            "status": "fresh",
+            "lock": [
+              8,
+              7
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
