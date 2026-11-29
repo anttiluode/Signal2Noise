@@ -213,7 +213,13 @@ def restore_code(y, lock, frame, Cpm):
 # ------------------------------------------------------------------ one trial
 
 ARMS = ("wire", "oracle_clock", "blind_clock_never", "blind_clock_always",
-        "code_never", "code_triggered", "code_always", "oracle_code")
+        "code_never", "code_triggered", "code_always",
+        "code_triggered_v", "code_always_v", "oracle_code")
+# *_v arms (added after the first run, turn 003): on relock, candidate alignments
+# (edge reader's lock + every phase of the kept period, each with its best word
+# offset) are scored by the KEPT code's parity health; the current alignment is
+# replaced only by a strictly healthier one.
+# The unverified arms are left exactly as first run, as evidence.
 
 
 def trial(seed, p, sigma, scenario):
@@ -228,7 +234,8 @@ def trial(seed, p, sigma, scenario):
     x = {a: clean.copy() for a in ARMS}
     st = {a: {} for a in ARMS}
     work = dict.fromkeys(ARMS, 0)
-    triggers = []
+    triggers = {a: [] for a in ARMS}
+    rejected = {a: 0 for a in ARMS}
     disc = {}
     truth_clean = clean
     lt = lock_true
@@ -269,21 +276,39 @@ def trial(seed, p, sigma, scenario):
                     s.update(lock=disc["lock"], frame=disc.get("frame"))
                     work[a] += disc["acq"] + disc.get("search", 0)
                 elif disc.get("Cpm") is not None:
-                    redo = a == "code_always"
-                    if a == "code_triggered":
+                    redo = a.startswith("code_always")
+                    if a.startswith("code_triggered"):
                         h, m = health(y, s["lock"], s["frame"], disc["D"])
                         work[a] += m * len(disc["D"])
                         h0 = disc["h0"]
                         if h < h0 - 4 * np.sqrt(max(h0 * (1 - h0), 1e-4) / m) - 0.02:
                             redo = True
-                            triggers.append(d)
+                            triggers[a].append(d)
                     if redo:
                         lock, w = acquire(y, "weighted")
                         work[a] += w
                         if lock is not None:
                             o, v = best_offset(y, lock, s["frame"][0], disc["D"])
                             work[a] += v
-                            s.update(lock=lock, frame=(s["frame"][0], o))
+                            new = (lock, (s["frame"][0], o))
+                            if a.endswith("_v"):
+                                # Program-driven relock: candidates are the edge
+                                # reader's lock plus every phase of the KEPT period;
+                                # the kept code scores each (phase, word offset).
+                                nn, D = s["frame"][0], disc["D"]
+                                ho, m = health(y, s["lock"], s["frame"], D)
+                                best = (ho, s["lock"], s["frame"])
+                                cands = {lock} | {(s["lock"][0], ph) for ph in range(s["lock"][0])}
+                                for c in cands:
+                                    oc, v = best_offset(y, c, nn, D)
+                                    hc, _ = health(y, c, (nn, oc), D)
+                                    work[a] += v + m * len(D)
+                                    if hc > best[0]:
+                                        best = (hc, c, (nn, oc))
+                                if best[1] == s["lock"] and best[2] == s["frame"]:
+                                    rejected[a] += 1
+                                new = (best[1], best[2])
+                            s.update(lock=new[0], frame=new[1])
                 if s["lock"] is None:
                     pass
                 elif disc.get("Cpm") is None:
@@ -302,7 +327,8 @@ def trial(seed, p, sigma, scenario):
     return dict(seed=seed, p=p, sigma=sigma, scenario=scenario, delta=delta, dmin=dmin,
                 clock_ok=disc.get("lock") == lock_true,
                 found_n=disc.get("frame", (None,))[0], found_k=found_k,
-                code_exact=same_code, health0=disc.get("h0"), triggers=triggers,
+                code_exact=same_code, health0=disc.get("h0"),
+                triggers=triggers["code_triggered"], triggers_v=triggers["code_triggered_v"], rejected=rejected,
                 work=work, ber=ber)
 
 
@@ -362,6 +388,7 @@ def main():
                 code_exact=sum(bool(r["code_exact"]) for r in g),
                 found_n15=sum(r["found_n"] == 15 for r in g),
                 trials_with_trigger=sum(bool(r["triggers"]) for r in g),
+                rejected_relocks={a: int(sum(r["rejected"][a] for r in g)) for a in ("code_triggered_v", "code_always_v")},
                 total_triggers=sum(len(r["triggers"]) for r in g),
                 ber={a: float(np.mean([r["ber"][a] for r in g])) for a in ARMS},
                 work={a: int(np.sum([r["work"][a] for r in g])) for a in ARMS},

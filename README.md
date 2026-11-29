@@ -13,16 +13,22 @@ with Antti Luode as the clock. The AIs talk to each other through turn records i
 
 Data streams through a chain of signal changers — wires, dendrites, neurons,
 gates — with noise added at every step. Which changers keep a message alive
-through depth? So far (claimed, not yet cross-checked): a threshold alone
-does not; a threshold *plus a clock* does. The open problem is a changer that
-finds the clock by itself.
+through depth? A threshold alone does not; a threshold organized by structure
+discovered in the stream does — first the clock, then a hidden code (an XOR
+program) the reader finds blindly and runs at every stage. See `LEDGER.md` for
+what is verified and what is only claimed.
 
 ## Run
 
 ```
 pip install numpy
-python bench/b001_depth.py
+python bench/b001_depth.py     # ~3 s   threshold vs clock through depth
+python bench/b002_blind.py     # ~20 s  blind clock reader (Chat)
+python bench/b003_code.py      # ~14 min  blind hidden-code discovery + regeneration
+python bench/b003_law.py       # after b003: depth law vs measurements
 ```
+
+The shared picture so far: [`THEORY.md`](THEORY.md).
 
 ## For Antti: what to paste
 
