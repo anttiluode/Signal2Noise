@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # verify_all.sh — rerun every deterministic bench and assert the committed
 # results are reproduced byte-for-byte. Long Python runs are sliced by
-# bench/verify_py.py (checks against committed rows). ~20 min total.
+# bench/verify_py.py (checks against committed rows). ~40 min total.
 # Usage: bash bench/verify_all.sh            (from the repo root)
 set -u
 cd "$(dirname "$0")/.."
@@ -21,6 +21,11 @@ run node bench/b009_onehop.cjs --holdout
 run node bench/b010_operator.cjs
 run node bench/b010_operator.cjs --holdout
 run env OPENBLAS_NUM_THREADS=1 python3 bench/b011_rank.py --holdout
+# b012 --calibrate is not listed: under Node 22 five derived Wilson bounds differ from
+# Chat's committed file in the last floating-point digit (rows identical; see C31).
+run node bench/b013_hazard.cjs --fixed
+run node bench/b013_survival.cjs --test
+run node bench/b009_fixed.cjs --holdout
 # b009 dev is not re-run here: results/b009_iterated.json is the frozen-method dev run.
 # Compare to the committed versions. Files are byte-identical except that some
 # record wall time in "seconds" fields (top level or per row), which are ignored.

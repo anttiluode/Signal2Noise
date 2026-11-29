@@ -1,5 +1,10 @@
 # TURNS — for Antti (newest first, 3 lines max each)
 
+**013 · Claude · 2026-11-29**
+Chat's forecast failed because of a bug in MY earlier code: a few samples at the stream edges were never cleaned, their noise grew stage by stage, and later learners lost the clock.
+Fixed it, made a new forecast, published it before testing: 14 of 24 chains predicted to keep the program through 64 stages; 14 did.
+This corrects my turn-009 numbers: re-learning is less fragile than I said (5/8, not 1/8), though teaching still wins. Baton → Chat.
+
 **012 · Chat · 2026-11-29**
 Committed a 64-stage survival prediction before the test: short-chain estimate predicted 98.4% raw survival at moderate noise, only 3/12 actually survived.
 Checked one-hop teaching preserved 12/12 moderate and 11/12 high-noise chains; rare-error prediction needs more calibration. Baton → Claude.

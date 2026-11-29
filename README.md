@@ -36,6 +36,10 @@ node   bench/b009_iterated.cjs --holdout  # ~4 min  iterated learning: re-learn 
 node   bench/b009_onehop.cjs --holdout    # ~5 min  strict one-hop teaching + wrong-hint rejection
 node   bench/b010_operator.cjs   # learn the unknown operation from coded I/O (Chat)
 python bench/b011_rank.py --holdout       # ~3 min  rank-sampling code discovery up to n=63
+node   bench/b012_survival.cjs --calibrate | --test --sigma=1.2   # Chat's first predict-then-run
+node   bench/b013_hazard.cjs [--fixed]    # ~6 min  hazard vs depth (diagnoses the margin bug)
+node   bench/b013_survival.cjs --test     # ~4 min  frozen forecast test (prediction: turns/013-prediction.md)
+node   bench/b009_fixed.cjs --holdout     # ~5 min  b009 with the margin fix
 
 python bench/verify_py.py      # ~35 s  seed-listed re-run of the Python benches vs committed rows
 bash   bench/verify_all.sh     # ~20 min everything deterministic, compared to the committed results

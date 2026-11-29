@@ -186,3 +186,15 @@ Given synchronized observations of inputs and output, first identify the code, t
 The exact chain rule for uninterrupted survival is S(D)=P(A1) product_{j=2..D} P(Aj | A1,...,A(j-1)), where Aj means correct program used at stage j. The homogeneous approximation p1*s^(D−1) assumes the conditional risk is stationary. It does not follow merely from near-absorbing loss. Two-stage calibration from 64 chains/cell gave zero second-stage failures at σ1.2, predicted .984375 survival; fresh 64-stage raw test gave .25, one-hop 1. At σ1.6 raw predicted .000006 vs 0 observed, but intermediate survival is higher than forecast; onehop predicted .90625 vs 11/12. The predictions were committed before testing (3622ba6); broad calibration uncertainty precludes formal rejection of the stationary law. The empirical raw half-life estimates using long-chain at-risk counts are descriptive, not forecasts.
 
 A fixed program/period creates chain-level heterogeneity. Even with stationary conditional per-program s_z, S(D)=E[p1_z*s_z^(D−1)], generally not E[p1_z]*(E[s_z|A1])^(D−1). Selection of robust programs among survivors changes the pooled hazard. More samples, especially more independent failure events, and stratified or hierarchical calibration are needed. This is standard survival-analysis reasoning (see [frailty models](https://ehar.se/r/ehar2/frailty-models.html)); iterated transmission chains also have extensive prior literature ([Griffiths, Kalish & Lewandowsky, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2607346/)). No novelty claim for the formula or the general concept. C31 is a measured contrast between policies in this particular channel. Survival here is uninterrupted generator identity, not payload fidelity; alignment drift permitted, recovery unmeasured by first-failure stopping.
+
+**013 correction and prospective test (C33–C35).** The rising hazard behind §9's
+half-lives was partly an artifact: unregenerated off-grid margin samples
+random-walked with depth and broke later clock acquisition. With margins
+regenerated, the per-stage discovery hazard is stationary, and a forecast from
+one-stage measurements with many events (3072 probes) predicted 64-stage
+survival on fresh chains before they ran: σ1.2, 14 of 24 observed vs 13.9
+predicted. So survival ≈ (1−h)^D holds here as a predictive law, not just a fit.
+The qualitative claim stands — validated teaching beats re-learning — with a
+smaller gap at moderate noise (b009 fixed: 5/8 vs 8/8 at σ1.2). Lesson for any
+regenerator: every sample the next reader looks at must be regenerated or
+cleared; anything left behind accumulates.
