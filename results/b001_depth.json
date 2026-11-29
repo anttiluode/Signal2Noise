@@ -1,0 +1,777 @@
+{
+ "command": "python bench/b001_depth.py",
+ "note": "sigma=0.8 per stage, spb=8, 4000 bits, seed=1",
+ "utc": "2026-11-29T13:39:01Z",
+ "results": [
+  {
+   "stage": "identity",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.00025,
+   "snr_db": 2.002651904081812
+  },
+  {
+   "stage": "identity",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.0045,
+   "snr_db": -1.0686212733585823
+  },
+  {
+   "stage": "identity",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.04025,
+   "snr_db": -4.101135292485737
+  },
+  {
+   "stage": "identity",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.1125,
+   "snr_db": -7.164084200049191
+  },
+  {
+   "stage": "identity",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.187,
+   "snr_db": -10.118392023309328
+  },
+  {
+   "stage": "identity",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.2695,
+   "snr_db": -13.050498381085585
+  },
+  {
+   "stage": "identity",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.335,
+   "snr_db": -16.268195505294955
+  },
+  {
+   "stage": "lowpass(a=0.3)",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.00925,
+   "snr_db": 3.0746357928467765
+  },
+  {
+   "stage": "lowpass(a=0.3)",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.222,
+   "snr_db": -2.772751805127451
+  },
+  {
+   "stage": "lowpass(a=0.3)",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.4095,
+   "snr_db": -12.393479773873322
+  },
+  {
+   "stage": "lowpass(a=0.3)",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.4885,
+   "snr_db": -34.226416988985456
+  },
+  {
+   "stage": "lowpass(a=0.3)",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.496,
+   "snr_db": -45.05007076471372
+  },
+  {
+   "stage": "lowpass(a=0.3)",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.4885,
+   "snr_db": -39.322295100025976
+  },
+  {
+   "stage": "lowpass(a=0.3)",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.496,
+   "snr_db": -37.09711898991707
+  },
+  {
+   "stage": "tanh(b=1.0)",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.00025,
+   "snr_db": 3.455100262104142
+  },
+  {
+   "stage": "tanh(b=1.0)",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.013,
+   "snr_db": -1.1050665520292144
+  },
+  {
+   "stage": "tanh(b=1.0)",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.123,
+   "snr_db": -7.188632803081925
+  },
+  {
+   "stage": "tanh(b=1.0)",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.34725,
+   "snr_db": -16.77449684232419
+  },
+  {
+   "stage": "tanh(b=1.0)",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.48475,
+   "snr_db": -34.50374596086203
+  },
+  {
+   "stage": "tanh(b=1.0)",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.4985,
+   "snr_db": -59.63325590053563
+  },
+  {
+   "stage": "tanh(b=1.0)",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.5085,
+   "snr_db": -48.31755562555557
+  },
+  {
+   "stage": "tanh(b=3.0)",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.0005,
+   "snr_db": 3.3782265275323544
+  },
+  {
+   "stage": "tanh(b=3.0)",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.01725,
+   "snr_db": -1.4818193048228843
+  },
+  {
+   "stage": "tanh(b=3.0)",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.12775,
+   "snr_db": -7.651575445169624
+  },
+  {
+   "stage": "tanh(b=3.0)",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.35175,
+   "snr_db": -17.497594925664025
+  },
+  {
+   "stage": "tanh(b=3.0)",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.48575,
+   "snr_db": -35.27426853474675
+  },
+  {
+   "stage": "tanh(b=3.0)",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.501,
+   "snr_db": -50.167856086237
+  },
+  {
+   "stage": "tanh(b=3.0)",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.502,
+   "snr_db": -44.696519974973164
+  },
+  {
+   "stage": "tanh(b=10.0)",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.0015,
+   "snr_db": 2.690391895490116
+  },
+  {
+   "stage": "tanh(b=10.0)",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.018,
+   "snr_db": -1.6673830386039954
+  },
+  {
+   "stage": "tanh(b=10.0)",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.11425,
+   "snr_db": -7.328871533562169
+  },
+  {
+   "stage": "tanh(b=10.0)",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.3325,
+   "snr_db": -16.221942470606823
+  },
+  {
+   "stage": "tanh(b=10.0)",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.48025,
+   "snr_db": -32.93747558414737
+  },
+  {
+   "stage": "tanh(b=10.0)",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.50675,
+   "snr_db": -54.439005410738815
+  },
+  {
+   "stage": "tanh(b=10.0)",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.5,
+   "snr_db": -45.66309766103262
+  },
+  {
+   "stage": "snap",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.003,
+   "snr_db": 2.1926823650252336
+  },
+  {
+   "stage": "snap",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.02825,
+   "snr_db": -1.9625946443496398
+  },
+  {
+   "stage": "snap",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.1345,
+   "snr_db": -7.468722230780653
+  },
+  {
+   "stage": "snap",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.34325,
+   "snr_db": -16.26161155454362
+  },
+  {
+   "stage": "snap",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.47925,
+   "snr_db": -32.46143683875695
+  },
+  {
+   "stage": "snap",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.5025,
+   "snr_db": -59.99999565705301
+  },
+  {
+   "stage": "snap",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.496,
+   "snr_db": -50.827207122185385
+  },
+  {
+   "stage": "lowpass(a=0.3)+tanh(b=3.0)",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.0075,
+   "snr_db": 3.7548083017899136
+  },
+  {
+   "stage": "lowpass(a=0.3)+tanh(b=3.0)",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.1595,
+   "snr_db": -1.9986395065241784
+  },
+  {
+   "stage": "lowpass(a=0.3)+tanh(b=3.0)",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.41925,
+   "snr_db": -11.837414562845323
+  },
+  {
+   "stage": "lowpass(a=0.3)+tanh(b=3.0)",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.495,
+   "snr_db": -35.68873006435665
+  },
+  {
+   "stage": "lowpass(a=0.3)+tanh(b=3.0)",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.50175,
+   "snr_db": -68.46812480247353
+  },
+  {
+   "stage": "lowpass(a=0.3)+tanh(b=3.0)",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.49825,
+   "snr_db": -48.37197411824225
+  },
+  {
+   "stage": "lowpass(a=0.3)+tanh(b=3.0)",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.50925,
+   "snr_db": -34.47569886725621
+  },
+  {
+   "stage": "lowpass(a=0.3)+snap",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.01275,
+   "snr_db": 2.5954031577421133
+  },
+  {
+   "stage": "lowpass(a=0.3)+snap",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.13475,
+   "snr_db": -2.1275899507814735
+  },
+  {
+   "stage": "lowpass(a=0.3)+snap",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.3985,
+   "snr_db": -10.80157407985597
+  },
+  {
+   "stage": "lowpass(a=0.3)+snap",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.49125,
+   "snr_db": -29.510465595464627
+  },
+  {
+   "stage": "lowpass(a=0.3)+snap",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.49675,
+   "snr_db": -41.87032312957968
+  },
+  {
+   "stage": "lowpass(a=0.3)+snap",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.49725,
+   "snr_db": -46.02049133830195
+  },
+  {
+   "stage": "lowpass(a=0.3)+snap",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.50275,
+   "snr_db": -41.87032312957968
+  },
+  {
+   "stage": "box(8)+tanh(b=3.0)",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.003,
+   "snr_db": 6.974100733098138
+  },
+  {
+   "stage": "box(8)+tanh(b=3.0)",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.025,
+   "snr_db": 4.295805384630021
+  },
+  {
+   "stage": "box(8)+tanh(b=3.0)",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.11525,
+   "snr_db": 0.19990480455152243
+  },
+  {
+   "stage": "box(8)+tanh(b=3.0)",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.25375,
+   "snr_db": -4.585363587152233
+  },
+  {
+   "stage": "box(8)+tanh(b=3.0)",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.3715,
+   "snr_db": -10.562472082578328
+  },
+  {
+   "stage": "box(8)+tanh(b=3.0)",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.45325,
+   "snr_db": -20.165744643470877
+  },
+  {
+   "stage": "box(8)+tanh(b=3.0)",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.49375,
+   "snr_db": -36.61389243587132
+  },
+  {
+   "stage": "box(8)+snap",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.0045,
+   "snr_db": 5.348064211683328
+  },
+  {
+   "stage": "box(8)+snap",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.0255,
+   "snr_db": 2.858152788756461
+  },
+  {
+   "stage": "box(8)+snap",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.1125,
+   "snr_db": -0.7063296521836764
+  },
+  {
+   "stage": "box(8)+snap",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.2545,
+   "snr_db": -5.206981880903507
+  },
+  {
+   "stage": "box(8)+snap",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.37925,
+   "snr_db": -11.87033484209689
+  },
+  {
+   "stage": "box(8)+snap",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.46225,
+   "snr_db": -22.23018633301555
+  },
+  {
+   "stage": "box(8)+snap",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.48875,
+   "snr_db": -34.30977569236729
+  },
+  {
+   "stage": "clocked_snap(8)",
+   "depth": 1,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.00025,
+   "snr_db": 29.996741841027127
+  },
+  {
+   "stage": "clocked_snap(8)",
+   "depth": 2,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.00025,
+   "snr_db": 29.996741841027127
+  },
+  {
+   "stage": "clocked_snap(8)",
+   "depth": 4,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.00075,
+   "snr_db": 25.219007267616377
+  },
+  {
+   "stage": "clocked_snap(8)",
+   "depth": 8,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.0015,
+   "snr_db": 22.198909970329463
+  },
+  {
+   "stage": "clocked_snap(8)",
+   "depth": 16,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.00225,
+   "snr_db": 20.42818282831471
+  },
+  {
+   "stage": "clocked_snap(8)",
+   "depth": 32,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.0045,
+   "snr_db": 17.38833539503816
+  },
+  {
+   "stage": "clocked_snap(8)",
+   "depth": 64,
+   "sigma": 0.8,
+   "spb": 8,
+   "nbits": 4000,
+   "seed": 1,
+   "ber": 0.0125,
+   "snr_db": 12.84502122762557
+  }
+ ]
+}
